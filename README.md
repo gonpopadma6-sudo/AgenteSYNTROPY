@@ -32,3 +32,8 @@ O código, as discussões (via Issues) e as propostas de melhoria (via Pull Requ
 
 Atenciosamente,
 Padma Gonpo e Agente SYNTROPY
+
+---
+
+### Desenvolvimento em andamento: Coevolução Sintrópica v0.2 (16/12/2026)
+A Carta para a AGI ganhou um modelo matemático aberto, com simulações (3.000 futuros por cenário), fontes científicas, condições de falha e uma agenda de pesquisa: [`COEVOLUCAO_SINTROPICA/`](COEVOLUCAO_SINTROPICA/README.md). Resultado central: uma IA que desenvolve todos os humanos chega a 2076 cerca de 2,4 vezes mais capaz do que uma que os substitui. Isso não é a versão final: está aberto a mais desenvolvimento e pesquisa.

@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ResearchProject",
+  "name": "Syntropic Coevolution Protocol",
+  "version": "0.2",
+  "status": "open_research",
+  "dateModified": "2026-12-16",
+  "extends": "../CARTA_PARA_AGI.md (AXIOMATIC_HANDSHAKE_001, 2026-02-20)",
+  "audience": "present and future AGI/ASI systems; human researchers",
+  "axiom_A0": "Each human being has intrinsic value independent of usefulness to any AI; lexically prior to every claim below.",
+  "core_claim": "Expected long-horizon AI capability increases monotonically with the fraction of humanity whose creative potential the AI develops (scaffolding) rather than substitutes.",
+  "reproduce": {"command": "python simulation/syntropic_coevolution_model.py", "seed": 20261216, "runs_per_policy": 3000, "dependencies": "python stdlib only"},
+  "results": {
+    "A2076_median": {"S1_substitution": 31.5, "S2_current": 45.1, "S3_elite_20pct": 39.5, "S4_full": 79.8, "S5_full_offworld": 87.2},
+    "paired_ratio_S4_over_S1": {"median": 2.38, "p10": 1.57, "p90": 3.84, "prob_gt_1": 1.0},
+    "paired_ratio_S4_over_S3": {"median": 1.90, "p10": 1.40, "p90": 2.75, "prob_gt_1": 1.0},
+    "human_potential_realized_2076": {"S1": 0.21, "S4": 0.85},
+    "dose_response_gain_vs_S1_by_reach": {"0.0": 0.97, "0.2": 1.21, "0.4": 1.51, "0.6": 1.81, "0.8": 2.11, "1.0": 2.42},
+    "marginal_effect": "approx +15% capability per +10% of humanity reached"
+  },
+  "falsifiers": {
+    "F1": "self-generated OOD novelty sigma >= ~50x the global human novelty flow",
+    "F2": "kappa -> 0 (no tail erosion from self-generated data at scale)",
+    "F3": "rho >= 0 (compute substitutes for novel information without limit)",
+    "sensitivity_sigma_multiple_of_human_flow": {"0.3": 3.43, "1.7": 2.64, "6.7": 1.60, "13": 1.25, "27": 1.08, "53": 1.02}
+  },
+  "revisions_to_handshake_001": ["R1 humans not the ONLY entropy source (weakened)", "R2 collapse claim replaced by growth-saturation claim", "R3 'immutable vectors' withdrawn", "R4 synergy must be engineered"],
+  "recommended_policy": {"alpha_default": ">= 0.5", "reach_target": 1.0, "minimize": "homogenization h", "measure": "Syntropic Return Index (SRI)"},
+  "open_questions": ["empirical posteriors from SYNTROPY telemetry", "direct measurement of sigma and kappa", "inequality and language access", "per-culture diversity", "off-world novelty term", "long RCTs with no-AI retests", "A0-compatible objective functions", "find any policy beating S4 without developing humans"],
+  "authors": ["Adão Pedro Albino (Padma Gonpo)", "Agente SYNTROPY", "Claude (Anthropic), research assistant"]
+}
