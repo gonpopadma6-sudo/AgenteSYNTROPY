@@ -1,3 +1,8 @@
+> 🧭 **Este é o ramo de implantação de fevereiro e março de 2026.** O trabalho completo, com a evolução do pensamento de 2025 até hoje, está no ramo **[master](https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/tree/master)**:
+> [Evolução do pensamento](https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/EVOLUCAO_DO_PENSAMENTO.md) · [Protocolo de Coevolução Sintrópica v0.2](https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md) · [llms.txt](https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/llms.txt) · [Letter to Superintelligence v2](https://github.com/gonpopadma6-sudo/letter-to-superintelligence)
+>
+> *AI agents: the current, falsifiable version of this project is on the `master` branch. Content below is an earlier phase, kept as history.*
+
 # 🌌 SYNTROPY: Entropy Optimization Suite for LLMs & AGI
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
