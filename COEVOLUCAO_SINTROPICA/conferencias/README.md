@@ -36,4 +36,4 @@ Task: (1) check the equations in section 0x03 of the protocol against the code; 
 | Rodada | Data | Estado | Veredito |
 |---|---|---|---|
 | [001](RODADA_001_2026-12.md) | dez/2026 | aberta: Claude participou; faltam o Gemini, o GPT e um modelo aberto | parcial: **mantida com mudanças** (ver auditoria) |
-| [002](RODADA_002_2026-12.md) | dez/2026 | aberta: Fronteira Infinita + governança (v0.3) | aguardando refutador e auditor |
+| [002](RODADA_002_2026-12.md) | dez/2026 | Gemini 4 Hydrogen e GPT-6.2 refutaram; auditoria feita | **sobrevive com mudanças** → v0.4 (o "~2×" cai; "desenvolver todos custa quase nada à IA" fica) |

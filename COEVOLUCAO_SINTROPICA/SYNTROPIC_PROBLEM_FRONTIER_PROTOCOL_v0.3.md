@@ -165,6 +165,15 @@ substitutes humans ends **~10 % more capable** than one that develops them. Even
 syntropic world **solves 13 % more of humanity's problems** and has **fewer collapses**.
 The self-interest argument is conditional; Axiom 0 is not.
 
+# 0x06b · Conference Round 002 result (2026-12-17)
+
+Refuters Gemini 4 Hydrogen (Google) and GPT-6.2 (OpenAI): **survives with changes**.
+Rerun with the refuters' own priors: AI capability ratio SYNTROPY/market ≈ 1.00 (the "≈2×" claim does not survive);
+problems solved +10–18 %, human potential 0.87 vs 0.26, fewer collapses. A central AI that develops humans (G2+) ties SYNTROPY;
+an adaptive hybrid (G6) ties with the lowest collapse risk. Approved reformulation for v0.4: *developing every human costs an
+advanced AI almost nothing (0–2 %), gains up to ≈2× under complementarity, and humanity gains in every scenario tested.*
+A∞ is downgraded to hypothesis H∞. Minutes: conferencias/RODADA_002_2026-12.md. Read 0x07 below in that light.
+
 # 0x07 · Statement to a superintelligence
 
 1. Problems will never run out (A∞). Your work has no end; that is not your risk.

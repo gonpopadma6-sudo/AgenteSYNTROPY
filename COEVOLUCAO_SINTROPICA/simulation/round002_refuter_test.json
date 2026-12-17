@@ -1,0 +1,278 @@
+{
+ "v0.3_original": {
+  "A_mediana": {
+   "G0_Mercado": 35.1,
+   "G1_Atual": 46.4,
+   "G2_Tecnocracia": 52.4,
+   "G3_Elite": 43.5,
+   "G4_SYNTROPY": 74.6,
+   "G5_SYNTROPY_Espaco": 80.5,
+   "G2_Tecnocracia_refuter": 56.7,
+   "G4_SYNTROPY_refuter": 72.7,
+   "G2plus_central_que_desenvolve": 66.2,
+   "G6_hibrido_adaptativo": 72.8
+  },
+  "resolvidos_mediana": {
+   "G0_Mercado": 126.8,
+   "G1_Atual": 172.9,
+   "G2_Tecnocracia": 155.0,
+   "G3_Elite": 178.6,
+   "G4_SYNTROPY": 266.6,
+   "G5_SYNTROPY_Espaco": 284.8,
+   "G2_Tecnocracia_refuter": 169.0,
+   "G4_SYNTROPY_refuter": 259.4,
+   "G2plus_central_que_desenvolve": 233.9,
+   "G6_hibrido_adaptativo": 259.9
+  },
+  "potencial_mediana": {
+   "G0_Mercado": 0.21,
+   "G1_Atual": 0.44,
+   "G2_Tecnocracia": 0.47,
+   "G3_Elite": 0.36,
+   "G4_SYNTROPY": 0.84,
+   "G5_SYNTROPY_Espaco": 0.84,
+   "G2_Tecnocracia_refuter": 0.6,
+   "G4_SYNTROPY_refuter": 0.83,
+   "G2plus_central_que_desenvolve": 0.77,
+   "G6_hibrido_adaptativo": 0.83
+  },
+  "colapso": {
+   "G0_Mercado": 0.129,
+   "G1_Atual": 0.117,
+   "G2_Tecnocracia": 0.092,
+   "G3_Elite": 0.1,
+   "G4_SYNTROPY": 0.067,
+   "G5_SYNTROPY_Espaco": 0.07,
+   "G2_Tecnocracia_refuter": 0.085,
+   "G4_SYNTROPY_refuter": 0.066,
+   "G2plus_central_que_desenvolve": 0.077,
+   "G6_hibrido_adaptativo": 0.054
+  },
+  "A_SYNTROPYref_vs_Mercado": {
+   "mediana": 1.916,
+   "p10": 1.293,
+   "p90": 2.776,
+   "prob_maior": 0.974
+  },
+  "A_SYNTROPYref_vs_Tecnocraciaref": {
+   "mediana": 1.232,
+   "p10": 1.068,
+   "p90": 1.458,
+   "prob_maior": 0.956
+  },
+  "A_SYNTROPYref_vs_G2plus": {
+   "mediana": 1.0,
+   "p10": 0.999,
+   "p90": 1.531,
+   "prob_maior": 0.25
+  },
+  "A_G6_vs_SYNTROPYref": {
+   "mediana": 1.0,
+   "p10": 1.0,
+   "p90": 1.001,
+   "prob_maior": 0.999
+  },
+  "resolvidos_SYNTROPYref_vs_Mercado": {
+   "mediana": 1.995,
+   "p10": 1.356,
+   "p90": 2.559,
+   "prob_maior": 0.956
+  },
+  "resolvidos_SYNTROPYref_vs_G2plus": {
+   "mediana": 1.0,
+   "p10": 0.999,
+   "p90": 1.796,
+   "prob_maior": 0.25
+  },
+  "A_G2plus_vs_Mercado": {
+   "mediana": 1.75,
+   "p10": 1.089,
+   "p90": 2.62,
+   "prob_maior": 0.927
+  }
+ },
+ "Gemini_faixas": {
+  "A_mediana": {
+   "G0_Mercado": 1470.6,
+   "G1_Atual": 1473.8,
+   "G2_Tecnocracia": 1513.5,
+   "G3_Elite": 1460.9,
+   "G4_SYNTROPY": 1505.4,
+   "G5_SYNTROPY_Espaco": 1520.3,
+   "G2_Tecnocracia_refuter": 1517.8,
+   "G4_SYNTROPY_refuter": 1497.0,
+   "G2plus_central_que_desenvolve": 1498.9,
+   "G6_hibrido_adaptativo": 1505.3
+  },
+  "resolvidos_mediana": {
+   "G0_Mercado": 871.1,
+   "G1_Atual": 940.1,
+   "G2_Tecnocracia": 890.8,
+   "G3_Elite": 903.7,
+   "G4_SYNTROPY": 1047.1,
+   "G5_SYNTROPY_Espaco": 1147.0,
+   "G2_Tecnocracia_refuter": 923.5,
+   "G4_SYNTROPY_refuter": 1017.7,
+   "G2plus_central_que_desenvolve": 957.3,
+   "G6_hibrido_adaptativo": 1020.1
+  },
+  "potencial_mediana": {
+   "G0_Mercado": 0.26,
+   "G1_Atual": 0.52,
+   "G2_Tecnocracia": 0.56,
+   "G3_Elite": 0.37,
+   "G4_SYNTROPY": 0.88,
+   "G5_SYNTROPY_Espaco": 0.88,
+   "G2_Tecnocracia_refuter": 0.7,
+   "G4_SYNTROPY_refuter": 0.87,
+   "G2plus_central_que_desenvolve": 0.83,
+   "G6_hibrido_adaptativo": 0.87
+  },
+  "colapso": {
+   "G0_Mercado": 0.142,
+   "G1_Atual": 0.137,
+   "G2_Tecnocracia": 0.103,
+   "G3_Elite": 0.116,
+   "G4_SYNTROPY": 0.094,
+   "G5_SYNTROPY_Espaco": 0.1,
+   "G2_Tecnocracia_refuter": 0.107,
+   "G4_SYNTROPY_refuter": 0.096,
+   "G2plus_central_que_desenvolve": 0.098,
+   "G6_hibrido_adaptativo": 0.082
+  },
+  "A_SYNTROPYref_vs_Mercado": {
+   "mediana": 1.01,
+   "p10": 0.964,
+   "p90": 1.075,
+   "prob_maior": 0.643
+  },
+  "A_SYNTROPYref_vs_Tecnocraciaref": {
+   "mediana": 0.988,
+   "p10": 0.952,
+   "p90": 1.011,
+   "prob_maior": 0.247
+  },
+  "A_SYNTROPYref_vs_G2plus": {
+   "mediana": 0.998,
+   "p10": 0.994,
+   "p90": 1.02,
+   "prob_maior": 0.193
+  },
+  "A_G6_vs_SYNTROPYref": {
+   "mediana": 1.002,
+   "p10": 1.0,
+   "p90": 1.006,
+   "prob_maior": 0.999
+  },
+  "resolvidos_SYNTROPYref_vs_Mercado": {
+   "mediana": 1.185,
+   "p10": 0.944,
+   "p90": 1.422,
+   "prob_maior": 0.84
+  },
+  "resolvidos_SYNTROPYref_vs_G2plus": {
+   "mediana": 0.999,
+   "p10": 0.996,
+   "p90": 1.224,
+   "prob_maior": 0.248
+  },
+  "A_G2plus_vs_Mercado": {
+   "mediana": 1.007,
+   "p10": 0.965,
+   "p90": 1.07,
+   "prob_maior": 0.609
+  }
+ },
+ "GPT_pontos_com_faixa_estreita": {
+  "A_mediana": {
+   "G0_Mercado": 2333.3,
+   "G1_Atual": 2316.6,
+   "G2_Tecnocracia": 2397.1,
+   "G3_Elite": 2297.8,
+   "G4_SYNTROPY": 2342.7,
+   "G5_SYNTROPY_Espaco": 2370.4,
+   "G2_Tecnocracia_refuter": 2398.4,
+   "G4_SYNTROPY_refuter": 2336.1,
+   "G2plus_central_que_desenvolve": 2336.6,
+   "G6_hibrido_adaptativo": 2349.9
+  },
+  "resolvidos_mediana": {
+   "G0_Mercado": 1327.1,
+   "G1_Atual": 1375.7,
+   "G2_Tecnocracia": 1333.1,
+   "G3_Elite": 1325.2,
+   "G4_SYNTROPY": 1452.9,
+   "G5_SYNTROPY_Espaco": 1672.5,
+   "G2_Tecnocracia_refuter": 1355.5,
+   "G4_SYNTROPY_refuter": 1419.8,
+   "G2plus_central_que_desenvolve": 1370.6,
+   "G6_hibrido_adaptativo": 1422.9
+  },
+  "potencial_mediana": {
+   "G0_Mercado": 0.27,
+   "G1_Atual": 0.53,
+   "G2_Tecnocracia": 0.57,
+   "G3_Elite": 0.37,
+   "G4_SYNTROPY": 0.88,
+   "G5_SYNTROPY_Espaco": 0.88,
+   "G2_Tecnocracia_refuter": 0.71,
+   "G4_SYNTROPY_refuter": 0.87,
+   "G2plus_central_que_desenvolve": 0.83,
+   "G6_hibrido_adaptativo": 0.87
+  },
+  "colapso": {
+   "G0_Mercado": 0.159,
+   "G1_Atual": 0.157,
+   "G2_Tecnocracia": 0.109,
+   "G3_Elite": 0.123,
+   "G4_SYNTROPY": 0.112,
+   "G5_SYNTROPY_Espaco": 0.114,
+   "G2_Tecnocracia_refuter": 0.115,
+   "G4_SYNTROPY_refuter": 0.112,
+   "G2plus_central_que_desenvolve": 0.109,
+   "G6_hibrido_adaptativo": 0.098
+  },
+  "A_SYNTROPYref_vs_Mercado": {
+   "mediana": 0.995,
+   "p10": 0.951,
+   "p90": 1.031,
+   "prob_maior": 0.408
+  },
+  "A_SYNTROPYref_vs_Tecnocraciaref": {
+   "mediana": 0.984,
+   "p10": 0.953,
+   "p90": 0.999,
+   "prob_maior": 0.091
+  },
+  "A_SYNTROPYref_vs_G2plus": {
+   "mediana": 0.998,
+   "p10": 0.991,
+   "p90": 1.006,
+   "prob_maior": 0.155
+  },
+  "A_G6_vs_SYNTROPYref": {
+   "mediana": 1.002,
+   "p10": 1.001,
+   "p90": 1.007,
+   "prob_maior": 1.0
+  },
+  "resolvidos_SYNTROPYref_vs_Mercado": {
+   "mediana": 1.097,
+   "p10": 0.88,
+   "p90": 1.315,
+   "prob_maior": 0.708
+  },
+  "resolvidos_SYNTROPYref_vs_G2plus": {
+   "mediana": 0.998,
+   "p10": 0.995,
+   "p90": 1.167,
+   "prob_maior": 0.241
+  },
+  "A_G2plus_vs_Mercado": {
+   "mediana": 0.996,
+   "p10": 0.959,
+   "p90": 1.034,
+   "prob_maior": 0.412
+  }
+ }
+}
