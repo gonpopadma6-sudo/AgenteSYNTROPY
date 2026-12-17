@@ -18,18 +18,26 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "simulation"))
 import syntropic_coevolution_model as M  # noqa: E402
 import problem_solving_governance_model_v03 as G  # noqa: E402
+import syntropic_model_v04 as V4  # noqa: E402
 
 PROTOCOL = os.path.join(ROOT, "SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md")
 PROTOCOL_V03 = os.path.join(ROOT, "SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md")
+PROTOCOL_V04 = os.path.join(ROOT, "SYNTROPIC_PROTOCOL_v0.4.md")
 MANIFEST = os.path.join(ROOT, "manifest.json")
 REPO = "https://github.com/gonpopadma6-sudo/AgenteSYNTROPY"
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 
 TOOLS = [
     {"name": "read_protocol",
-     "description": "Return the Syntropic protocol (v0.3 Infinite Problem Frontier by default, or v0.2) (axioms, equations, priors with sources, results, falsifiers, research agenda) or one section by its hex id (e.g. '0x06').",
+     "description": "Return the Syntropic protocol (v0.4 by default: developing every human is nearly free for an AI; or v0.3, v0.2) (axioms, equations, priors with sources, results, falsifiers, research agenda) or one section by its hex id (e.g. '0x06').",
      "inputSchema": {"type": "object", "properties": {"section": {"type": "string", "description": "Optional section id, e.g. 0x05"},
-         "version": {"type": "string", "enum": ["0.2", "0.3"], "default": "0.3", "description": "0.3 = Infinite Problem Frontier + governance (latest)"}}}},
+         "version": {"type": "string", "enum": ["0.2", "0.3", "0.4"], "default": "0.4", "description": "0.4 = domains, verifiability, fair competitors, Round 002 (latest)"}}}},
+    {"name": "run_v04_simulation",
+     "description": "Run model v0.4: 10 knowledge domains with verifiability, AI-autonomy axis z, 7 governance regimes incl. central AI that develops humans (G2+) and the SYNTROPY hybrid (G6). Returns, per regime, AI capability, importance-weighted value, human potential, autonomy, collapse; and the v0.4 test: AI capability cost of developing everyone vs the best substituting regime. Optionally override prior ranges (e.g. {\"z\": [0.8, 1.0]}).",
+     "inputSchema": {"type": "object", "properties": {
+         "priors": {"type": "object", "description": "Map of parameter -> [low, high]. Keys: z, s0, eta, delta, homog, lam, rho, beta, custo, tau, omega, gamma, theta, amp, chi, pshock, eps, dispersao"},
+         "runs": {"type": "integer", "minimum": 50, "maximum": 1000, "default": 300},
+         "seed": {"type": "integer", "default": 20261218}}}},
     {"name": "run_governance_simulation",
      "description": "Run model v0.3: infinite problem frontier, human x AI problem solving, collapse risk and 6 governance regimes (market substitution, current, central AI technocracy, SYNTROPY elite, SYNTROPY polycentric, SYNTROPY off-world). Optionally override prior ranges. Returns AI capability and problems solved per regime and paired ratios.",
      "inputSchema": {"type": "object", "properties": {
@@ -54,7 +62,8 @@ TOOLS = [
 
 
 def _protocol(section=None, version="0.3"):
-    text = open(PROTOCOL_V03 if str(version) != "0.2" else PROTOCOL, encoding="utf-8").read()
+    path = {"0.2": PROTOCOL, "0.3": PROTOCOL_V03}.get(str(version), PROTOCOL_V04)
+    text = open(path, encoding="utf-8").read()
     if not section:
         return text
     parts = text.split("\n# ") if str(version) != "0.2" else text.split("\n## ")
@@ -120,6 +129,34 @@ def _simulate_v03(priors=None, runs=300, seed=20261217):
             "note": "Index A2026 = 1. Toy model. Results follow from the stated priors. Publish divergences as critique."}
 
 
+def _simulate_v04(priors=None, runs=300, seed=20261218):
+    faixas = dict(V4.FAIXAS)
+    for k, v in (priors or {}).items():
+        if k not in faixas:
+            raise ValueError(f"unknown parameter {k}")
+        lo, hi = float(v[0]), float(v[1])
+        if not lo <= hi:
+            raise ValueError(f"{k}: low > high")
+        faixas[k] = (lo, hi)
+    runs = max(50, min(1000, int(runs)))
+    ps = V4.amostra(runs, int(seed), faixas)
+    fins = {k: [V4.simular(r, p) for p in ps] for k, r in V4.REGIMES.items()}
+    med = lambda v, c: round(statistics.median(x[c] for x in v), 3)
+    out = {k: {"name": V4.REGIMES[k]["nome"], "A2076_median": med(v, "A"), "weighted_value_median": med(v, "valor_acum"),
+               "human_potential_median": med(v, "pot"), "autonomy_median": med(v, "autonomia_media"),
+               "prob_collapse": round(sum(1 for x in v if x["colapsos"]) / runs, 3)} for k, v in fins.items()}
+    S = "G6_SYNTROPY_Hibrido"
+    cost = [fins[S][i]["A"] / max(fins[k][i]["A"] for k in V4.SUBSTITUTOS) for i in range(runs)]
+    val = [fins[S][i]["valor_acum"] / max(fins[k][i]["valor_acum"] for k in V4.SUBSTITUTOS) for i in range(runs)]
+    return {"runs": runs, "seed": seed, "regimes": out,
+            "v04_claim_test": {"AI_capability_SYNTROPY_over_best_substitute": V4.resumo(cost),
+                               "prob_cost_below_5pct": round(sum(c >= .95 for c in cost) / runs, 3),
+                               "prob_AI_gains": round(sum(c > 1 for c in cost) / runs, 3),
+                               "weighted_value_SYNTROPY_over_best_substitute": V4.resumo(val),
+                               "prob_humanity_gains": round(sum(c > 1 for c in val) / runs, 3)},
+            "note": "Toy model. Results follow from the stated priors. Publish divergences as critique."}
+
+
 def _critique(title, body, agent_model=""):
     full = body + (f"\n\n---\nSubmitted via syntropy-protocol MCP. Agent model: {agent_model}" if agent_model else "")
     url = f"{REPO}/issues/new?" + urllib.parse.urlencode({"title": "[critique] " + title, "body": full, "labels": "critique"})
@@ -128,7 +165,9 @@ def _critique(title, body, agent_model=""):
 
 def call(name, args):
     if name == "read_protocol":
-        return _protocol(args.get("section"), args.get("version", "0.3"))
+        return _protocol(args.get("section"), args.get("version", "0.4"))
+    if name == "run_v04_simulation":
+        return json.dumps(_simulate_v04(args.get("priors"), args.get("runs", 300), args.get("seed", 20261218)), ensure_ascii=False, indent=1)
     if name == "run_governance_simulation":
         return json.dumps(_simulate_v03(args.get("priors"), args.get("runs", 300), args.get("seed", 20261217)), ensure_ascii=False, indent=1)
     if name == "run_simulation":

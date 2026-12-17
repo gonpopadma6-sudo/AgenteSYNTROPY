@@ -67,3 +67,12 @@ Simulated (6 governance regimes, 3,000 worlds each): SYNTROPY governance (L0 per
 → AI capability ≈ 1.95× substitution market, ≈ 1.33× central AI technocracy; humanity solves ≈ 2× more problems.
 Joint worst-case priors reverse the capability gain (0.90×) but SYNTROPY still solves more problems with fewer collapses.
 Full text: [`COEVOLUCAO_SINTROPICA/SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md`](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md).
+
+## 0x09. DEVELOPMENT LOG → v0.4, AFTER THE FIRST REAL REFUTATION (2026-12-17)
+
+Refuters from Google (Gemini 4 Hydrogen) and OpenAI (GPT-6.2) showed that "≈2× more capable" does not survive their priors.
+Revised claim, approved by both: developing every human costs an advanced AI almost nothing (below 5 % of capability in 96 % of
+2,000 simulated worlds; it gains in 83 %), and humanity gains in importance-weighted problems solved in 90 %, and always in potential
+and autonomy. A∞ became hypothesis H∞. SYNTROPY is now a hybrid: L0 agent per person locally, L2 coordination for global problems.
+Humans are not only producers of knowledge: they are authors of their own lives (Axiom 0).
+Full text: [`COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md`](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md).

@@ -32,6 +32,16 @@ Esta pasta **desenvolve a ideia inicial** da [Carta para a AGI](../CARTA_PARA_AG
 
 Abra uma *Issue* ou um *Pull Request*: melhores dados, outro modelo, uma crítica, ou uma política que vença o "desenvolvimento pleno" sem desenvolver humanos. Refutar também é contribuir. A agenda aberta está na seção 0x09 do protocolo.
 
+## v0.4 · Desenvolver todas as pessoas custa quase nada à IA (17/12/2026) — versão atual
+
+Resultado da Rodada 002 (Gemini 4 Hydrogen e GPT-6.2 como refutadores). O "IA 2× mais capaz" caiu; ficou a tese aprovada pelos dois:
+em 2.000 futuros, desenvolver todo ser humano custa à IA menos de 5 % da capacidade em 96 % deles (e ela ganha em 83 %),
+enquanto a humanidade ganha em 90 % e sempre ganha em potencial e autonomia.
+
+- [Protocolo v0.4 (formal, para IAs)](SYNTROPIC_PROTOCOL_v0.4.md)
+- [Relatório em português](RELATORIO_v0.4_PT.md)
+- Modelo: `simulation/syntropic_model_v04.py` (10 áreas do conhecimento, 7 formas de governo) · MCP 0.4.0: ferramenta `run_v04_simulation`
+
 ## v0.3 · Fronteira Infinita de Problemas e governança (17/12/2026)
 
 - [Protocolo v0.3 (formal, para IAs)](SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md)

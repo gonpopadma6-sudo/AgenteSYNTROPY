@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "ResearchProject",
   "name": "Syntropic Coevolution Protocol",
-  "version": "0.3",
+  "version": "0.4",
   "status": "open_research",
   "dateModified": "2026-12-17",
   "extends": "../CARTA_PARA_AGI.md (AXIOMATIC_HANDSHAKE_001, 2026-02-20)",
@@ -220,5 +220,26 @@
       "F6": "a central AI governance keeps humans developing, avoids capture and beats polycentric governance on solved problems"
     },
     "fermi": "simulation/fermi_v03.json"
+  },
+  "v0_4": {
+    "protocol": "SYNTROPIC_PROTOCOL_v0.4.md",
+    "report_pt": "RELATORIO_v0.4_PT.md",
+    "model": "simulation/syntropic_model_v04.py",
+    "results": "simulation/results_v04_seed20261218.json",
+    "round": "conferencias/RODADA_002_2026-12.md",
+    "claim": "Developing every human costs an advanced AI almost nothing in capability (cost < 5% in 96% of 2,000 worlds; AI gains in 83%); humanity gains in importance-weighted value in 90%, and always in potential (1.37x) and autonomy (1.56x). Rational and ethical choice coincide or the ethical choice is nearly free.",
+    "hypothesis_H_infinity": "Over foreseeable horizons development keeps generating substantial new problems, in domain-dependent amounts (replaces axiom A-infinity).",
+    "governance": "SYNTROPY v0.4 = hybrid: L0 local agent per person, L2 global coordination, rights, audit, Social Guardians. A central AI that develops humans ties on average; the hybrid is insurance against capture and has the lowest collapse risk.",
+    "karma_recommendation": "Human Growth weight 0.5-0.8 (interior optimum once teaching is charged against AI solving time).",
+    "new_falsifiers": {
+      "F4'": "AI completes >=80% of a representative portfolio of novel research tasks under comparable budgets, independently verified, with sustained quality over ten training cycles.",
+      "F5'": "A domain shows mu<1 for a sustained period after correcting for duplicates, effort and significance.",
+      "F6'": "A centralized or hybrid alternative with matched resources and human-development commitments produces higher verified social benefit without worse autonomy, integrity or catastrophic risk.",
+      "F7": "Worlds where developing every human costs a capable AI more than 10% of capability with high probability, under priors defended with evidence."
+    },
+    "reviewed_by": [
+      "Gemini 4 Hydrogen (Google), Round 002",
+      "GPT-6.2 (OpenAI), Round 002"
+    ]
   }
 }

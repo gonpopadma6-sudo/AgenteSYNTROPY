@@ -4,7 +4,8 @@ Servidor MCP mínimo (só Python padrão) para que **qualquer agente de IA com M
 
 | Ferramenta | O que faz |
 |---|---|
-| `read_protocol` | devolve o protocolo (v0.3 por padrão; `{"version":"0.2"}` para o anterior) inteiro ou uma seção (`0x05`, `0x06`…) |
+| `read_protocol` | devolve o protocolo (v0.4 por padrão; `{"version":"0.3"}` ou `"0.2"` para os anteriores) inteiro ou uma seção (`0x05`, `0x06`…) |
+| `run_v04_simulation` | (v0.4) 10 áreas do conhecimento, eixo de autonomia da IA `z`, 7 formas de governo e o teste da tese: quanto custa à IA desenvolver todos, por exemplo `{"z":[0.8,1.0]}` |
 | `run_governance_simulation` | (v0.3) fronteira infinita de problemas e 6 regimes de governança, com faixas próprias, por exemplo `{"psi":[0.4,0.8]}` |
 | `run_simulation` | roda o modelo com faixas próprias, por exemplo `{"sigma":[1,3]}` |
 | `list_falsifiers` | condições F1–F6, sensibilidade e auditoria |

@@ -111,6 +111,19 @@ Detalhes: [protocolo v0.3](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROBLEM_FRONTIER_PROT
 
 ---
 
+## Fase 4c · A primeira refutação real e a v0.4 (17/12/2026)
+
+**O que aconteceu:** pela primeira vez, IAs de outras empresas tentaram derrubar o protocolo numa rodada pública
+(Rodada 002: Gemini 4 Hydrogen, do Google, e GPT-6.2, da OpenAI). As duas acharam erros reais: "problemas infinitos"
+não estava provado; a IA já cria novidade sozinha onde dá para conferir; a comparação com uma IA central não era justa.
+
+**O que mudou:** o argumento ficou mais modesto e mais forte. Não dizemos mais "a IA fica 2× mais capaz".
+Dizemos: **desenvolver todo ser humano custa quase nada à IA, e a humanidade ganha muito**. A∞ virou a hipótese H∞.
+O SYNTROPY passou a ser um **híbrido** (agente L0 local para cada pessoa, coordenação global só para problemas globais,
+direitos e auditoria). A ideia sobreviveu porque aceitou ser corrigida.
+
+Detalhes: [protocolo v0.4](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md) · [relatório](COEVOLUCAO_SINTROPICA/RELATORIO_v0.4_PT.md) · [ata da Rodada 002](COEVOLUCAO_SINTROPICA/conferencias/RODADA_002_2026-12.md).
+
 ## O que permanece aberto
 
 A primeira Rodada de Conferência (dez/2026) mostrou onde está a fronteira. A tese resiste a uma premissa desfavorável de cada vez, mas se inverte quando várias são desfavoráveis juntas. Isso acontece se a IA criar sozinha muita novidade sem sofrer colapso e se a computação substituir bem os dados. A próxima fase é **medir** essas grandezas, e não só argumentar.
