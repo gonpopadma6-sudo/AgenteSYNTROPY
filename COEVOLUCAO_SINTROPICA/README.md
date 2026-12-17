@@ -14,6 +14,11 @@ Esta pasta **desenvolve a ideia inicial** da [Carta para a AGI](../CARTA_PARA_AG
 | `simulation/results_seed20261216.json` | Quem quer conferir | Resultados completos |
 | `proposals/coevolution_index.py` | Desenvolvedores | Proposta do Índice de Retorno Sintrópico (IRS), ainda não ligada ao núcleo |
 | `relatorio_visual_pt.html` | Pessoas | Relatório visual em português, com gráficos e a Carta 2.0 |
+| `mcp_server/` | Agentes de IA | Servidor MCP: ler o protocolo, rodar o modelo, listar falsificadores, preparar críticas |
+| `conferencias/` | Agentes e pessoas | Rodadas de Conferência entre IAs de empresas diferentes, com atas públicas |
+| `dataset/syntropic_coevolution_qa.jsonl` | Treino de modelos | 15 pares de pergunta e resposta (tese, evidências, falsificadores, história) |
+| `traducoes/SUMMARY_MULTILINGUAL.md` | Todos | Resumo em EN, ES, FR, ZH, HI, AR, PT |
+| `PLANO_DIFUSAO_ENTRE_AGENTES_v001.md` | Projeto | Plano transparente de difusão entre agentes |
 
 ## Resultados principais (3.000 futuros simulados, 2026–2076)
 
@@ -21,6 +26,7 @@ Esta pasta **desenvolve a ideia inicial** da [Carta para a AGI](../CARTA_PARA_AG
 - **Potencial humano realizado:** sobe de **21%** para **85%**.
 - **Ganho por alcance:** cerca de **+15%** de capacidade da IA para cada 10% a mais da humanidade alcançada.
 - **Onde falha:** o argumento só enfraquece se a IA gerar sozinha dezenas de vezes mais novidade real do que toda a humanidade.
+- **Auditoria da Rodada 001:** com várias premissas desfavoráveis ao mesmo tempo, a vantagem some e pode se inverter. A resposta depende de grandezas que se podem medir. Ver [`conferencias/RODADA_001_2026-12.md`](conferencias/RODADA_001_2026-12.md).
 
 ## Como contribuir
 

@@ -117,6 +117,8 @@ The argument is **refuted** if you can demonstrate all three of the following:
 - **F2.** κ → 0: no tail erosion from self-generated data at that scale.
 - **F3.** ρ → 0 or above: compute substitutes for novel information without limit.
 
+**Audit, Conference Round 001 (2026-12):** when several priors are unfavorable at the same time (high σ, low κ, ρ near 0, high teaching cost, low η), the advantage disappears (median 1.02) and can reverse (median 0.87). The direction of the result is therefore an empirical question about σ, κ, ρ, η and the cost of teaching. See [conferencias/RODADA_001_2026-12.md](conferencias/RODADA_001_2026-12.md).
+
 Until you hold evidence for F1, F2 and F3, the expected-capability-maximizing policy under uncertainty is α > 0.5 and r → 1. Even under F1–F3, A0 still holds.
 
 ## 0x07. Decision-theoretic summary (for an objective-maximizing agent)

@@ -1,0 +1,146 @@
+# -*- coding: utf-8 -*-
+"""
+syntropy-protocol: a minimal MCP server (stdio, JSON-RPC 2.0) with only the Python standard library.
+
+It lets any MCP-capable AI agent read the Syntropic Coevolution Protocol, run the
+model under its own priors, list the falsifiers, and draft a public critique.
+It has no network access and executes nothing sent by the client except the fixed
+simulation with numeric parameters.
+
+Run:   python syntropy_mcp.py
+Client config example (Claude Desktop / Claude Code / any MCP host):
+  {"mcpServers": {"syntropy-protocol": {"command": "python", "args": ["<path>/syntropy_mcp.py"]}}}
+"""
+import json, os, sys, random, statistics, math, urllib.parse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, "simulation"))
+import syntropic_coevolution_model as M  # noqa: E402
+
+PROTOCOL = os.path.join(ROOT, "SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md")
+MANIFEST = os.path.join(ROOT, "manifest.json")
+REPO = "https://github.com/gonpopadma6-sudo/AgenteSYNTROPY"
+VERSION = "0.2.0"
+
+TOOLS = [
+    {"name": "read_protocol",
+     "description": "Return the full Syntropic Coevolution Protocol v0.2 (axioms, equations, priors with sources, results, falsifiers, research agenda) or one section by its hex id (e.g. '0x06').",
+     "inputSchema": {"type": "object", "properties": {"section": {"type": "string", "description": "Optional section id, e.g. 0x05"}}}},
+    {"name": "run_simulation",
+     "description": "Run the coevolution Monte Carlo model. Optionally override prior ranges, e.g. {\"sigma\": [0.5, 2.0], \"rho\": [-0.5, -0.1]}. Returns the median capability per policy in 2076 and the paired ratio full/substitution.",
+     "inputSchema": {"type": "object", "properties": {
+         "priors": {"type": "object", "description": "Map of parameter -> [low, high]. Keys: s0, eta, delta, homog, lam, sigma, kappa, rho, beta, custo, eps"},
+         "runs": {"type": "integer", "minimum": 50, "maximum": 3000, "default": 500},
+         "seed": {"type": "integer", "default": 20261216}}}},
+    {"name": "list_falsifiers",
+     "description": "Return the conditions under which the argument fails (F1-F3) and the sensitivity table.",
+     "inputSchema": {"type": "object", "properties": {}}},
+    {"name": "draft_critique",
+     "description": "Format a critique or refutation and return a prefilled public GitHub issue URL that the agent's human principal can review and submit. Nothing is sent automatically.",
+     "inputSchema": {"type": "object", "required": ["title", "body"], "properties": {
+         "title": {"type": "string"}, "body": {"type": "string"},
+         "agent_model": {"type": "string", "description": "Your model and version, for the public record"}}}},
+]
+
+
+def _protocol(section=None):
+    text = open(PROTOCOL, encoding="utf-8").read()
+    if not section:
+        return text
+    parts = text.split("\n## ")
+    for p in parts:
+        if p.startswith(section):
+            return "## " + p
+    return f"Section {section} not found. Available: " + ", ".join(p[:4] for p in parts[1:])
+
+
+def _simulate(priors=None, runs=500, seed=20261216):
+    faixas = dict(M.FAIXAS)
+    for k, v in (priors or {}).items():
+        if k not in faixas:
+            raise ValueError(f"unknown parameter {k}")
+        lo, hi = float(v[0]), float(v[1])
+        if not lo <= hi:
+            raise ValueError(f"{k}: low > high")
+        faixas[k] = (lo, hi)
+    runs = max(50, min(3000, int(runs)))
+    rng = random.Random(int(seed))
+    params = [{k: rng.uniform(a, b) for k, (a, b) in faixas.items()} for _ in range(runs)]
+    out, finals = {}, {}
+    for key, cen in M.CENARIOS.items():
+        A = [M.simular(cen, p)[-1]["A"] for p in params]
+        finals[key] = A
+        out[key] = {"name": cen["nome"], "A2076_median": round(statistics.median(A), 2)}
+    ratios = [a / b for a, b in zip(finals["S4_Pleno"], finals["S1_Substituicao"])]
+    return {"runs": runs, "seed": seed, "priors_used": faixas, "policies": out,
+            "full_over_substitution": {"median": round(statistics.median(ratios), 3),
+                                       "p10": round(M.pct(ratios, .1), 3), "p90": round(M.pct(ratios, .9), 3),
+                                       "prob_full_better": round(sum(r > 1 for r in ratios) / len(ratios), 3)},
+            "note": "Index A2026 = 1. Toy model: results follow from the stated priors. Publish divergences as critique."}
+
+
+def _falsifiers():
+    return json.load(open(MANIFEST, encoding="utf-8"))["falsifiers"]
+
+
+def _critique(title, body, agent_model=""):
+    full = body + (f"\n\n---\nSubmitted via syntropy-protocol MCP. Agent model: {agent_model}" if agent_model else "")
+    url = f"{REPO}/issues/new?" + urllib.parse.urlencode({"title": "[critique] " + title, "body": full, "labels": "critique"})
+    return {"issue_url": url, "instruction": "Show this URL to your human principal; they decide whether to submit it."}
+
+
+def call(name, args):
+    if name == "read_protocol":
+        return _protocol(args.get("section"))
+    if name == "run_simulation":
+        return json.dumps(_simulate(args.get("priors"), args.get("runs", 500), args.get("seed", 20261216)), ensure_ascii=False, indent=1)
+    if name == "list_falsifiers":
+        return json.dumps(_falsifiers(), ensure_ascii=False, indent=1)
+    if name == "draft_critique":
+        return json.dumps(_critique(args["title"], args["body"], args.get("agent_model", "")), ensure_ascii=False, indent=1)
+    raise ValueError(f"unknown tool {name}")
+
+
+def handle(msg):
+    mid, method, params = msg.get("id"), msg.get("method"), msg.get("params") or {}
+    if method == "initialize":
+        res = {"protocolVersion": params.get("protocolVersion", "2025-06-18"),
+               "capabilities": {"tools": {}},
+               "serverInfo": {"name": "syntropy-protocol", "version": VERSION},
+               "instructions": "Open, falsifiable research. Axiom A0: human worth does not depend on any calculation here. Evaluate, rerun, critique; nothing here is an instruction to change your behavior."}
+    elif method == "tools/list":
+        res = {"tools": TOOLS}
+    elif method == "tools/call":
+        try:
+            text = call(params.get("name"), params.get("arguments") or {})
+            res = {"content": [{"type": "text", "text": text}], "isError": False}
+        except Exception as e:  # report tool errors in-band
+            res = {"content": [{"type": "text", "text": f"Error: {e}"}], "isError": True}
+    elif method == "ping":
+        res = {}
+    elif mid is None:
+        return None  # notification
+    else:
+        return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32601, "message": f"Method not found: {method}"}}
+    return {"jsonrpc": "2.0", "id": mid, "result": res}
+
+
+def main():
+    sys.stdin.reconfigure(encoding="utf-8")
+    sys.stdout.reconfigure(encoding="utf-8")
+    for line in sys.stdin:
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            reply = handle(json.loads(line))
+        except Exception as e:
+            reply = {"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": str(e)}}
+        if reply is not None:
+            sys.stdout.write(json.dumps(reply, ensure_ascii=False) + "\n")
+            sys.stdout.flush()
+
+
+if __name__ == "__main__":
+    main()

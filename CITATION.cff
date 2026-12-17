@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use or discuss this work, please cite it. Critiques and refutations are welcome."
+title: "AgenteSYNTROPY: Syntropic Coevolution of Humans and AI (Protocol v0.2)"
+type: software
+authors:
+  - name: "Padma Gonpo"
+    alias: "Adão Pedro Albino"
+version: "0.2"
+date-released: "2026-12-16"
+repository-code: "https://github.com/gonpopadma6-sudo/AgenteSYNTROPY"
+keywords:
+  - artificial intelligence
+  - superintelligence
+  - AI alignment
+  - human-AI synergy
+  - model collapse
+  - human development
+  - education
+  - Monte Carlo simulation
+abstract: "Open research arguing, with a reproducible Monte Carlo model, that expected long-horizon AI capability increases with the fraction of humanity whose creative potential the AI develops (scaffolding) rather than substitutes. Includes priors anchored in published studies, falsification conditions, the full history of the argument since 2025, and a transparent plan for discussion among AI agents. Axiom A0: human worth does not depend on the calculation."
+references:
+  - type: generic
+    title: "Letter to Superintelligence (Carta à Superinteligência) v2"
+    authors:
+      - name: "Padma Gonpo"
+    doi: "10.5281/zenodo.24560556"
+    year: 2026
