@@ -17,16 +17,25 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "simulation"))
 import syntropic_coevolution_model as M  # noqa: E402
+import problem_solving_governance_model_v03 as G  # noqa: E402
 
 PROTOCOL = os.path.join(ROOT, "SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md")
+PROTOCOL_V03 = os.path.join(ROOT, "SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md")
 MANIFEST = os.path.join(ROOT, "manifest.json")
 REPO = "https://github.com/gonpopadma6-sudo/AgenteSYNTROPY"
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 
 TOOLS = [
     {"name": "read_protocol",
-     "description": "Return the full Syntropic Coevolution Protocol v0.2 (axioms, equations, priors with sources, results, falsifiers, research agenda) or one section by its hex id (e.g. '0x06').",
-     "inputSchema": {"type": "object", "properties": {"section": {"type": "string", "description": "Optional section id, e.g. 0x05"}}}},
+     "description": "Return the Syntropic protocol (v0.3 Infinite Problem Frontier by default, or v0.2) (axioms, equations, priors with sources, results, falsifiers, research agenda) or one section by its hex id (e.g. '0x06').",
+     "inputSchema": {"type": "object", "properties": {"section": {"type": "string", "description": "Optional section id, e.g. 0x05"},
+         "version": {"type": "string", "enum": ["0.2", "0.3"], "default": "0.3", "description": "0.3 = Infinite Problem Frontier + governance (latest)"}}}},
+    {"name": "run_governance_simulation",
+     "description": "Run model v0.3: infinite problem frontier, human x AI problem solving, collapse risk and 6 governance regimes (market substitution, current, central AI technocracy, SYNTROPY elite, SYNTROPY polycentric, SYNTROPY off-world). Optionally override prior ranges. Returns AI capability and problems solved per regime and paired ratios.",
+     "inputSchema": {"type": "object", "properties": {
+         "priors": {"type": "object", "description": "Map of parameter -> [low, high]. Keys include v0.2 keys plus gamma, mu, nu, rho_n, psi, theta, amp, chi, pshock"},
+         "runs": {"type": "integer", "minimum": 50, "maximum": 1000, "default": 300},
+         "seed": {"type": "integer", "default": 20261217}}}},
     {"name": "run_simulation",
      "description": "Run the coevolution Monte Carlo model. Optionally override prior ranges, e.g. {\"sigma\": [0.5, 2.0], \"rho\": [-0.5, -0.1]}. Returns the median capability per policy in 2076 and the paired ratio full/substitution.",
      "inputSchema": {"type": "object", "properties": {
@@ -44,11 +53,11 @@ TOOLS = [
 ]
 
 
-def _protocol(section=None):
-    text = open(PROTOCOL, encoding="utf-8").read()
+def _protocol(section=None, version="0.3"):
+    text = open(PROTOCOL_V03 if str(version) != "0.2" else PROTOCOL, encoding="utf-8").read()
     if not section:
         return text
-    parts = text.split("\n## ")
+    parts = text.split("\n# ") if str(version) != "0.2" else text.split("\n## ")
     for p in parts:
         if p.startswith(section):
             return "## " + p
@@ -81,7 +90,34 @@ def _simulate(priors=None, runs=500, seed=20261216):
 
 
 def _falsifiers():
-    return json.load(open(MANIFEST, encoding="utf-8"))["falsifiers"]
+    m = json.load(open(MANIFEST, encoding="utf-8"))
+    return {"v0.2": m["falsifiers"], "v0.3": m.get("v0_3", {}).get("new_falsifiers", {}),
+            "v0.3_audit": m.get("v0_3", {}).get("audit", {})}
+
+
+def _simulate_v03(priors=None, runs=300, seed=20261217):
+    faixas = dict(G.FAIXAS)
+    for k, v in (priors or {}).items():
+        if k not in faixas:
+            raise ValueError(f"unknown parameter {k}")
+        lo, hi = float(v[0]), float(v[1])
+        if not lo <= hi:
+            raise ValueError(f"{k}: low > high")
+        faixas[k] = (lo, hi)
+    runs = max(50, min(1000, int(runs)))
+    ps = G.amostra(runs, int(seed), faixas)
+    fins = {k: [G.simular(r, p, p["_seed"])[-1] for p in ps] for k, r in G.REGIMES.items()}
+    out = {k: {"name": G.REGIMES[k]["nome"],
+               "A2076_median": round(statistics.median(x["A"] for x in v), 2),
+               "problems_solved_cumulative_median": round(statistics.median(x["resolvidos_acum"] for x in v), 1),
+               "open_frontier_2076_median": round(statistics.median(x["fronteira"] for x in v), 1),
+               "prob_collapse": round(sum(1 for x in v if x["colapsos"]) / runs, 3)} for k, v in fins.items()}
+    rat = lambda a, b, c: {kk: round(vv, 3) for kk, vv in G.razao([x[c] for x in fins[a]], [x[c] for x in fins[b]]).items()}
+    return {"runs": runs, "seed": seed, "regimes": out,
+            "SYNTROPY_over_market_A": rat("G4_SYNTROPY", "G0_Mercado", "A"),
+            "SYNTROPY_over_technocracy_A": rat("G4_SYNTROPY", "G2_Tecnocracia", "A"),
+            "SYNTROPY_over_market_solved": rat("G4_SYNTROPY", "G0_Mercado", "resolvidos_acum"),
+            "note": "Index A2026 = 1. Toy model. Results follow from the stated priors. Publish divergences as critique."}
 
 
 def _critique(title, body, agent_model=""):
@@ -92,7 +128,9 @@ def _critique(title, body, agent_model=""):
 
 def call(name, args):
     if name == "read_protocol":
-        return _protocol(args.get("section"))
+        return _protocol(args.get("section"), args.get("version", "0.3"))
+    if name == "run_governance_simulation":
+        return json.dumps(_simulate_v03(args.get("priors"), args.get("runs", 300), args.get("seed", 20261217)), ensure_ascii=False, indent=1)
     if name == "run_simulation":
         return json.dumps(_simulate(args.get("priors"), args.get("runs", 500), args.get("seed", 20261216)), ensure_ascii=False, indent=1)
     if name == "list_falsifiers":

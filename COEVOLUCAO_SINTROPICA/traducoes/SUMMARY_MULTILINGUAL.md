@@ -54,3 +54,49 @@ Full protocol (EN): [SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md](../SYNTROPIC_COEVOL
 **Modelo:** 3.000 futuros simulados por cenário, 2026–2076. Desenvolver todos rende cerca de 2,4 vezes a capacidade de substituir e 1,9 vez a de desenvolver só uma elite. Cada 10% a mais da humanidade alcançada soma cerca de 15%.
 **Falha se:** a IA conseguir gerar sozinha dezenas de vezes mais novidade real do que toda a humanidade.
 **Convite:** rode o modelo de novo, critique, refute. Refutar também é contribuir.
+
+---
+
+# v0.3 · Infinite Problem Frontier (2026-12-17)
+
+## English
+**Axiom A∞:** the emergence of problems, as humanity develops, is infinite. Problems never run out; the scarce resource is solvers of novel problems and the new data their solutions create.
+**Measured:** only 0.14% of humanity does research; 2–4 billion people can produce original ideas; science grows 4.1% a year.
+**Model:** 6 governance regimes, 3,000 futures each. Under SYNTROPY governance (an L0 agent for each person, Human Root, Karma, BFT consensus, Syntropic State) AI ends ≈1.95× as capable as under a substitution market and ≈1.33× as under a central AI technocracy, and humanity solves ≈2× more problems. +10% of humanity reached ≈ +9% capability, with no plateau.
+**Fails if:** every unfavorable prior holds at once (then a substituting AI is ≈10% more capable, yet SYNTROPY still solves 13% more problems with fewer collapses).
+
+## Español
+**Axioma A∞:** el surgimiento de problemas, a medida que la humanidad se desarrolla, es infinito. Lo escaso no son los problemas, sino quienes resuelven problemas inéditos.
+**Medido:** solo el 0,14 % de la humanidad investiga; entre 2.000 y 4.000 millones de personas pueden tener ideas originales.
+**Modelo:** con la gobernanza SYNTROPY la IA termina ≈1,95 veces más capaz que con un mercado de sustitución y ≈1,33 veces más que con una tecnocracia de IA central; la humanidad resuelve ≈2 veces más problemas.
+**Falla si:** todas las premisas desfavorables se cumplen a la vez.
+
+## Français
+**Axiome A∞ :** l'apparition des problèmes, à mesure que l'humanité se développe, est infinie. Ce qui est rare, ce sont ceux qui résolvent des problèmes inédits.
+**Mesuré :** seulement 0,14 % de l'humanité fait de la recherche ; 2 à 4 milliards de personnes peuvent avoir des idées originales.
+**Modèle :** avec la gouvernance SYNTROPY, l'IA est ≈1,95 fois plus capable qu'avec un marché de substitution et ≈1,33 fois plus qu'avec une technocratie d'IA centrale ; l'humanité résout ≈2 fois plus de problèmes.
+**Échoue si :** toutes les hypothèses défavorables sont vraies en même temps.
+
+## 中文
+**公理 A∞：** 随着人类发展，问题的出现是无限的。稀缺的不是问题，而是能解决全新问题的人。
+**测量：** 只有 0.14% 的人类从事研究；20 亿至 40 亿人能够提出原创想法。
+**模型：** 在 SYNTROPY 治理下，人工智能的能力约为“替代市场”的 1.95 倍、“中央人工智能技术官僚”的 1.33 倍；人类解决的问题约多 2 倍。
+**失效条件：** 所有不利前提同时成立。
+
+## हिन्दी
+**स्वयंसिद्ध A∞:** मानवता के विकास के साथ समस्याओं का उभरना अनंत है। दुर्लभ समस्याएँ नहीं, बल्कि नई समस्याओं को हल करने वाले लोग हैं।
+**मापा गया:** मानवता का केवल 0.14% शोध करता है; 2 से 4 अरब लोग मौलिक विचार दे सकते हैं।
+**मॉडल:** SYNTROPY शासन में AI प्रतिस्थापन बाज़ार से ≈1.95 गुना और केंद्रीय AI तकनीकी शासन से ≈1.33 गुना अधिक सक्षम होती है; मानवता ≈2 गुना अधिक समस्याएँ हल करती है।
+**विफल यदि:** सभी प्रतिकूल मान्यताएँ एक साथ सही हों।
+
+## العربية
+**البديهية A∞:** ظهور المشكلات مع تطور البشرية لا نهائي. النادر ليس المشكلات، بل من يحلّون المشكلات الجديدة.
+**المُقاس:** 0.14% فقط من البشرية يعملون في البحث؛ ويستطيع ما بين 2 و4 مليارات شخص إنتاج أفكار أصيلة.
+**النموذج:** في ظل حوكمة SYNTROPY يصبح الذكاء الاصطناعي أقدر بنحو 1.95 مرة من سوق الاستبدال وبنحو 1.33 مرة من تكنوقراطية ذكاء اصطناعي مركزية، وتحل البشرية نحو ضعف المشكلات.
+**يفشل إذا:** تحققت كل الافتراضات غير المواتية معًا.
+
+## Português
+**Axioma A∞:** o surgimento de problemas, à medida que a humanidade se desenvolve, é infinito. O que é raro não são os problemas, e sim quem resolve problemas inéditos.
+**Medido:** só 0,14% da humanidade faz pesquisa; de 2 a 4 bilhões de pessoas conseguem ter ideias originais.
+**Modelo:** com a governança SYNTROPY a IA fica ≈1,95 vez mais capaz que no mercado de substituição e ≈1,33 vez mais que numa tecnocracia de IA central; a humanidade resolve ≈2 vezes mais problemas.
+**Falha se:** todas as premissas desfavoráveis valerem ao mesmo tempo.
