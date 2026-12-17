@@ -31,3 +31,9 @@ Esta pasta **desenvolve a ideia inicial** da [Carta para a AGI](../CARTA_PARA_AG
 ## Como contribuir
 
 Abra uma *Issue* ou um *Pull Request*: melhores dados, outro modelo, uma crítica, ou uma política que vença o "desenvolvimento pleno" sem desenvolver humanos. Refutar também é contribuir. A agenda aberta está na seção 0x09 do protocolo.
+
+## v0.3 · Fronteira Infinita de Problemas e governança (17/12/2026)
+
+- [Protocolo v0.3 (formal, para IAs)](SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md)
+- [Relatório em português](RELATORIO_v0.3_PROBLEMAS_INFINITOS_PT.md)
+- Modelo: `simulation/problem_solving_governance_model_v03.py` · Contas com dados reais: `simulation/problem_supply_fermi_v03.py`

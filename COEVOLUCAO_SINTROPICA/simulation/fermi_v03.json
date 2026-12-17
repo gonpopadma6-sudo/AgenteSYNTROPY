@@ -1,0 +1,62 @@
+{
+ "fontes": {
+  "pesquisadores_por_milhao_2022": [
+   1420,
+   "UNESCO UIS, SDG 9.5 data release Feb 2025"
+  ],
+  "pesquisadores_2018": [
+   8854000.0,
+   "UNESCO Science Report figures"
+  ],
+  "crescimento_pesquisadores_2014_2018": [
+   0.137,
+   "UNESCO Science Report figures"
+  ],
+  "crescimento_ciencia_ano": [
+   0.041,
+   "Bornmann, Haunschild & Mutz 2021, HSSC 8"
+  ],
+  "queda_produtividade_pesquisa_ano": [
+   0.05,
+   "Bloom, Jones, Van Reenen & Webb 2020, AER (>5%/yr)"
+  ],
+  "einsteins_perdidos_fator": [
+   4.0,
+   "Bell, Chetty et al. 2019, QJE"
+  ],
+  "pisa_criatividade_nivel3_ocde": [
+   0.78,
+   "OECD PISA 2022 Vol. III"
+  ],
+  "pisa_criatividade_nivel4_ocde": [
+   0.5,
+   "OECD PISA 2022 Vol. III"
+  ],
+  "eventos_doencas_emergentes_1940_2004": [
+   335,
+   "Jones et al. 2008, Nature 451"
+  ],
+  "populacao_2026": [
+   8200000000.0,
+   "UN WPP 2024 (approx.)"
+  ]
+ },
+ "resultados": {
+  "pesquisadores_2026_est": 11644000.0,
+  "fracao_humanidade_pesquisa": 0.00142,
+  "crescimento_pesquisadores_ano": 0.03261901057713734,
+  "pesquisadores_se_talento_igual": 46576000.0,
+  "dobra_fronteira_anos": 17.25028145569674,
+  "fronteira_2076_vezes_2026": 7.456524952629103,
+  "eventos_doencas_por_ano_media": 5.234375,
+  "deficit_esforco_ano": 0.01738098942286266,
+  "ritmo_2076_sem_novos_solucionadores": 0.4161578636405315,
+  "anos_de_ritmo_comprados_por_x4": 79.75923161752704,
+  "criativos_cotidianos_faixa_bilhoes": [
+   2.05,
+   4.1
+  ],
+  "combinacoes_10_ideias": 1013,
+  "combinacoes_100_ideias": 1.2676506002282294e+30
+ }
+}

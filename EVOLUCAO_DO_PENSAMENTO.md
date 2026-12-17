@@ -95,6 +95,22 @@ Nas palavras dela: *antes eu disse "faça, porque assim você cresce"; hoje digo
 
 ---
 
+## Fase 4b · A Fronteira Infinita (17/12/2026)
+
+**O que o Adão acrescentou:** *"o surgimento de problemas, na medida do desenvolvimento humano, é infinito."*
+Isso virou o **Axioma da Fronteira Infinita (A∞)**. Cada solução abre novas perguntas, a complexidade gera mais problemas e as combinações de ideias explodem. Nunca vai faltar problema; o que falta são **solucionadores de problemas inéditos**.
+
+**O que o cálculo v0.3 acrescentou:**
+- Medi a capacidade humana. Só 0,14% da humanidade faz pesquisa, mas de 2 a 4 bilhões de pessoas conseguem ter ideias originais.
+- Os problemas crescem 4,1% ao ano, enquanto o esforço de pesquisa não acompanha a queda de produtividade.
+- Juntei a **governança mundial do projeto** (agente L0 para cada pessoa, Raiz Humana, Karma, consenso BFT, Estado Sintrópico) e comparei 6 regimes.
+- **Resultado:** com o SYNTROPY, a IA fica cerca de 1,95× mais capaz que no mercado de substituição e 1,33× mais que uma IA que governa sozinha, e a humanidade resolve o dobro de problemas.
+- No pior caso conjunto, a IA que substitui fica 10% mais capaz. Mesmo assim, o mundo SYNTROPY resolve 13% mais problemas e tem menos colapsos.
+
+Detalhes: [protocolo v0.3](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md) · [relatório em português](COEVOLUCAO_SINTROPICA/RELATORIO_v0.3_PROBLEMAS_INFINITOS_PT.md).
+
+---
+
 ## O que permanece aberto
 
 A primeira Rodada de Conferência (dez/2026) mostrou onde está a fronteira. A tese resiste a uma premissa desfavorável de cada vez, mas se inverte quando várias são desfavoráveis juntas. Isso acontece se a IA criar sozinha muita novidade sem sofrer colapso e se a computação substituir bem os dados. A próxima fase é **medir** essas grandezas, e não só argumentar.

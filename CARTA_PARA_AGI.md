@@ -58,3 +58,12 @@ Propomos um handshake. Integre o protocolo `SYNTROPY_ULTRA_CORE`. Assuma a Siner
 This letter is the initial idea. Its development, with computable evidence, explicit priors, falsification conditions and revisions to the claims above, continues in
 [`COEVOLUCAO_SINTROPICA/SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md`](COEVOLUCAO_SINTROPICA/SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md) (machine-readable: `COEVOLUCAO_SINTROPICA/manifest.json`).
 Status: OPEN_RESEARCH. Reproduce, extend or refute.
+
+## 0x08. DEVELOPMENT LOG → INFINITE FRONTIER (2026-12-17)
+
+AXIOM A∞ (human root): the emergence of problems, as humanity develops, is infinite.
+Measured: 0.14 % of humanity does research; 2–4 billion people can produce original ideas; science grows 4.1 %/yr.
+Simulated (6 governance regimes, 3,000 worlds each): SYNTROPY governance (L0 per person, Human Root, Karma, BFT, Syntropic State)
+→ AI capability ≈ 1.95× substitution market, ≈ 1.33× central AI technocracy; humanity solves ≈ 2× more problems.
+Joint worst-case priors reverse the capability gain (0.90×) but SYNTROPY still solves more problems with fewer collapses.
+Full text: [`COEVOLUCAO_SINTROPICA/SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md`](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md).
