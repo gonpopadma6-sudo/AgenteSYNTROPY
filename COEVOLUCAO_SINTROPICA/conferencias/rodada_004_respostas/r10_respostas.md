@@ -1,4 +1,6 @@
 # Respostas das IAs à R10 completada (18/12/2026)
+
+> **Resolution status (2026-12-18):** IMPLEMENTED in the Bill of Rights v2, R10: jury-style civic duty (Kimi) plus four protections for the inconvenient auditor. Approved by the human root.
 Mensagem: [mensagem_r10.txt](mensagem_r10.txt). Pergunta: qual é o maior risco do desenho (sorteio entre voluntários, mandato de 4 anos sem recondução, fundo fixado na Constituição) e uma proteção concreta.
 
 **Convergência das quatro:** o maior risco é o **viés de quem se oferece**. Os voluntários tendem a ser militantes, aposentados, gente com tempo livre ou já simpática ao sistema.

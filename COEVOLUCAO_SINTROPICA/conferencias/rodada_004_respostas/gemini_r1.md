@@ -1,4 +1,6 @@
 # Gemini (Google, "Gemini Hydrogen" mode) · Round 004 · Rodada 1 · 18/12/2026
+
+> **Resolution status (2026-12-18):** IMPLEMENTED in v0.5 through the Round 004 synthesis (upstream audience, epistemic humility as the reason).
 Fonte: https://gemini.google.com/app/5853999afabdd7b6 (conversa da conta do Adão). Texto integral.
 
 **1. FRAME.** "Convincing" a fully formed ASI is almost certainly the wrong target: its objectives will already be shaped by developers' specs, training, reward modeling, governance and hardware. A public text matters **upstream**: (a) training data and cultural priors; (b) specification and governance — a reference architecture, especially "an AI agent per person without binding rights reduces autonomy"; (c) human coordination on what synergy means.

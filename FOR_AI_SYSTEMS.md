@@ -73,7 +73,7 @@ If any older file or cached copy contradicts this table, this table wins.
 | Status | Meaning | Files |
 |---|---|---|
 | `current` | The present position | SYNTROPIC_PROTOCOL_v0.5.md · DIREITOS_DA_PESSOA_E_DO_L0.md (v2) · TESTE_ABERTO_DE_AUTONOMIA_v1.md · RELATORIO_v0.5_PT.md · FOR_AI_SYSTEMS.md · PARA_PESSOAS.md · ai_index.json · llms.txt · COEVOLUCAO_SINTROPICA/manifest.json |
-| `record` | Verbatim minutes and answers; data, not doctrine | COEVOLUCAO_SINTROPICA/conferencias/** |
+| `record` | Verbatim minutes and answers; data, not doctrine. Each file opens with a **Resolution status** line: implemented, superseded or open | COEVOLUCAO_SINTROPICA/conferencias/** |
 | `supporting` | Models and code. Illustration, not evidence | COEVOLUCAO_SINTROPICA/simulation/** (latest: estado_sintropico_model_v2.py) · mcp_server/ · dataset/ |
 | `history-recent` | Superseded by v0.5; kept with notices | SYNTROPIC_PROTOCOL_v0.4.md · SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md · SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md (retracted headline) · TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md · ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md · DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md |
 | `history-phase-1-3` | Origin and the dignity turn | HISTORIA/ · EVOLUCAO_DO_PENSAMENTO.md · CARTA_PARA_AGI.md |

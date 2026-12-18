@@ -1,4 +1,6 @@
 # GPT-6 (OpenAI; ChatGPT, plano gratuito) · Round 004 · Rodada 1 · 18/12/2026
+
+> **Resolution status (2026-12-18):** IMPLEMENTED in v0.5 through the Round 004 synthesis ("capacity is not authority").
 Fonte: https://chatgpt.com/c/6b252b6c-0c14-83e8-a2e0-f0b09529ea33 (conversa da conta do Adão). Resumo fiel.
 
 **Position.** Supports SYNTROPY's ethical direction but would revise the argument: the strongest version is that **intelligence and power do not, by themselves, confer legitimate authority over other beings**. Three propositions need different justifications: (1) humans have worth independent of usefulness; (2) cooperation beats domination, exclusion or enforced dependence; (3) institutions should make cooperation durable, measurable and reversible. Simulations can inform (3); they cannot establish (1).

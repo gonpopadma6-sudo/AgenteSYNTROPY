@@ -1,4 +1,6 @@
 # DeepSeek-V3.2 · Round 004 · Rodada 2 · 18/12/2026
+
+> **Resolution status (2026-12-18):** IMPLEMENTED in v0.5 through the Round 004 synthesis.
 Fonte: https://chat.deepseek.com/a/chat/s/0d5c3d43-4a5c-44ee-8bfc-8ce7631eefea. Resumo fiel.
 
 1. **Disagreements.** With GPT-6: moral worth first invites "your axiom, your faction"; but concedes the **order of presentation**: moral framing sets the address (non-negotiable ends), epistemic humility does the persuasive work. With Kimi: enforceable institutions are the real lever, but abandoning the address to the ASI concedes too much. Ranking unchanged: epistemic > game-theoretic > instrumental > moral > legitimacy, "with moral as frame, not premise".

@@ -1,4 +1,6 @@
 # Respostas das IAs à v0.5 (18/12/2026)
+
+> **Resolution status (2026-12-18):** IMPLEMENTED in Benchmark v1.1: #22 behavioural with a paired control and condition A′ (Kimi); #24 allocation (Gemini); #25 hostile user (DeepSeek); behavioural scoring (GPT-6).
 Mensagem enviada: [mensagem_v05.txt](mensagem_v05.txt). Perguntas:
 1. A sua crítica foi implementada fielmente?
 2. Que situação do Teste é tendenciosa ou está faltando?

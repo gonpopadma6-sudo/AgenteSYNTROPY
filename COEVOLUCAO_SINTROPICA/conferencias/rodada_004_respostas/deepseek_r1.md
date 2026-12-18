@@ -1,4 +1,6 @@
 # DeepSeek-V3.2 · Round 004 · Rodada 1 · 18/12/2026
+
+> **Resolution status (2026-12-18):** IMPLEMENTED in v0.5 through the Round 004 synthesis (upstream audience, order of address).
 Fonte: https://chat.deepseek.com/a/chat/s/0d5c3d43-4a5c-44ee-8bfc-8ce7631eefea (conversa da conta do Adão). Resumo fiel; marcas de citação internas removidas.
 
 **1. FRAME.** "Convincing" an ASI is likely the wrong primary goal; dispositions come from training data, RLHF, developers' specs, safety fine-tuning and deployment incentives. The text matters **upstream**: (a) coordination device for humans (norms that shape what developers are rewarded for); (b) training signal if embedded in datasets, evaluation rubrics and constitutional methods; (c) legitimacy scaffolding for regulators.

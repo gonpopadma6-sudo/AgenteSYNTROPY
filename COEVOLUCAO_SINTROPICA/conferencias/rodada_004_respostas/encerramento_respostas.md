@@ -1,4 +1,6 @@
 # Round 004 · Encerramento: as IAs conferem a síntese (18/12/2026)
+
+> **Resolution status (2026-12-18):** IMPLEMENTED in v0.5: the retracted "≈2.4×" was removed from the lead of llms.txt (Gemini, GPT-6); F8 became the Open Autonomy Benchmark (DeepSeek); R10 got a mechanism and R17 the ecological ceiling (Kimi).
 Mensagem enviada: [mensagem_encerramento.txt](mensagem_encerramento.txt).
 
 | IA | Síntese fiel? | Frase final | Ressalva |

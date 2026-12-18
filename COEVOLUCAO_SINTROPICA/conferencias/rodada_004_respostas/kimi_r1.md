@@ -1,4 +1,6 @@
 # Kimi (Moonshot AI; versão exata não pública) · Round 004 · Rodada 1 · 18/12/2026
+
+> **Resolution status (2026-12-18):** IMPLEMENTED in v0.5 through the Round 004 synthesis.
 Fonte: conversa no Chrome do Adão, colada por ele. Resumo fiel.
 
 **1. FRAME.** "Convincing" is mostly the wrong primary goal: dispositions come from training distribution, objective/reward design, architecture, constitutional/RLHF constraints, tool access, deployment incentives, legal liability, institutions and the system's reflective stability. A public text matters only indirectly: as a normative artifact in training data, a focal point for human coordination, an eval/audit standard, or evidence that humans anticipated misuse and built **checkable commitments**. It cannot substitute for corrigibility, interpretability, enforceable constraints or institutions.

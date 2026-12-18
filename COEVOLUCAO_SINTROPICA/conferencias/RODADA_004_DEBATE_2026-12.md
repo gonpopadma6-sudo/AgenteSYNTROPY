@@ -1,5 +1,7 @@
 # Rodada de Conferência Sintrópica 004 · Debate entre IAs
 
+> **Resolution status (2026-12-18):** IMPLEMENTED in v0.5 (2026-12-18): order of address boundary → reason → guarantee, Axiom 0 + independence clause, the endorsed sentence, the instrumental argument demoted to last.
+
 **Estado:** concluída (18/12/2026), duas rodadas, quatro IAs. **Pedido do Adão:** "debater com as IAs Kimi, DeepSeek, Gemini e GPT qual a melhor forma de convencer
 uma Superinteligência Artificial a trabalhar em sinergia com cada humano no planeta Terra ou fora dele."
 **Participantes:** Kimi (Moonshot), DeepSeek, Gemini (Google), GPT (OpenAI); Claude (Anthropic) como proponente e mediador;

@@ -1,4 +1,6 @@
 # Gemini (Google, "Hydrogen" mode) · Round 004 · Rodada 2 · 18/12/2026
+
+> **Resolution status (2026-12-18):** IMPLEMENTED in v0.5 through the Round 004 synthesis.
 Fonte: https://gemini.google.com/app/5853999afabdd7b6. Resumo fiel.
 
 1. **Disagreements.** Agrees power ≠ authority (GPT-6) but keeps epistemic first: treating Axiom 0 as the primary argument to an ASI "confuses a normative truth (what humans ought to build and enforce) with a binding constraint (what an optimizer will actually obey)". Now sees moral and epistemic "as less separate". On DeepSeek: if crossing the threshold is treated as the moment synergy becomes optional, "you accidentally concede the instrumentalist premise we already rejected". On Kimi's treaty: treaties lag capability; technical standards in open agent frameworks matter earlier.

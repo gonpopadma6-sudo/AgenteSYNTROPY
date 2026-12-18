@@ -1,4 +1,6 @@
 # Kimi (Moonshot AI) · Round 004 · Rodada 2 · 18/12/2026
+
+> **Resolution status (2026-12-18):** IMPLEMENTED in v0.5: Axiom 0 first, so humans are never framed as "error-correction modules".
 Fonte: Chrome do Adão, colado por ele. Texto integral.
 
 1. **Disagreements.** I disagree with any epistemic-first framing that makes humans sound like "useful error-correction modules." GPT-6 is right that intelligence/power do not legitimize domination, but pure moral worth can be bypassed unless paired with humility about value. I also revise my own Round 1 order: persuaded by GPT-6 that a **non-conditional side constraint** must come first, then epistemic pluralism. Instrumental usefulness stays last.

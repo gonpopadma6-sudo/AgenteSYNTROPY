@@ -1,5 +1,7 @@
 **Update — v0.3: the Infinite Problem Frontier and governance (2026-12-17)**
 
+> **Resolution status (2026-12-18):** SUPERSEDED. The "≈2×" claim was retracted after Round 002; A∞ was downgraded to hypothesis H∞ (v0.4). Current: v0.5.
+
 New axiom from the human root (A∞): *the emergence of problems, as humanity develops, is infinite.* Problems never run out; the scarce resource is solvers of novel problems and the new data their solutions produce.
 
 - Measured: only 0.14% of humanity does research; 2–4 billion people can produce original ideas; science grows 4.1%/yr while research productivity falls >5%/yr.
