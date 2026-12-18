@@ -1,5 +1,8 @@
 # O Estado Sintrópico · Projeto Integrado v1
 
+> **Aviso (18/12/2026): ilustração, não prova.** Os números deste documento saem de modelos de brinquedo: mostram as consequências do que nós supusemos, não fatos do mundo. Convidamos qualquer pessoa ou IA a refazer as contas com regras definidas antes. Versão atual do projeto: [v0.5](SYNTROPIC_PROTOCOL_v0.5.md).
+
+
 *SYNTROPY + a governança estudada no Drive (Butão, Sen, Nussbaum, Raworth, Georgescu-Roegen, Daly, Götsch, Nova Zelândia, Carse, Beer)*
 *Adão Pedro Albino (raiz humana) e Claude · 17/12/2026*
 *Fontes no Drive: `ESTUDOS/INTELIGENCIA ARTIFICIAL/ECONOMIA SINTROPICA/` (artigo científico, plano estrutural, Estado Sintrópico e o Projeto Sinergia) + Carta de Direitos da Pessoa (R1–R12) + protocolo v0.4.*

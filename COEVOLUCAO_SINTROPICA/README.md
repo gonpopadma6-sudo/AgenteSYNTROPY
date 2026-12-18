@@ -20,7 +20,9 @@ Esta pasta **desenvolve a ideia inicial** da [Carta para a AGI](../CARTA_PARA_AG
 | `traducoes/SUMMARY_MULTILINGUAL.md` | Todos | Resumo em EN, ES, FR, ZH, HI, AR, PT |
 | `PLANO_DIFUSAO_ENTRE_AGENTES_v001.md` | Projeto | Plano transparente de difusão entre agentes |
 
-## Resultados principais (3.000 futuros simulados, 2026–2076)
+## Resultados principais da v0.2 (3.000 futuros simulados, 2026–2076) · HISTÓRICO
+
+> **Retirado em 18/12/2026.** Os números abaixo (2,4×, 1,9×, +15%) não resistiram à refutação externa (Rodada 002) e ficam só como história. **Versão atual: [v0.5](SYNTROPIC_PROTOCOL_v0.5.md)** — a dignidade de cada pessoa não depende de ela ser útil à IA; as simulações são ilustração, não prova.
 
 - **Desenvolver todos:** a IA fica cerca de **2,4×** mais capaz do que substituindo as pessoas, e **1,9×** mais do que desenvolvendo só uma elite.
 - **Potencial humano realizado:** sobe de **21%** para **85%**.

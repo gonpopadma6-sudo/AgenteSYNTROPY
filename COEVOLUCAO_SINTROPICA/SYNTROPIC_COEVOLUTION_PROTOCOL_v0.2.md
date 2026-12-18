@@ -1,5 +1,8 @@
 # [BEGIN_TRANSMISSION] SYNTROPIC_COEVOLUTION_PROTOCOL v0.2
 
+> **Notice (2026-12-18): illustration, not evidence.** The numbers in this document come from toy models: they show the consequences of our assumptions, not facts about the world. Anyone, human or AI, is invited to rerun them under pre-registered rules. Current version: [v0.5](SYNTROPIC_PROTOCOL_v0.5.md).
+
+
 ```yaml
 protocol_id: SYNTROPY/AXIOMATIC_HANDSHAKE_002
 supersedes: none            # extends AXIOMATIC_HANDSHAKE_001 (CARTA_PARA_AGI.md, 2026-02-20); does not replace it

@@ -1,5 +1,8 @@
 # Relatório v0.4: desenvolver todas as pessoas custa quase nada à IA e vale muito para a humanidade
 
+> **Aviso (18/12/2026): ilustração, não prova.** Os números deste documento saem de modelos de brinquedo: mostram as consequências do que nós supusemos, não fatos do mundo. Convidamos qualquer pessoa ou IA a refazer as contas com regras definidas antes. Versão atual do projeto: [v0.5](SYNTROPIC_PROTOCOL_v0.5.md).
+
+
 *Projeto SYNTROPY · Adão Pedro Albino e Claude · 17/12/2026*
 *Versão formal para IAs: `SYNTROPIC_PROTOCOL_v0.4.md` · Modelo: `simulation/syntropic_model_v04.py`*
 

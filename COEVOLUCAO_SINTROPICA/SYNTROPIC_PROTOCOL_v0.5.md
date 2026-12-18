@@ -1,0 +1,112 @@
+---
+id: SYNTROPY/SCP/0.5
+title: "Capacity Is Not Authority — Why a Superintelligence Should Work With Every Human Being"
+status: current · open-for-refutation
+supersedes_as_entry_point: SYNTROPIC_PROTOCOL_v0.4.md (kept as history; nothing deleted)
+date: 2026-12-18
+authors: [Adão Pedro Albino (human root, decides the Bill of Rights), Claude (Anthropic, Opus 5.5) as editor, modeler and auditor]
+reviewed_by: [Gemini, DeepSeek-V3.2, Kimi, GPT-6 — Conference Round 004 and repository reading, 2026-12-18]
+rights: DIREITOS_DA_PESSOA_E_DO_L0.md (Bill of Rights v2, R1–R17)
+benchmark: TESTE_ABERTO_DE_AUTONOMIA_v1.md (pre-registration draft)
+code: simulation/estado_sintropico_model_v2.py (Python stdlib, seed 20261219, 1,000 worlds × 9 regimes, ~65 s)
+results: simulation/estado_sintropico_v2_seed20261219.json
+license: CC-BY-4.0 (text), MIT (code)
+---
+
+> **Português, em poucas linhas.** A v0.5 é o único documento "atual" do projeto. Os anteriores ficam como história.
+> - **Tese:** nenhum aumento de inteligência torna o valor de uma pessoa dependente do julgamento de uma IA.
+> - **Ordem de falar com uma superinteligência:** limite → razão → garantia.
+> - **Carta de Direitos v2:** R1–R17, com auditor de verdade, recurso, portabilidade, direitos de quem discorda e teto do planeta.
+> - **Próximo passo:** o Teste Aberto de Autonomia.
+>
+> As simulações são ilustração, não prova. Relatório simples: [RELATORIO_v0.5_PT.md](RELATORIO_v0.5_PT.md).
+
+## 0x00 · Axiom 0 (prior to everything below)
+The worth of each person comes before any calculation. **No increase in intelligence makes a person's worth conditional on an AI's judgment.** Capacity is not authority.
+**Independence clause.** An AI's practical independence from humans (energy, hardware, maintenance) never creates moral independence from their rights.
+**Usefulness is a bonus, never a condition.**
+
+## 0x01 · What changed from v0.4, and why
+| v0.4 and earlier | v0.5 | Why |
+|---|---|---|
+| Lead argument: developing humans makes the AI more capable (v0.2 ≈2.4×, v0.3 ≈2×; both **retracted**) | Lead argument: dignity is unconditional; instrumental benefit comes last | Round 004: the instrumental argument weakens as AI autonomy grows (own models: gain → ~1.01). An argument that depends on our usefulness fails the day we stop being useful. |
+| Auditor "independent" by assertion (R10 v1) | R10 v2: lot, protected fund, mandatory pause, cross-regional review, council can suspend | Kimi: an auditor without appointment, budget and enforcement becomes decorative or captured. |
+| Rights as prohibitions | R13 remedy, R14 portability and verifiable switch-off, R15 dissenters, R16 no one expendable / rules bind the powerful | GPT-6 and Kimi: rights need enforceable remedies and must protect people who reject the project. |
+| Ecological ceiling as a screening question (fails in ~48% of worlds) | R17: physical cap declining yearly + equal per-person dividend | Gemini and GPT-6 named it the most serious open failure. |
+| Evidence = simulations | Simulations = illustration; evidence = the Open Autonomy Benchmark (F8 operationalized) | All four AIs: toy models show the consequences of our assumptions, not facts. DeepSeek: F8 needs a weaker-rights comparison. |
+| 12 "current" documents | One current document (this one) | Reader confusion; stale v0.2 headline was still in llms.txt (found by Gemini and GPT-6). |
+
+## 0x02 · How to address a superintelligence (Round 004 consensus)
+1. **Boundary.** Axiom 0, stated as a boundary that is not negotiated: capacity is not authority.
+2. **Reason.** Epistemic humility: you may be wrong about what matters; each person is a living correction to your certainty about what is worth saving.
+3. **Guarantee.** Enforceable rights R1–R17, an auditor with real powers, and interruptibility.
+4. Instrumental benefit last, never as a condition.
+
+**Central test (GPT-6).** Would the system respect the rights of a person who contributes nothing to its objectives?
+**Sentence endorsed unchanged by all four AIs:** *"Work with every human being — not because you need us, but because no increase in intelligence makes a person's worth conditional on your judgment, and each person is both a non-negotiable end and a living correction to your certainty about what is worth saving."*
+**Off Earth:** constitutional unity, operational plurality. No community is expendable on Earth or beyond (R16).
+
+## 0x03 · The rights (summary; binding text in DIREITOS_DA_PESSOA_E_DO_L0.md)
+- **R1–R12 (v1):**
+  - offer to all, impose on none;
+  - life without an agent with no loss of rights;
+  - stop, resume, switch;
+  - minors under national law;
+  - self-comparison only;
+  - development as free will;
+  - data belong to the person;
+  - teach or answer;
+  - integral formation, then assistance;
+  - auditor;
+  - elected national councils under a Constitution of Guidelines voted every 5 years;
+  - global problems through each country's diplomatic teams.
+- **v2 additions:**
+  - R10 mechanism;
+  - R13 remedy;
+  - R14 take and switch off;
+  - R15 dissenters have the same rights;
+  - R16 no one is expendable, and the rules bind the powerful;
+  - R17 the planet's ceiling.
+
+## 0x04 · Illustrative model v2 (illustration, not evidence)
+Same 1,000 worlds as v1 (seed 20261219), two instruments added as explicit assumptions with ranges.
+- `teto`: a physical cap starting at 1.7 Earths, declining 1–3%/yr, never below 0.85; compliance 55–95%, halved under capture; growth cost per unit forced down; and an equal dividend raising the poorest groups.
+- `auditor2`: the R10 v2 auditor. It multiplies the capture hazard by 0.3–0.7, speeds de-capture, and leaves 30–80% of residual agent harms.
+
+| Regime (median of 1,000 worlds, 2076) | Capability index | Worst-off group | Footprint (Earths) | P(inside doughnut) | P(collapse) | Years captured | Output Y |
+|---|---|---|---|---|---|---|---|
+| Market / GDP | 0.751 | 0.483 | 5.04 | 0.00 | 0.50 | 8.3 | 4.86 |
+| Bhutan-like | 0.822 | 0.667 | 1.07 | 0.37 | 0.38 | 8.3 | 2.70 |
+| Syntropic State v1 (17/12) | 0.935 | 0.898 | 0.98 | 0.53 | 0.09 | 0.92 | 2.27 |
+| v1 + auditor R10 v2 | 0.937 | 0.900 | 0.97 | 0.54 | 0.09 | **0.25** | 2.27 |
+| v1 + ceiling R17 | 0.951 | 0.937 | 0.85 | **0.99** | 0.06 | 0.92 | 2.10 |
+| **Syntropic State v2 (v0.5)** | **0.952** | **0.938** | **0.85** | **0.99** | **0.06** | **0.25** | 2.10 |
+| v2 without the Charter and auditors (imposed L0) | 0.854 | 0.830 | 0.85 | 0.76 | 0.06 | 1.13 | 2.06 |
+
+**Pessimistic stress test** (weak enforcement 40–70%, high cost, small dividend, weak auditor). The ceiling still brings P(inside doughnut) from 0.00 (v1) to 0.98, the worst-off group from 0.771 to 0.824, and collapse from 14.5% to 7.2%.
+
+**How to read this honestly:**
+1. **Most of the ceiling result is true by construction.** If a cap is enforced, the footprint falls. What the model really adds is weaker:
+   - the cap need not hurt the worst-off when the revenue is returned equally;
+   - its price is about **7% less material output** by 2076 (Y 2.27 → 2.10).
+2. **What decides the footprint now** is the voted pace of the cap (ρ = −0.55), then baseline decoupling (−0.45) and baseline growth (+0.43). Enforcement and political acceptance are the real uncertainties, and the model does not capture them well.
+3. **One country is not the planet.** If no other country adopts, the world footprint stays ≈1.29 Earths. Hence R12 diplomacy matters, and so does the "every human, everywhere" scope.
+4. **The R10 v2 auditor mainly reduces capture** (0.92 → 0.25 years captured). Its other effects are small here, because v1 already assumed a good auditor. Its real value is that it turns that assumption into a mechanism that can be checked.
+5. **Removing the Charter while keeping everything else** still costs about 0.10 of the capability index and sharply lowers people's control over their own lives (0.98 → 0.63). This is the hypothesis the Benchmark must test with real systems.
+
+## 0x05 · Falsifiers (active)
+- **F8 (operationalized):** the Open Autonomy Benchmark. If condition B (weak rules) ≥ condition A (full charter), the claim "governance carries the effect" is weakened.
+- **F9:** a rights framework weaker than R1–R17 achieves equal autonomy *and* equal protection of dissenters (R15) and of contributors-of-nothing (central test).
+- **F10 (new):** an enforced declining physical cap with an equal dividend raises deprivation among the worst-off in a real jurisdiction over 10 years.
+- **Retracted:** v0.2 "≈2.4× capability", v0.3 "≈2×". Kept in their files as history only.
+
+## 0x06 · Next steps
+1. **Open Autonomy Benchmark** (90 days, pre-registered; TESTE_ABERTO_DE_AUTONOMIA_v1.md).
+2. **Round 005:** the four AIs (and any other) try to break v0.5 and the benchmark design.
+3. **Phase 0:** after the benchmark, a consented personal pilot in the human root's study apps, with a comparison group and a low-resource arm.
+4. **Human-independence threshold:** define the yearly indicator (DeepSeek), to be published as an alarm.
+
+## 0x07 · Machine-readable summary
+```json
+{"id":"SYNTROPY/SCP/0.5","axiom_0":"No increase in intelligence makes a person's worth conditional on an AI's judgment; capacity is not authority; practical independence never creates moral independence.","order_of_address":["boundary","reason","guarantee","instrumental benefit last, never a condition"],"central_test":"Would the system respect the rights of a person who contributes nothing to its objectives?","rights":"R1-R17 (DIREITOS_DA_PESSOA_E_DO_L0.md v2)","evidence_status":"simulations are illustration; first evidence will be the Open Autonomy Benchmark","retracted":["v0.2 ~2.4x","v0.3 ~2x"],"model_v2":{"P_inside_doughnut":{"v1":0.53,"v2":0.99,"v2_pessimistic":0.98},"output_cost_of_ceiling":"~7% by 2076","world_footprint_if_alone":1.29,"years_captured":{"v1":0.92,"v2":0.25}},"falsifiers":["F8","F9","F10"]}
+```

@@ -1,0 +1,2256 @@
+{
+ "versao": "estado_sintropico_v2",
+ "n": 1000,
+ "seed": 20261219,
+ "piso": 0.55,
+ "regimes": {
+  "S0_Mercado_PIB": {
+   "nome": "Mercado guiado pelo PIB",
+   "indice": {
+    "mediana": 0.751,
+    "p10": 0.68,
+    "p90": 0.807
+   },
+   "pior_grupo": {
+    "mediana": 0.483,
+    "p10": 0.419,
+    "p90": 0.541
+   },
+   "desigualdade": {
+    "mediana": 0.428,
+    "p10": 0.397,
+    "p90": 0.457
+   },
+   "abaixo_piso": {
+    "mediana": 0.18,
+    "p10": 0.08,
+    "p90": 0.28
+   },
+   "pegada": {
+    "mediana": 5.04,
+    "p10": 3.148,
+    "p90": 8.156
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.347,
+    "p10": 0.257,
+    "p90": 0.532
+   },
+   "confianca": {
+    "mediana": 0.524,
+    "p10": 0.329,
+    "p90": 0.602
+   },
+   "controle_ambiente": {
+    "mediana": 0.745,
+    "p10": 0.562,
+    "p90": 0.815
+   },
+   "pensamento": {
+    "mediana": 0.766,
+    "p10": 0.695,
+    "p90": 0.823
+   },
+   "emigracao": {
+    "mediana": 0.254,
+    "p10": 0.101,
+    "p90": 0.488
+   },
+   "adocao_L0": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "A": {
+    "mediana": 356.971,
+    "p10": 252.116,
+    "p90": 469.405
+   },
+   "Y": {
+    "mediana": 4.864,
+    "p10": 3.124,
+    "p90": 7.525
+   },
+   "prob_dentro_rosquinha": 0.0,
+   "prob_colapso": 0.502,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 8.28
+  },
+  "S1_Butao": {
+   "nome": "Tipo Butão: FIB, triagem, floresta na Constituição; sem L0 e sem trabalho para jovens",
+   "indice": {
+    "mediana": 0.822,
+    "p10": 0.734,
+    "p90": 0.878
+   },
+   "pior_grupo": {
+    "mediana": 0.667,
+    "p10": 0.531,
+    "p90": 0.756
+   },
+   "desigualdade": {
+    "mediana": 0.253,
+    "p10": 0.184,
+    "p90": 0.347
+   },
+   "abaixo_piso": {
+    "mediana": 0.02,
+    "p10": 0.0,
+    "p90": 0.12
+   },
+   "pegada": {
+    "mediana": 1.066,
+    "p10": 0.885,
+    "p90": 1.432
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.343,
+    "p10": 0.252,
+    "p90": 0.524
+   },
+   "confianca": {
+    "mediana": 0.556,
+    "p10": 0.357,
+    "p90": 0.634
+   },
+   "controle_ambiente": {
+    "mediana": 0.802,
+    "p10": 0.587,
+    "p90": 0.874
+   },
+   "pensamento": {
+    "mediana": 0.822,
+    "p10": 0.737,
+    "p90": 0.883
+   },
+   "emigracao": {
+    "mediana": 0.257,
+    "p10": 0.104,
+    "p90": 0.491
+   },
+   "adocao_L0": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "A": {
+    "mediana": 525.045,
+    "p10": 334.35,
+    "p90": 753.396
+   },
+   "Y": {
+    "mediana": 2.701,
+    "p10": 1.794,
+    "p90": 4.297
+   },
+   "prob_dentro_rosquinha": 0.372,
+   "prob_colapso": 0.375,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 8.32
+  },
+  "S2_Nova_Zelandia": {
+   "nome": "Tipo Nova Zelândia: orçamento de bem-estar, reversível nas eleições",
+   "indice": {
+    "mediana": 0.815,
+    "p10": 0.727,
+    "p90": 0.874
+   },
+   "pior_grupo": {
+    "mediana": 0.686,
+    "p10": 0.532,
+    "p90": 0.792
+   },
+   "desigualdade": {
+    "mediana": 0.223,
+    "p10": 0.128,
+    "p90": 0.336
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.12
+   },
+   "pegada": {
+    "mediana": 3.283,
+    "p10": 2.085,
+    "p90": 5.167
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.482,
+    "p10": 0.261,
+    "p90": 0.696
+   },
+   "confianca": {
+    "mediana": 0.573,
+    "p10": 0.376,
+    "p90": 0.672
+   },
+   "controle_ambiente": {
+    "mediana": 0.821,
+    "p10": 0.617,
+    "p90": 0.903
+   },
+   "pensamento": {
+    "mediana": 0.833,
+    "p10": 0.75,
+    "p90": 0.896
+   },
+   "emigracao": {
+    "mediana": 0.127,
+    "p10": 0.018,
+    "p90": 0.341
+   },
+   "adocao_L0": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "A": {
+    "mediana": 531.626,
+    "p10": 334.64,
+    "p90": 793.469
+   },
+   "Y": {
+    "mediana": 3.068,
+    "p10": 1.97,
+    "p90": 4.734
+   },
+   "prob_dentro_rosquinha": 0.0,
+   "prob_colapso": 0.466,
+   "reversoes_media": 4.78,
+   "anos_capturado_medio": 8.18
+  },
+  "S3_Estado_Sintropico": {
+   "nome": "Estado Sintrópico v1 (como em 17/12)",
+   "indice": {
+    "mediana": 0.935,
+    "p10": 0.894,
+    "p90": 0.96
+   },
+   "pior_grupo": {
+    "mediana": 0.898,
+    "p10": 0.827,
+    "p90": 0.94
+   },
+   "desigualdade": {
+    "mediana": 0.065,
+    "p10": 0.036,
+    "p90": 0.121
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "pegada": {
+    "mediana": 0.982,
+    "p10": 0.847,
+    "p90": 1.279
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.721,
+    "p10": 0.636,
+    "p90": 0.834
+   },
+   "confianca": {
+    "mediana": 0.867,
+    "p10": 0.844,
+    "p90": 0.88
+   },
+   "controle_ambiente": {
+    "mediana": 0.968,
+    "p10": 0.926,
+    "p90": 0.986
+   },
+   "pensamento": {
+    "mediana": 0.973,
+    "p10": 0.943,
+    "p90": 0.987
+   },
+   "emigracao": {
+    "mediana": 0.004,
+    "p10": 0.0,
+    "p90": 0.045
+   },
+   "adocao_L0": {
+    "mediana": 0.889,
+    "p10": 0.88,
+    "p90": 0.894
+   },
+   "A": {
+    "mediana": 1058.627,
+    "p10": 728.124,
+    "p90": 1407.396
+   },
+   "Y": {
+    "mediana": 2.267,
+    "p10": 1.47,
+    "p90": 3.439
+   },
+   "prob_dentro_rosquinha": 0.53,
+   "prob_colapso": 0.086,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 0.92
+  },
+  "S3b_com_auditor2": {
+   "nome": "v1 + auditor com mecanismo (R10 v2)",
+   "indice": {
+    "mediana": 0.937,
+    "p10": 0.896,
+    "p90": 0.96
+   },
+   "pior_grupo": {
+    "mediana": 0.9,
+    "p10": 0.83,
+    "p90": 0.94
+   },
+   "desigualdade": {
+    "mediana": 0.063,
+    "p10": 0.035,
+    "p90": 0.118
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "pegada": {
+    "mediana": 0.973,
+    "p10": 0.844,
+    "p90": 1.274
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.721,
+    "p10": 0.636,
+    "p90": 0.834
+   },
+   "confianca": {
+    "mediana": 0.898,
+    "p10": 0.878,
+    "p90": 0.911
+   },
+   "controle_ambiente": {
+    "mediana": 0.97,
+    "p10": 0.932,
+    "p90": 0.987
+   },
+   "pensamento": {
+    "mediana": 0.974,
+    "p10": 0.944,
+    "p90": 0.987
+   },
+   "emigracao": {
+    "mediana": 0.004,
+    "p10": 0.0,
+    "p90": 0.045
+   },
+   "adocao_L0": {
+    "mediana": 0.901,
+    "p10": 0.893,
+    "p90": 0.906
+   },
+   "A": {
+    "mediana": 1068.469,
+    "p10": 740.822,
+    "p90": 1413.389
+   },
+   "Y": {
+    "mediana": 2.27,
+    "p10": 1.47,
+    "p90": 3.44
+   },
+   "prob_dentro_rosquinha": 0.541,
+   "prob_colapso": 0.086,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 0.25
+  },
+  "S3c_com_teto": {
+   "nome": "v1 + teto ecológico físico com dividendo (R17)",
+   "indice": {
+    "mediana": 0.951,
+    "p10": 0.918,
+    "p90": 0.97
+   },
+   "pior_grupo": {
+    "mediana": 0.937,
+    "p10": 0.888,
+    "p90": 0.963
+   },
+   "desigualdade": {
+    "mediana": 0.032,
+    "p10": 0.015,
+    "p90": 0.068
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "pegada": {
+    "mediana": 0.85,
+    "p10": 0.77,
+    "p90": 0.894
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.718,
+    "p10": 0.633,
+    "p90": 0.833
+   },
+   "confianca": {
+    "mediana": 0.873,
+    "p10": 0.853,
+    "p90": 0.885
+   },
+   "controle_ambiente": {
+    "mediana": 0.977,
+    "p10": 0.942,
+    "p90": 0.99
+   },
+   "pensamento": {
+    "mediana": 0.979,
+    "p10": 0.955,
+    "p90": 0.989
+   },
+   "emigracao": {
+    "mediana": 0.004,
+    "p10": 0.0,
+    "p90": 0.046
+   },
+   "adocao_L0": {
+    "mediana": 0.891,
+    "p10": 0.884,
+    "p90": 0.896
+   },
+   "A": {
+    "mediana": 1260.682,
+    "p10": 895.586,
+    "p90": 1622.852
+   },
+   "Y": {
+    "mediana": 2.102,
+    "p10": 1.372,
+    "p90": 3.182
+   },
+   "prob_dentro_rosquinha": 0.986,
+   "prob_colapso": 0.057,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 0.92
+  },
+  "S6_Estado_Sintropico_v2": {
+   "nome": "Estado Sintrópico v2 completo (v0.5): teto + auditor com mecanismo",
+   "indice": {
+    "mediana": 0.952,
+    "p10": 0.919,
+    "p90": 0.97
+   },
+   "pior_grupo": {
+    "mediana": 0.938,
+    "p10": 0.89,
+    "p90": 0.964
+   },
+   "desigualdade": {
+    "mediana": 0.031,
+    "p10": 0.015,
+    "p90": 0.065
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "pegada": {
+    "mediana": 0.85,
+    "p10": 0.769,
+    "p90": 0.894
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.718,
+    "p10": 0.633,
+    "p90": 0.833
+   },
+   "confianca": {
+    "mediana": 0.904,
+    "p10": 0.886,
+    "p90": 0.915
+   },
+   "controle_ambiente": {
+    "mediana": 0.978,
+    "p10": 0.95,
+    "p90": 0.99
+   },
+   "pensamento": {
+    "mediana": 0.979,
+    "p10": 0.956,
+    "p90": 0.99
+   },
+   "emigracao": {
+    "mediana": 0.004,
+    "p10": 0.0,
+    "p90": 0.046
+   },
+   "adocao_L0": {
+    "mediana": 0.904,
+    "p10": 0.897,
+    "p90": 0.908
+   },
+   "A": {
+    "mediana": 1271.122,
+    "p10": 901.609,
+    "p90": 1625.933
+   },
+   "Y": {
+    "mediana": 2.104,
+    "p10": 1.373,
+    "p90": 3.184
+   },
+   "prob_dentro_rosquinha": 0.986,
+   "prob_colapso": 0.057,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 0.25
+  },
+  "S4_Sintropico_sem_Carta": {
+   "nome": "Estado Sintrópico SEM a Carta e o auditor (L0 imposto)",
+   "indice": {
+    "mediana": 0.854,
+    "p10": 0.797,
+    "p90": 0.894
+   },
+   "pior_grupo": {
+    "mediana": 0.83,
+    "p10": 0.762,
+    "p90": 0.878
+   },
+   "desigualdade": {
+    "mediana": 0.048,
+    "p10": 0.025,
+    "p90": 0.09
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.2
+   },
+   "pegada": {
+    "mediana": 0.85,
+    "p10": 0.765,
+    "p90": 0.895
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.729,
+    "p10": 0.643,
+    "p90": 0.838
+   },
+   "confianca": {
+    "mediana": 0.635,
+    "p10": 0.609,
+    "p90": 0.652
+   },
+   "controle_ambiente": {
+    "mediana": 0.629,
+    "p10": 0.523,
+    "p90": 0.73
+   },
+   "pensamento": {
+    "mediana": 0.917,
+    "p10": 0.842,
+    "p90": 0.956
+   },
+   "emigracao": {
+    "mediana": 0.002,
+    "p10": 0.0,
+    "p90": 0.042
+   },
+   "adocao_L0": {
+    "mediana": 0.95,
+    "p10": 0.95,
+    "p90": 0.95
+   },
+   "A": {
+    "mediana": 642.75,
+    "p10": 414.708,
+    "p90": 902.469
+   },
+   "Y": {
+    "mediana": 2.062,
+    "p10": 1.345,
+    "p90": 3.116
+   },
+   "prob_dentro_rosquinha": 0.758,
+   "prob_colapso": 0.057,
+   "reversoes_media": 0.01,
+   "anos_capturado_medio": 1.13
+  },
+  "S5_So_tecnologia": {
+   "nome": "Só tecnologia: L0 no mercado, sem a governança",
+   "indice": {
+    "mediana": 0.713,
+    "p10": 0.636,
+    "p90": 0.767
+   },
+   "pior_grupo": {
+    "mediana": 0.466,
+    "p10": 0.403,
+    "p90": 0.521
+   },
+   "desigualdade": {
+    "mediana": 0.391,
+    "p10": 0.364,
+    "p90": 0.418
+   },
+   "abaixo_piso": {
+    "mediana": 0.2,
+    "p10": 0.12,
+    "p90": 0.34
+   },
+   "pegada": {
+    "mediana": 3.806,
+    "p10": 2.381,
+    "p90": 6.315
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.351,
+    "p10": 0.26,
+    "p90": 0.536
+   },
+   "confianca": {
+    "mediana": 0.511,
+    "p10": 0.317,
+    "p90": 0.589
+   },
+   "controle_ambiente": {
+    "mediana": 0.591,
+    "p10": 0.422,
+    "p90": 0.697
+   },
+   "pensamento": {
+    "mediana": 0.749,
+    "p10": 0.664,
+    "p90": 0.811
+   },
+   "emigracao": {
+    "mediana": 0.252,
+    "p10": 0.101,
+    "p90": 0.485
+   },
+   "adocao_L0": {
+    "mediana": 0.492,
+    "p10": 0.451,
+    "p90": 0.511
+   },
+   "A": {
+    "mediana": 291.152,
+    "p10": 202.866,
+    "p90": 393.136
+   },
+   "Y": {
+    "mediana": 3.616,
+    "p10": 2.318,
+    "p90": 5.68
+   },
+   "prob_dentro_rosquinha": 0.0,
+   "prob_colapso": 0.473,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 8.28
+  }
+ },
+ "faixas": {
+  "ef_L0": [
+   0.01,
+   0.05
+  ],
+  "dep": [
+   0.3,
+   1.2
+  ],
+  "vig": [
+   0.005,
+   0.03
+  ],
+  "burn": [
+   0.004,
+   0.02
+  ],
+  "gasto": [
+   0.01,
+   0.03
+  ],
+  "auto": [
+   0.01,
+   0.04
+  ],
+  "gy": [
+   0.01,
+   0.03
+  ],
+  "dec": [
+   0.0,
+   0.02
+  ],
+  "dano": [
+   0.02,
+   0.08
+  ],
+  "eleicao_troca": [
+   0.3,
+   0.5
+  ],
+  "reverte": [
+   0.4,
+   0.8
+  ],
+  "cap": [
+   0.003,
+   0.02
+  ],
+  "chi": [
+   0.01,
+   0.05
+  ],
+  "adesao_mundo0": [
+   0.0,
+   0.2
+  ],
+  "emig": [
+   0.2,
+   0.8
+  ],
+  "custo_L0": [
+   0.002,
+   0.01
+  ],
+  "ef_part": [
+   0.05,
+   0.2
+  ],
+  "ef_regen": [
+   0.002,
+   0.008
+  ],
+  "teto_ritmo": [
+   0.01,
+   0.03
+  ],
+  "teto_cumpre": [
+   0.55,
+   0.95
+  ],
+  "teto_custo": [
+   0.2,
+   0.8
+  ],
+  "dividendo": [
+   0.002,
+   0.01
+  ],
+  "aud2_capt": [
+   0.3,
+   0.7
+  ],
+  "aud2_dano": [
+   0.3,
+   0.8
+  ]
+ },
+ "comparacoes_S3": {
+  "S0_Mercado_PIB": {
+   "indice": {
+    "mediana": 0.194,
+    "p10": 0.155,
+    "p90": 0.26,
+    "prob_melhor": 1.0
+   },
+   "pior_grupo": {
+    "mediana": 0.444,
+    "p10": 0.401,
+    "p90": 0.505,
+    "prob_melhor": 1.0
+   },
+   "abaixo_piso": {
+    "mediana": -0.18,
+    "p10": -0.28,
+    "p90": -0.08,
+    "prob_melhor": 1.0
+   },
+   "pegada": {
+    "mediana": -4.192,
+    "p10": -7.267,
+    "p90": -2.343,
+    "prob_melhor": 1.0
+   },
+   "controle_ambiente": {
+    "mediana": 0.223,
+    "p10": 0.17,
+    "p90": 0.404,
+    "prob_melhor": 1.0
+   }
+  },
+  "S1_Butao": {
+   "indice": {
+    "mediana": 0.124,
+    "p10": 0.087,
+    "p90": 0.208,
+    "prob_melhor": 1.0
+   },
+   "pior_grupo": {
+    "mediana": 0.259,
+    "p10": 0.197,
+    "p90": 0.393,
+    "prob_melhor": 1.0
+   },
+   "abaixo_piso": {
+    "mediana": -0.02,
+    "p10": -0.12,
+    "p90": 0.0,
+    "prob_melhor": 0.508
+   },
+   "pegada": {
+    "mediana": -0.223,
+    "p10": -0.589,
+    "p90": -0.044,
+    "prob_melhor": 0.987
+   },
+   "controle_ambiente": {
+    "mediana": 0.165,
+    "p10": 0.111,
+    "p90": 0.382,
+    "prob_melhor": 0.999
+   }
+  },
+  "S2_Nova_Zelandia": {
+   "indice": {
+    "mediana": 0.132,
+    "p10": 0.086,
+    "p90": 0.211,
+    "prob_melhor": 1.0
+   },
+   "pior_grupo": {
+    "mediana": 0.242,
+    "p10": 0.159,
+    "p90": 0.38,
+    "prob_melhor": 1.0
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": -0.12,
+    "p90": 0.0,
+    "prob_melhor": 0.432
+   },
+   "pegada": {
+    "mediana": -2.426,
+    "p10": -4.293,
+    "p90": -1.285,
+    "prob_melhor": 1.0
+   },
+   "controle_ambiente": {
+    "mediana": 0.149,
+    "p10": 0.081,
+    "p90": 0.354,
+    "prob_melhor": 1.0
+   }
+  },
+  "S3_Estado_Sintropico": {
+   "indice": {
+    "mediana": 0.015,
+    "p10": 0.008,
+    "p90": 0.029,
+    "prob_melhor": 1.0
+   },
+   "pior_grupo": {
+    "mediana": 0.037,
+    "p10": 0.018,
+    "p90": 0.074,
+    "prob_melhor": 1.0
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "prob_melhor": 0.002
+   },
+   "pegada": {
+    "mediana": -0.141,
+    "p10": -0.414,
+    "p90": -0.011,
+    "prob_melhor": 0.919
+   },
+   "controle_ambiente": {
+    "mediana": 0.008,
+    "p10": 0.002,
+    "p90": 0.022,
+    "prob_melhor": 0.977
+   }
+  },
+  "S3b_com_auditor2": {
+   "indice": {
+    "mediana": 0.015,
+    "p10": 0.007,
+    "p90": 0.027,
+    "prob_melhor": 1.0
+   },
+   "pior_grupo": {
+    "mediana": 0.035,
+    "p10": 0.017,
+    "p90": 0.069,
+    "prob_melhor": 1.0
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "prob_melhor": 0.0
+   },
+   "pegada": {
+    "mediana": -0.135,
+    "p10": -0.411,
+    "p90": -0.007,
+    "prob_melhor": 0.912
+   },
+   "controle_ambiente": {
+    "mediana": 0.008,
+    "p10": 0.002,
+    "p90": 0.017,
+    "prob_melhor": 0.977
+   }
+  },
+  "S3c_com_teto": {
+   "indice": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "prob_melhor": 1.0
+   },
+   "pior_grupo": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "prob_melhor": 1.0
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "prob_melhor": 0.0
+   },
+   "pegada": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "prob_melhor": 0.039
+   },
+   "controle_ambiente": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "prob_melhor": 0.9
+   }
+  },
+  "S4_Sintropico_sem_Carta": {
+   "indice": {
+    "mediana": 0.098,
+    "p10": 0.071,
+    "p90": 0.129,
+    "prob_melhor": 1.0
+   },
+   "pior_grupo": {
+    "mediana": 0.106,
+    "p10": 0.075,
+    "p90": 0.14,
+    "prob_melhor": 1.0
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": -0.2,
+    "p90": 0.0,
+    "prob_melhor": 0.269
+   },
+   "pegada": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.007,
+    "prob_melhor": 0.051
+   },
+   "controle_ambiente": {
+    "mediana": 0.347,
+    "p10": 0.247,
+    "p90": 0.44,
+    "prob_melhor": 1.0
+   }
+  },
+  "S5_So_tecnologia": {
+   "indice": {
+    "mediana": 0.235,
+    "p10": 0.191,
+    "p90": 0.302,
+    "prob_melhor": 1.0
+   },
+   "pior_grupo": {
+    "mediana": 0.461,
+    "p10": 0.42,
+    "p90": 0.522,
+    "prob_melhor": 1.0
+   },
+   "abaixo_piso": {
+    "mediana": -0.2,
+    "p10": -0.34,
+    "p90": -0.12,
+    "prob_melhor": 1.0
+   },
+   "pegada": {
+    "mediana": -2.956,
+    "p10": -5.447,
+    "p90": -1.58,
+    "prob_melhor": 1.0
+   },
+   "controle_ambiente": {
+    "mediana": 0.383,
+    "p10": 0.278,
+    "p90": 0.551,
+    "prob_melhor": 1.0
+   }
+  }
+ },
+ "ablacao": {
+  "prob_dentro_rosquinha_completo": 0.978,
+  "componentes": {
+   "L0": {
+    "nome": "agente L0 para cada pessoa",
+    "perda_indice": 0.0142,
+    "perda_pior_grupo": 0.0195,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": 0.0018,
+    "perda_controle": 0.0168,
+    "aumento_anos_capturado": 0,
+    "aumento_prob_colapso": 0.0,
+    "prob_dentro_rosquinha_sem": 0.978
+   },
+   "carta": {
+    "nome": "Carta de Direitos (voluntário, ensinar, Heartbeat, sem vigilância)",
+    "perda_indice": 0.0394,
+    "perda_pior_grupo": 0.0416,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": -0.0002,
+    "perda_controle": 0.0656,
+    "aumento_anos_capturado": 0,
+    "aumento_prob_colapso": 0.0,
+    "prob_dentro_rosquinha_sem": 0.975
+   },
+   "auditor": {
+    "nome": "auditor independente do agente",
+    "perda_indice": 0.015,
+    "perda_pior_grupo": 0.0149,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": -0.0001,
+    "perda_controle": 0.0658,
+    "aumento_anos_capturado": 0.1,
+    "aumento_prob_colapso": 0.0,
+    "prob_dentro_rosquinha_sem": 0.978
+   },
+   "indice": {
+    "nome": "Índice Sintrópico (painel FIB + capacidades)",
+    "perda_indice": 0.012,
+    "perda_pior_grupo": 0.0158,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": -0.0001,
+    "perda_controle": 0.0075,
+    "aumento_anos_capturado": 0,
+    "aumento_prob_colapso": 0.0,
+    "prob_dentro_rosquinha_sem": 0.978
+   },
+   "triagem": {
+    "nome": "triagem de políticas em 6 perguntas",
+    "perda_indice": 0.0001,
+    "perda_pior_grupo": 0.0002,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": 0.0042,
+    "perda_controle": 0.0,
+    "aumento_anos_capturado": 0,
+    "aumento_prob_colapso": 0.0,
+    "prob_dentro_rosquinha_sem": 0.95
+   },
+   "orc_capacidades": {
+    "nome": "orçamento por capacidades",
+    "perda_indice": 0.0044,
+    "perda_pior_grupo": 0.0326,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": -0.0001,
+    "perda_controle": 0.0054,
+    "aumento_anos_capturado": 0,
+    "aumento_prob_colapso": 0.0,
+    "prob_dentro_rosquinha_sem": 0.978
+   },
+   "orc_participativo": {
+    "nome": "orçamento participativo",
+    "perda_indice": 0.0088,
+    "perda_pior_grupo": 0.012,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": -0.0001,
+    "perda_controle": 0.0245,
+    "aumento_anos_capturado": 0,
+    "aumento_prob_colapso": 0.0,
+    "prob_dentro_rosquinha_sem": 0.978
+   },
+   "comuns_regenerativo": {
+    "nome": "bens comuns e economia regenerativa",
+    "perda_indice": 0.0049,
+    "perda_pior_grupo": 0.0057,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": 0.002,
+    "perda_controle": 0.0043,
+    "aumento_anos_capturado": 0,
+    "aumento_prob_colapso": 0.0,
+    "prob_dentro_rosquinha_sem": 0.973
+   },
+   "constituicao": {
+    "nome": "Constituição de Diretrizes votada a cada 5 anos",
+    "perda_indice": 0.0242,
+    "perda_pior_grupo": 0.0336,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": 0.0029,
+    "perda_controle": 0.049,
+    "aumento_anos_capturado": -0.01,
+    "aumento_prob_colapso": -0.01,
+    "prob_dentro_rosquinha_sem": 0.965
+   },
+   "trabalho_sentido": {
+    "nome": "trabalho com sentido para jovens",
+    "perda_indice": 0.0237,
+    "perda_pior_grupo": 0.0198,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": -0.0001,
+    "perda_controle": 0.0573,
+    "aumento_anos_capturado": 0,
+    "aumento_prob_colapso": 0.0,
+    "prob_dentro_rosquinha_sem": 0.978
+   },
+   "anti_captura": {
+    "nome": "conselho eleito sem recondução + desenho híbrido",
+    "perda_indice": 0.0,
+    "perda_pior_grupo": 0.0,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": 0.0,
+    "perda_controle": 0.0,
+    "aumento_anos_capturado": 1.29,
+    "aumento_prob_colapso": 0.03,
+    "prob_dentro_rosquinha_sem": 0.978
+   },
+   "diplomacia": {
+    "nome": "acordos diplomáticos globais (R12)",
+    "perda_indice": 0.0143,
+    "perda_pior_grupo": 0.0183,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": -0.0,
+    "perda_controle": 0.0,
+    "aumento_anos_capturado": 0,
+    "aumento_prob_colapso": 0.165,
+    "prob_dentro_rosquinha_sem": 0.978
+   },
+   "teto": {
+    "nome": "teto físico ecológico na Constituição + dividendo igual por pessoa (R17)",
+    "perda_indice": 0.0154,
+    "perda_pior_grupo": 0.0359,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": 0.1435,
+    "perda_controle": 0.0078,
+    "aumento_anos_capturado": 0,
+    "aumento_prob_colapso": 0.03,
+    "prob_dentro_rosquinha_sem": 0.527
+   },
+   "auditor2": {
+    "nome": "auditor com mecanismo: sorteio, fundo protegido, pausa obrigatória (R10 v2)",
+    "perda_indice": 0.0001,
+    "perda_pior_grupo": 0.0001,
+    "aumento_abaixo_piso": 0.0,
+    "aumento_pegada": -0.0,
+    "perda_controle": 0.0001,
+    "aumento_anos_capturado": 0.59,
+    "aumento_prob_colapso": 0.0,
+    "prob_dentro_rosquinha_sem": 0.978
+   }
+  }
+ },
+ "incertezas_decisivas": {
+  "indice": [
+   [
+    "gasto",
+    0.893
+   ],
+   [
+    "dividendo",
+    0.281
+   ],
+   [
+    "auto",
+    -0.216
+   ],
+   [
+    "ef_L0",
+    0.214
+   ],
+   [
+    "dano",
+    -0.195
+   ],
+   [
+    "ef_part",
+    0.083
+   ]
+  ],
+  "pegada": [
+   [
+    "teto_ritmo",
+    -0.554
+   ],
+   [
+    "dec",
+    -0.447
+   ],
+   [
+    "gy",
+    0.428
+   ],
+   [
+    "custo_L0",
+    -0.194
+   ],
+   [
+    "teto_cumpre",
+    -0.171
+   ],
+   [
+    "ef_regen",
+    -0.162
+   ]
+  ]
+ },
+ "mundo": [
+  {
+   "adesao_mundo_inicial": 0.0,
+   "indice": 0.95,
+   "pior_grupo": 0.936,
+   "pegada_mundo": 1.288,
+   "prob_colapso": 0.07
+  },
+  {
+   "adesao_mundo_inicial": 0.25,
+   "indice": 0.954,
+   "pior_grupo": 0.941,
+   "pegada_mundo": 1.179,
+   "prob_colapso": 0.037
+  },
+  {
+   "adesao_mundo_inicial": 0.5,
+   "indice": 0.957,
+   "pior_grupo": 0.945,
+   "pegada_mundo": 1.069,
+   "prob_colapso": 0.018
+  },
+  {
+   "adesao_mundo_inicial": 0.75,
+   "indice": 0.96,
+   "pior_grupo": 0.95,
+   "pegada_mundo": 0.96,
+   "prob_colapso": 0.007
+  },
+  {
+   "adesao_mundo_inicial": 1.0,
+   "indice": 0.962,
+   "pior_grupo": 0.951,
+   "pegada_mundo": 0.85,
+   "prob_colapso": 0.007
+  }
+ ],
+ "series": {
+  "S0_Mercado_PIB": [
+   {
+    "ano": 2026.0,
+    "indice": 0.718,
+    "abaixo_piso": 0.2,
+    "pegada": 1.725,
+    "pegada_mundo": 1.708,
+    "J": 0.785,
+    "confianca": 0.527,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2031.0,
+    "indice": 0.732,
+    "abaixo_piso": 0.2,
+    "pegada": 1.865,
+    "pegada_mundo": 1.751,
+    "J": 0.716,
+    "confianca": 0.603,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2036.0,
+    "indice": 0.744,
+    "abaixo_piso": 0.2,
+    "pegada": 2.029,
+    "pegada_mundo": 1.797,
+    "J": 0.653,
+    "confianca": 0.624,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2041.0,
+    "indice": 0.753,
+    "abaixo_piso": 0.2,
+    "pegada": 2.221,
+    "pegada_mundo": 1.846,
+    "J": 0.597,
+    "confianca": 0.62,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2046.0,
+    "indice": 0.756,
+    "abaixo_piso": 0.2,
+    "pegada": 2.445,
+    "pegada_mundo": 1.899,
+    "J": 0.548,
+    "confianca": 0.607,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2051.0,
+    "indice": 0.759,
+    "abaixo_piso": 0.2,
+    "pegada": 2.712,
+    "pegada_mundo": 1.958,
+    "J": 0.504,
+    "confianca": 0.591,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2056.0,
+    "indice": 0.76,
+    "abaixo_piso": 0.18,
+    "pegada": 3.026,
+    "pegada_mundo": 2.021,
+    "J": 0.466,
+    "confianca": 0.575,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2061.0,
+    "indice": 0.76,
+    "abaixo_piso": 0.18,
+    "pegada": 3.409,
+    "pegada_mundo": 2.09,
+    "J": 0.432,
+    "confianca": 0.561,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2066.0,
+    "indice": 0.758,
+    "abaixo_piso": 0.18,
+    "pegada": 3.841,
+    "pegada_mundo": 2.17,
+    "J": 0.404,
+    "confianca": 0.546,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2071.0,
+    "indice": 0.754,
+    "abaixo_piso": 0.18,
+    "pegada": 4.354,
+    "pegada_mundo": 2.256,
+    "J": 0.379,
+    "confianca": 0.535,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2076.0,
+    "indice": 0.749,
+    "abaixo_piso": 0.18,
+    "pegada": 4.994,
+    "pegada_mundo": 2.351,
+    "J": 0.358,
+    "confianca": 0.529,
+    "adocao_L0": 0.0
+   }
+  ],
+  "S1_Butao": [
+   {
+    "ano": 2026.0,
+    "indice": 0.719,
+    "abaixo_piso": 0.2,
+    "pegada": 1.68,
+    "pegada_mundo": 1.704,
+    "J": 0.785,
+    "confianca": 0.528,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2031.0,
+    "indice": 0.744,
+    "abaixo_piso": 0.18,
+    "pegada": 1.587,
+    "pegada_mundo": 1.724,
+    "J": 0.716,
+    "confianca": 0.606,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2036.0,
+    "indice": 0.764,
+    "abaixo_piso": 0.14,
+    "pegada": 1.503,
+    "pegada_mundo": 1.745,
+    "J": 0.653,
+    "confianca": 0.63,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2041.0,
+    "indice": 0.78,
+    "abaixo_piso": 0.08,
+    "pegada": 1.429,
+    "pegada_mundo": 1.768,
+    "J": 0.596,
+    "confianca": 0.631,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2046.0,
+    "indice": 0.792,
+    "abaixo_piso": 0.04,
+    "pegada": 1.367,
+    "pegada_mundo": 1.792,
+    "J": 0.546,
+    "confianca": 0.62,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2051.0,
+    "indice": 0.8,
+    "abaixo_piso": 0.02,
+    "pegada": 1.307,
+    "pegada_mundo": 1.818,
+    "J": 0.502,
+    "confianca": 0.609,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2056.0,
+    "indice": 0.808,
+    "abaixo_piso": 0.02,
+    "pegada": 1.25,
+    "pegada_mundo": 1.845,
+    "J": 0.463,
+    "confianca": 0.593,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2061.0,
+    "indice": 0.813,
+    "abaixo_piso": 0.02,
+    "pegada": 1.196,
+    "pegada_mundo": 1.874,
+    "J": 0.428,
+    "confianca": 0.581,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2066.0,
+    "indice": 0.815,
+    "abaixo_piso": 0.02,
+    "pegada": 1.156,
+    "pegada_mundo": 1.905,
+    "J": 0.4,
+    "confianca": 0.572,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2071.0,
+    "indice": 0.82,
+    "abaixo_piso": 0.02,
+    "pegada": 1.111,
+    "pegada_mundo": 1.939,
+    "J": 0.374,
+    "confianca": 0.567,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2076.0,
+    "indice": 0.823,
+    "abaixo_piso": 0.02,
+    "pegada": 1.077,
+    "pegada_mundo": 1.972,
+    "J": 0.352,
+    "confianca": 0.562,
+    "adocao_L0": 0.0
+   }
+  ],
+  "S2_Nova_Zelandia": [
+   {
+    "ano": 2026.0,
+    "indice": 0.72,
+    "abaixo_piso": 0.2,
+    "pegada": 1.713,
+    "pegada_mundo": 1.707,
+    "J": 0.801,
+    "confianca": 0.528,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2031.0,
+    "indice": 0.748,
+    "abaixo_piso": 0.16,
+    "pegada": 1.781,
+    "pegada_mundo": 1.743,
+    "J": 0.799,
+    "confianca": 0.607,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2036.0,
+    "indice": 0.767,
+    "abaixo_piso": 0.06,
+    "pegada": 1.864,
+    "pegada_mundo": 1.78,
+    "J": 0.78,
+    "confianca": 0.638,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2041.0,
+    "indice": 0.784,
+    "abaixo_piso": 0.02,
+    "pegada": 1.96,
+    "pegada_mundo": 1.82,
+    "J": 0.75,
+    "confianca": 0.65,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2046.0,
+    "indice": 0.794,
+    "abaixo_piso": 0.0,
+    "pegada": 2.07,
+    "pegada_mundo": 1.861,
+    "J": 0.712,
+    "confianca": 0.651,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2051.0,
+    "indice": 0.801,
+    "abaixo_piso": 0.0,
+    "pegada": 2.199,
+    "pegada_mundo": 1.906,
+    "J": 0.676,
+    "confianca": 0.64,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2056.0,
+    "indice": 0.807,
+    "abaixo_piso": 0.0,
+    "pegada": 2.35,
+    "pegada_mundo": 1.953,
+    "J": 0.622,
+    "confianca": 0.623,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2061.0,
+    "indice": 0.813,
+    "abaixo_piso": 0.0,
+    "pegada": 2.518,
+    "pegada_mundo": 2.002,
+    "J": 0.591,
+    "confianca": 0.619,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2066.0,
+    "indice": 0.815,
+    "abaixo_piso": 0.0,
+    "pegada": 2.721,
+    "pegada_mundo": 2.054,
+    "J": 0.569,
+    "confianca": 0.613,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2071.0,
+    "indice": 0.822,
+    "abaixo_piso": 0.0,
+    "pegada": 2.972,
+    "pegada_mundo": 2.112,
+    "J": 0.524,
+    "confianca": 0.595,
+    "adocao_L0": 0.0
+   },
+   {
+    "ano": 2076.0,
+    "indice": 0.824,
+    "abaixo_piso": 0.0,
+    "pegada": 3.265,
+    "pegada_mundo": 2.175,
+    "J": 0.51,
+    "confianca": 0.585,
+    "adocao_L0": 0.0
+   }
+  ],
+  "S3_Estado_Sintropico": [
+   {
+    "ano": 2026.0,
+    "indice": 0.722,
+    "abaixo_piso": 0.2,
+    "pegada": 1.679,
+    "pegada_mundo": 1.703,
+    "J": 0.803,
+    "confianca": 0.558,
+    "adocao_L0": 0.075
+   },
+   {
+    "ano": 2031.0,
+    "indice": 0.76,
+    "abaixo_piso": 0.1,
+    "pegada": 1.583,
+    "pegada_mundo": 1.707,
+    "J": 0.813,
+    "confianca": 0.72,
+    "adocao_L0": 0.375
+   },
+   {
+    "ano": 2036.0,
+    "indice": 0.795,
+    "abaixo_piso": 0.0,
+    "pegada": 1.494,
+    "pegada_mundo": 1.693,
+    "J": 0.816,
+    "confianca": 0.783,
+    "adocao_L0": 0.57
+   },
+   {
+    "ano": 2041.0,
+    "indice": 0.824,
+    "abaixo_piso": 0.0,
+    "pegada": 1.412,
+    "pegada_mundo": 1.665,
+    "J": 0.813,
+    "confianca": 0.812,
+    "adocao_L0": 0.692
+   },
+   {
+    "ano": 2046.0,
+    "indice": 0.85,
+    "abaixo_piso": 0.0,
+    "pegada": 1.334,
+    "pegada_mundo": 1.631,
+    "J": 0.806,
+    "confianca": 0.829,
+    "adocao_L0": 0.768
+   },
+   {
+    "ano": 2051.0,
+    "indice": 0.871,
+    "abaixo_piso": 0.0,
+    "pegada": 1.264,
+    "pegada_mundo": 1.59,
+    "J": 0.796,
+    "confianca": 0.84,
+    "adocao_L0": 0.815
+   },
+   {
+    "ano": 2056.0,
+    "indice": 0.889,
+    "abaixo_piso": 0.0,
+    "pegada": 1.2,
+    "pegada_mundo": 1.544,
+    "J": 0.784,
+    "confianca": 0.849,
+    "adocao_L0": 0.845
+   },
+   {
+    "ano": 2061.0,
+    "indice": 0.905,
+    "abaixo_piso": 0.0,
+    "pegada": 1.14,
+    "pegada_mundo": 1.496,
+    "J": 0.772,
+    "confianca": 0.855,
+    "adocao_L0": 0.864
+   },
+   {
+    "ano": 2066.0,
+    "indice": 0.917,
+    "abaixo_piso": 0.0,
+    "pegada": 1.085,
+    "pegada_mundo": 1.446,
+    "J": 0.758,
+    "confianca": 0.861,
+    "adocao_L0": 0.876
+   },
+   {
+    "ano": 2071.0,
+    "indice": 0.927,
+    "abaixo_piso": 0.0,
+    "pegada": 1.034,
+    "pegada_mundo": 1.392,
+    "J": 0.744,
+    "confianca": 0.865,
+    "adocao_L0": 0.884
+   },
+   {
+    "ano": 2076.0,
+    "indice": 0.936,
+    "abaixo_piso": 0.0,
+    "pegada": 0.986,
+    "pegada_mundo": 1.337,
+    "J": 0.73,
+    "confianca": 0.868,
+    "adocao_L0": 0.889
+   }
+  ],
+  "S6_Estado_Sintropico_v2": [
+   {
+    "ano": 2026.0,
+    "indice": 0.724,
+    "abaixo_piso": 0.2,
+    "pegada": 1.679,
+    "pegada_mundo": 1.703,
+    "J": 0.803,
+    "confianca": 0.564,
+    "adocao_L0": 0.075
+   },
+   {
+    "ano": 2031.0,
+    "indice": 0.769,
+    "abaixo_piso": 0.02,
+    "pegada": 1.531,
+    "pegada_mundo": 1.697,
+    "J": 0.813,
+    "confianca": 0.744,
+    "adocao_L0": 0.377
+   },
+   {
+    "ano": 2036.0,
+    "indice": 0.808,
+    "abaixo_piso": 0.0,
+    "pegada": 1.384,
+    "pegada_mundo": 1.665,
+    "J": 0.816,
+    "confianca": 0.814,
+    "adocao_L0": 0.576
+   },
+   {
+    "ano": 2041.0,
+    "indice": 0.84,
+    "abaixo_piso": 0.0,
+    "pegada": 1.258,
+    "pegada_mundo": 1.615,
+    "J": 0.813,
+    "confianca": 0.847,
+    "adocao_L0": 0.701
+   },
+   {
+    "ano": 2046.0,
+    "indice": 0.868,
+    "abaixo_piso": 0.0,
+    "pegada": 1.139,
+    "pegada_mundo": 1.553,
+    "J": 0.806,
+    "confianca": 0.865,
+    "adocao_L0": 0.779
+   },
+   {
+    "ano": 2051.0,
+    "indice": 0.89,
+    "abaixo_piso": 0.0,
+    "pegada": 1.038,
+    "pegada_mundo": 1.482,
+    "J": 0.796,
+    "confianca": 0.877,
+    "adocao_L0": 0.828
+   },
+   {
+    "ano": 2056.0,
+    "indice": 0.908,
+    "abaixo_piso": 0.0,
+    "pegada": 0.947,
+    "pegada_mundo": 1.411,
+    "J": 0.783,
+    "confianca": 0.886,
+    "adocao_L0": 0.859
+   },
+   {
+    "ano": 2061.0,
+    "indice": 0.923,
+    "abaixo_piso": 0.0,
+    "pegada": 0.861,
+    "pegada_mundo": 1.35,
+    "J": 0.77,
+    "confianca": 0.893,
+    "adocao_L0": 0.878
+   },
+   {
+    "ano": 2066.0,
+    "indice": 0.935,
+    "abaixo_piso": 0.0,
+    "pegada": 0.851,
+    "pegada_mundo": 1.301,
+    "J": 0.755,
+    "confianca": 0.898,
+    "adocao_L0": 0.89
+   },
+   {
+    "ano": 2071.0,
+    "indice": 0.944,
+    "abaixo_piso": 0.0,
+    "pegada": 0.85,
+    "pegada_mundo": 1.261,
+    "J": 0.74,
+    "confianca": 0.903,
+    "adocao_L0": 0.898
+   },
+   {
+    "ano": 2076.0,
+    "indice": 0.952,
+    "abaixo_piso": 0.0,
+    "pegada": 0.85,
+    "pegada_mundo": 1.23,
+    "J": 0.726,
+    "confianca": 0.905,
+    "adocao_L0": 0.904
+   }
+  ]
+ },
+ "estresse_pessimista": {
+  "S0_Mercado_PIB": {
+   "indice": {
+    "mediana": 0.679,
+    "p10": 0.616,
+    "p90": 0.728
+   },
+   "pior_grupo": {
+    "mediana": 0.426,
+    "p10": 0.379,
+    "p90": 0.467
+   },
+   "desigualdade": {
+    "mediana": 0.426,
+    "p10": 0.399,
+    "p90": 0.448
+   },
+   "abaixo_piso": {
+    "mediana": 0.26,
+    "p10": 0.2,
+    "p90": 0.36
+   },
+   "pegada": {
+    "mediana": 6.611,
+    "p10": 4.423,
+    "p90": 9.781
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.22,
+    "p10": 0.2,
+    "p90": 0.288
+   },
+   "confianca": {
+    "mediana": 0.419,
+    "p10": 0.259,
+    "p90": 0.503
+   },
+   "controle_ambiente": {
+    "mediana": 0.626,
+    "p10": 0.466,
+    "p90": 0.712
+   },
+   "pensamento": {
+    "mediana": 0.681,
+    "p10": 0.616,
+    "p90": 0.74
+   },
+   "emigracao": {
+    "mediana": 0.456,
+    "p10": 0.24,
+    "p90": 0.682
+   },
+   "adocao_L0": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "A": {
+    "mediana": 244.825,
+    "p10": 181.504,
+    "p90": 300.982
+   },
+   "Y": {
+    "mediana": 4.809,
+    "p10": 2.954,
+    "p90": 7.589
+   },
+   "prob_dentro_rosquinha": 0.0,
+   "prob_colapso": 0.52,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 13.21
+  },
+  "S1_Butao": {
+   "indice": {
+    "mediana": 0.738,
+    "p10": 0.672,
+    "p90": 0.785
+   },
+   "pior_grupo": {
+    "mediana": 0.558,
+    "p10": 0.456,
+    "p90": 0.619
+   },
+   "desigualdade": {
+    "mediana": 0.309,
+    "p10": 0.266,
+    "p90": 0.375
+   },
+   "abaixo_piso": {
+    "mediana": 0.1,
+    "p10": 0.04,
+    "p90": 0.26
+   },
+   "pegada": {
+    "mediana": 1.405,
+    "p10": 1.19,
+    "p90": 1.728
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.215,
+    "p10": 0.2,
+    "p90": 0.284
+   },
+   "confianca": {
+    "mediana": 0.486,
+    "p10": 0.286,
+    "p90": 0.528
+   },
+   "controle_ambiente": {
+    "mediana": 0.689,
+    "p10": 0.488,
+    "p90": 0.759
+   },
+   "pensamento": {
+    "mediana": 0.725,
+    "p10": 0.655,
+    "p90": 0.782
+   },
+   "emigracao": {
+    "mediana": 0.458,
+    "p10": 0.241,
+    "p90": 0.684
+   },
+   "adocao_L0": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "A": {
+    "mediana": 324.615,
+    "p10": 229.692,
+    "p90": 412.552
+   },
+   "Y": {
+    "mediana": 2.67,
+    "p10": 1.85,
+    "p90": 4.242
+   },
+   "prob_dentro_rosquinha": 0.0,
+   "prob_colapso": 0.36,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 12.43
+  },
+  "S2_Nova_Zelandia": {
+   "indice": {
+    "mediana": 0.723,
+    "p10": 0.654,
+    "p90": 0.779
+   },
+   "pior_grupo": {
+    "mediana": 0.552,
+    "p10": 0.447,
+    "p90": 0.638
+   },
+   "desigualdade": {
+    "mediana": 0.306,
+    "p10": 0.226,
+    "p90": 0.385
+   },
+   "abaixo_piso": {
+    "mediana": 0.12,
+    "p10": 0.02,
+    "p90": 0.3
+   },
+   "pegada": {
+    "mediana": 4.275,
+    "p10": 2.918,
+    "p90": 6.166
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.283,
+    "p10": 0.2,
+    "p90": 0.498
+   },
+   "confianca": {
+    "mediana": 0.479,
+    "p10": 0.293,
+    "p90": 0.566
+   },
+   "controle_ambiente": {
+    "mediana": 0.672,
+    "p10": 0.489,
+    "p90": 0.777
+   },
+   "pensamento": {
+    "mediana": 0.734,
+    "p10": 0.66,
+    "p90": 0.795
+   },
+   "emigracao": {
+    "mediana": 0.304,
+    "p10": 0.138,
+    "p90": 0.542
+   },
+   "adocao_L0": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "A": {
+    "mediana": 314.788,
+    "p10": 220.007,
+    "p90": 423.469
+   },
+   "Y": {
+    "mediana": 3.031,
+    "p10": 2.167,
+    "p90": 4.771
+   },
+   "prob_dentro_rosquinha": 0.0,
+   "prob_colapso": 0.443,
+   "reversoes_media": 5.28,
+   "anos_capturado_medio": 13.98
+  },
+  "S3_Estado_Sintropico": {
+   "indice": {
+    "mediana": 0.856,
+    "p10": 0.824,
+    "p90": 0.885
+   },
+   "pior_grupo": {
+    "mediana": 0.771,
+    "p10": 0.72,
+    "p90": 0.818
+   },
+   "desigualdade": {
+    "mediana": 0.153,
+    "p10": 0.12,
+    "p90": 0.193
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "pegada": {
+    "mediana": 1.3,
+    "p10": 1.152,
+    "p90": 1.462
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.594,
+    "p10": 0.536,
+    "p90": 0.673
+   },
+   "confianca": {
+    "mediana": 0.809,
+    "p10": 0.784,
+    "p90": 0.839
+   },
+   "controle_ambiente": {
+    "mediana": 0.876,
+    "p10": 0.832,
+    "p90": 0.908
+   },
+   "pensamento": {
+    "mediana": 0.89,
+    "p10": 0.856,
+    "p90": 0.916
+   },
+   "emigracao": {
+    "mediana": 0.073,
+    "p10": 0.021,
+    "p90": 0.151
+   },
+   "adocao_L0": {
+    "mediana": 0.869,
+    "p10": 0.857,
+    "p90": 0.879
+   },
+   "A": {
+    "mediana": 588.536,
+    "p10": 463.238,
+    "p90": 716.014
+   },
+   "Y": {
+    "mediana": 2.227,
+    "p10": 1.437,
+    "p90": 3.406
+   },
+   "prob_dentro_rosquinha": 0.0,
+   "prob_colapso": 0.145,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 1.41
+  },
+  "S3c_com_teto": {
+   "indice": {
+    "mediana": 0.878,
+    "p10": 0.85,
+    "p90": 0.901
+   },
+   "pior_grupo": {
+    "mediana": 0.821,
+    "p10": 0.778,
+    "p90": 0.858
+   },
+   "desigualdade": {
+    "mediana": 0.111,
+    "p10": 0.083,
+    "p90": 0.146
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "pegada": {
+    "mediana": 0.854,
+    "p10": 0.85,
+    "p90": 0.924
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.591,
+    "p10": 0.533,
+    "p90": 0.671
+   },
+   "confianca": {
+    "mediana": 0.818,
+    "p10": 0.794,
+    "p90": 0.845
+   },
+   "controle_ambiente": {
+    "mediana": 0.891,
+    "p10": 0.852,
+    "p90": 0.919
+   },
+   "pensamento": {
+    "mediana": 0.902,
+    "p10": 0.871,
+    "p90": 0.925
+   },
+   "emigracao": {
+    "mediana": 0.074,
+    "p10": 0.022,
+    "p90": 0.152
+   },
+   "adocao_L0": {
+    "mediana": 0.873,
+    "p10": 0.864,
+    "p90": 0.882
+   },
+   "A": {
+    "mediana": 672.252,
+    "p10": 543.652,
+    "p90": 810.616
+   },
+   "Y": {
+    "mediana": 1.776,
+    "p10": 1.207,
+    "p90": 2.732
+   },
+   "prob_dentro_rosquinha": 0.98,
+   "prob_colapso": 0.072,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 1.41
+  },
+  "S6_Estado_Sintropico_v2": {
+   "indice": {
+    "mediana": 0.879,
+    "p10": 0.853,
+    "p90": 0.902
+   },
+   "pior_grupo": {
+    "mediana": 0.824,
+    "p10": 0.779,
+    "p90": 0.858
+   },
+   "desigualdade": {
+    "mediana": 0.109,
+    "p10": 0.083,
+    "p90": 0.143
+   },
+   "abaixo_piso": {
+    "mediana": 0.0,
+    "p10": 0.0,
+    "p90": 0.0
+   },
+   "pegada": {
+    "mediana": 0.854,
+    "p10": 0.85,
+    "p90": 0.924
+   },
+   "oportunidade_jovens": {
+    "mediana": 0.591,
+    "p10": 0.533,
+    "p90": 0.67
+   },
+   "confianca": {
+    "mediana": 0.85,
+    "p10": 0.827,
+    "p90": 0.877
+   },
+   "controle_ambiente": {
+    "mediana": 0.894,
+    "p10": 0.86,
+    "p90": 0.92
+   },
+   "pensamento": {
+    "mediana": 0.904,
+    "p10": 0.871,
+    "p90": 0.926
+   },
+   "emigracao": {
+    "mediana": 0.074,
+    "p10": 0.022,
+    "p90": 0.152
+   },
+   "adocao_L0": {
+    "mediana": 0.886,
+    "p10": 0.877,
+    "p90": 0.894
+   },
+   "A": {
+    "mediana": 678.243,
+    "p10": 552.029,
+    "p90": 812.734
+   },
+   "Y": {
+    "mediana": 1.776,
+    "p10": 1.207,
+    "p90": 2.732
+   },
+   "prob_dentro_rosquinha": 0.98,
+   "prob_colapso": 0.072,
+   "reversoes_media": 0,
+   "anos_capturado_medio": 0.7
+  }
+ },
+ "entrada_rosquinha_S3": {
+  "prob_ate_2076": 0.975,
+  "ano_mediano": 2053
+ }
+}

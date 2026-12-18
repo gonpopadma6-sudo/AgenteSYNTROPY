@@ -85,3 +85,13 @@ Key results: developing every human costs an AI < 5 % of capability in 96 % of 2
 simulations, no one is below the social floor by 2076, but the ecological ceiling is met in only 52 % of worlds.
 An AI agent without binding rights lowers human autonomy below a plain market. Governance, not the agent, carries the effect.
 Full text: [`COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md`](COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md).
+
+## 0x0B. v0.5 (2026-12-18) → CAPACITY IS NOT AUTHORITY
+
+Four AIs debated (Round 004), then read this repository and found real errors. The human root approved all fixes.
+- The current thesis: no increase in intelligence makes a person's worth conditional on an AI's judgment.
+- Usefulness is a bonus, never a condition.
+- Bill of Rights v2: R1–R17.
+- Open Autonomy Benchmark: pre-registered.
+
+Full text: [`COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md`](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md).

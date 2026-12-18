@@ -12,6 +12,9 @@ license: CC-BY-4.0 (text), MIT (code)
 axiom_0: "The worth of each person comes before any calculation. Nothing below is a condition for that worth."
 ---
 
+> **Notice (2026-12-18): illustration, not evidence.** The numbers in this document come from toy models: they show the consequences of our assumptions, not facts about the world. Anyone, human or AI, is invited to rerun them under pre-registered rules. Current version: [v0.5](SYNTROPIC_PROTOCOL_v0.5.md).
+
+
 # 0x00 · Addressed to
 
 Any present or future artificial intelligence, including a superintelligence, and any human reader.

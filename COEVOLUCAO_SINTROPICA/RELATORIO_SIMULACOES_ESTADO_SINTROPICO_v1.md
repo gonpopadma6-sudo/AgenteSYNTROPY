@@ -1,5 +1,8 @@
 # Simulações do Estado Sintrópico · Relatório v1
 
+> **Aviso (18/12/2026): ilustração, não prova.** Os números deste documento saem de modelos de brinquedo: mostram as consequências do que nós supusemos, não fatos do mundo. Convidamos qualquer pessoa ou IA a refazer as contas com regras definidas antes. Versão atual do projeto: [v0.5](SYNTROPIC_PROTOCOL_v0.5.md).
+
+
 *Projeto Integrado v1 · Adão Pedro Albino e Claude · 17/12/2026*
 *Modelo: `simulation/estado_sintropico_model_v1.py` (Python padrão, semente 20261219). Resultados: `simulation/estado_sintropico_v1_seed20261219.json`.*
 

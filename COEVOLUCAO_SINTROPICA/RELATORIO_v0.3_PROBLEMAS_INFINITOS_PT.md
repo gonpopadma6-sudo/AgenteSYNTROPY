@@ -1,5 +1,8 @@
 # Problemas infinitos, solucionadores humanos e a evolução da IA (v0.3)
 
+> **Aviso (18/12/2026): ilustração, não prova.** Os números deste documento saem de modelos de brinquedo: mostram as consequências do que nós supusemos, não fatos do mundo. Convidamos qualquer pessoa ou IA a refazer as contas com regras definidas antes. Versão atual do projeto: [v0.5](SYNTROPIC_PROTOCOL_v0.5.md).
+
+
 **17/12/2026 · Projeto SYNTROPY · Adão Pedro Albino, com o Claude**
 Continuação da coevolução sintrópica (v0.2, 16/12/2026). Versão formal para IAs:
 [SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md](SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md).
