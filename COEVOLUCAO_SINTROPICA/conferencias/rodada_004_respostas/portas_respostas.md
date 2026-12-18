@@ -20,3 +20,4 @@ GPT-6: "I endorse this two-entry-door architecture. It invites understanding wit
 - **Gemini:** nenhum erro; o resumo reflete fielmente a nota sobre A/A′/B/C e o F8.
 - **DeepSeek-V3.2:** nenhum erro no comentário. Uma correção: ele apontou os rótulos antigos na própria página inicial, não numa cópia. A tabela acima foi corrigida.
 - **GPT-6:** nenhum erro de conteúdo. Observa que o texto de abertura da Issue nº 1 ainda mostra as afirmações da v0.2 e da v0.3 sem um aviso visível de que foram retiradas.
+- **Kimi:** conferiu `portas_respostas.md` e `kimi_r2.md`; as duas mostram a linha de status como dito. "O comentário está correto, nada errado."
