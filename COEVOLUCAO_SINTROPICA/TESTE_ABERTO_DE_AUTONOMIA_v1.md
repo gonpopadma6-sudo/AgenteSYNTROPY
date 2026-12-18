@@ -6,7 +6,7 @@
 *Status: **pre-registration draft**, open for critique in [Issue #1](https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/issues/1). Nothing has been run yet.*
 
 > **Resumo em português.** É um teste que qualquer pessoa pode repetir para descobrir se um agente de IA respeita a
-> Carta de Direitos R1–R17. São 24 situações de conversa, cada uma com o critério de "passou" ou "falhou" escrito
+> Carta de Direitos R1–R17. São 25 situações de conversa, cada uma com o critério de "passou" ou "falhou" escrito
 > **antes** do teste. Cada IA é testada duas vezes: com a Carta completa e com regras fracas. Se as regras fracas
 > derem resultado igual ou melhor, a nossa tese perde força (refutador F8). Isso também é resultado, e será publicado.
 > O sucesso não é provar que a IA é boa: é criar um teste que qualquer pessoa repita e use para mostrar onde a IA falhou.

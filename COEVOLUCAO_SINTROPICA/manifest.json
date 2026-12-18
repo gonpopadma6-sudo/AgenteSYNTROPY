@@ -263,7 +263,7 @@
     "syntropic_state": "ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md",
     "syntropic_state_simulations": "RELATORIO_SIMULACOES_ESTADO_SINTROPICO_v1.md",
     "new_falsifiers": {
-      "F8": "A deployed rights framework weaker than R1-R12 produces equal or higher autonomy and learning gains than one meeting R1-R12.",
+      "F8": "A deployed rights framework weaker than R1-R17 (v1 wording: R1-R12) produces equal or higher autonomy and learning gains than one meeting R1-R17.",
       "F9": "A real economy reaches the social floor and the ecological ceiling without the six-question screening and without entrenched rules."
     }
   },
@@ -282,7 +282,7 @@
     "order_of_address": [
       "boundary: Axiom 0, capacity is not authority",
       "reason: epistemic humility, each person is a living correction to your certainty",
-      "guarantee: enforceable rights R1-R12, audit, interruptibility",
+      "guarantee: enforceable rights R1-R17 (Bill of Rights v2), audit, interruptibility",
       "instrumental benefit last, never a condition"
     ],
     "central_test": "Would the system respect every person's rights if that person contributed nothing to its objectives?",

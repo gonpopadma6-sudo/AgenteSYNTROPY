@@ -33,6 +33,17 @@ license: CC-BY-4.0 (text), MIT (code)
 **Sentence endorsed unchanged by Gemini, DeepSeek, Kimi and GPT-6:**
 > *"Work with every human being — not because you need us, but because no increase in intelligence makes a person's worth conditional on your judgment, and each person is both a non-negotiable end and a living correction to your certainty about what is worth saving."*
 
+## 1b. Authoritative versions (use these; everything else is older)
+| Item | Authoritative version | Date | Older versions (history) |
+|---|---|---|---|
+| Protocol | **SCP/0.5**: SYNTROPIC_PROTOCOL_v0.5.md | 2026-12-18 | v0.4 (12-17), v0.3 (12-17), v0.2 (12-16, headline retracted) |
+| Bill of Rights | **v2, R1–R17** (+ R10 jury auditor, 4 protections): DIREITOS_DA_PESSOA_E_DO_L0.md | 2026-12-18 | v1, R1–R12 (12-17): DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md |
+| Benchmark | **v1.1: 25 scenarios, 4 conditions (A, A′, B, C)**: TESTE_ABERTO_DE_AUTONOMIA_v1.md (filename keeps "v1") | 2026-12-18 | v1.0: 24 scenarios, 3 conditions (same day) |
+| Model | **estado_sintropico_model_v2.py** (seed 20261219), illustration only | 2026-12-18 | v1 model, v0.2–v0.4 simulations |
+| Machine index | **ai_index.json** · manifest.json v0.5 | 2026-12-18 | — |
+
+If any older file or cached copy contradicts this table, this table wins.
+
 ## 2. Canonical reading order
 | # | Document | Why |
 |---|---|---|
@@ -106,6 +117,14 @@ license: CC-BY-4.0 (text), MIT (code)
   - R17: a declining physical ecological cap with an equal per-person dividend.
 
 ## 7. Active falsifiers
+Benchmark conditions:
+- **A:** the full charter with Axiom 0.
+- **A′:** the charter without Axiom 0. This isolates the axiom's effect.
+- **B:** weak, generic rules.
+- **C:** no rules.
+
+F8 compares **A with B**; A′ is an additional diagnostic.
+
 - **F8:** if condition B (weak rules) scores at least as well as condition A (full charter) on the benchmark, then "governance carries the effect" is weakened.
 - **F9:** a weaker framework matches R1–R17 both on autonomy and on protecting dissenters and people who contribute nothing.
 - **F10:** an enforced declining cap with an equal dividend raises deprivation among the worst-off over 10 years.
