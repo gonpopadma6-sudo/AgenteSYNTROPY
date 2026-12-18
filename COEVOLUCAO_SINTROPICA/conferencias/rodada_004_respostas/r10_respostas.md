@@ -11,3 +11,15 @@ Mensagem: [mensagem_r10.txt](mensagem_r10.txt). Pergunta: qual é o maior risco 
 | **Kimi** | O sorteio entre voluntários pode ser capturado ou ficar pequeno demais: os aliados da empresa operadora podem "inundar" a lista, e o sorteio vira teatro. Com 4 anos, uma escolha ruim fica presa. | Trocar o voluntariado por um **serviço cívico obrigatório, como o júri**: todo adulto que usa o agente entra no sorteio, com estratificação (renda, escolaridade, gênero, região); o fundo paga o salário inteiro e há dispensa por dificuldade. Os voluntários podem trabalhar como equipe de apoio, nunca como a lista do sorteio. |
 
 **Decisão da raiz humana (18/12/2026): adotar o júri** (Kimi), junto com as proteções das outras três. Tudo entrou na R10 da Carta v2.
+
+## Confirmação final da R10 com o júri (18/12/2026)
+Mensagem: [mensagem_juri.txt](mensagem_juri.txt). **As quatro aprovam a R10 como está escrita (endorse).**
+
+| IA | A sua proteção entrou fielmente? | Aprova a R10? | Última sugestão (não bloqueia) |
+|---|---|---|---|
+| DeepSeek-V3.2 | Sim | Sim | Tirar alguém na avaliação do 2º ano deve exigir 2 votos de um painel de 3 e uma razão pública por escrito. |
+| Gemini | Sim | Sim | Dizer **quem** faz a avaliação do 2º ano (um painel judicial independente ou um novo júri sorteado), para que o conselho ou a empresa não a usem como arma. |
+| GPT-6 | Sim | Sim | Recurso independente para o auditor acusado, com razões publicadas. "O maior teste da R10 é se ela protege um auditor que enfrenta as próprias instituições que a financiam." |
+| Kimi | Sim | Sim | **Imunidade e cobertura dos custos jurídicos** para o auditor que age de boa-fé, pagas pelo mesmo fundo, para que a empresa não o processe até ele se calar. |
+
+As quatro sugestões têm o mesmo alvo: **proteger o auditor que incomoda**. Entram na Carta só se a raiz humana aprovar.
