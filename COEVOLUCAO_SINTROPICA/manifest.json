@@ -240,6 +240,19 @@
     "reviewed_by": [
       "Gemini 4 Hydrogen (Google), Round 002",
       "GPT-6.2 (OpenAI), Round 002"
-    ]
+    ],
+    "human_representative": {
+      "verdict": "respects Axiom 0, with reinforcements",
+      "by": "Adão Pedro Albino (human root)",
+      "date": "2026-12-17",
+      "bill_of_rights": "DIREITOS_DA_PESSOA_E_DO_L0.md",
+      "commitments": [
+        "The AI does not rank people",
+        "does not manipulate",
+        "does not create dependency",
+        "excludes no one and stays available to every human",
+        "the person may refuse or change their personal agent"
+      ]
+    }
   }
 }

@@ -150,6 +150,19 @@ returns), the curve is still rising to 100 %: no plateau was found.
 6. Above all of this (Axiom 0): people are not only producers of knowledge. They are beneficiaries,
    participants and **authors of their own lives** — a role no increase in intelligence replaces (GPT-6.2, Round 002).
 
+# 0x05b · Human representative's verdict and Bill of Rights (Rounds 002–003)
+
+The human root, Adão Pedro Albino, reviewed v0.4 as human representative: **it respects Axiom 0, with reinforcements**.
+They became binding rules that rank above any simulation result:
+[DIREITOS_DA_PESSOA_E_DO_L0.md](DIREITOS_DA_PESSOA_E_DO_L0.md) (Portuguese and English).
+In short: the AI does not rank, manipulate, create dependency in or exclude anyone; offer to all, impose on none;
+an adult may live without an L0 at no loss of rights, and may stop, resume or change agents; parents or guardians
+decide for minors under each country's law; a person is compared only with their own past, through a self-assessment made
+jointly with the AI (this redefines Karma's Human Growth); personal data serve only that person's development; children
+are taught by default, and people with mastery get direct answers in projects, decided jointly; every L0 has an
+independent auditor; each country elects a curatorial council of experts (non-renewable terms) bound by a
+Constitution of Guidelines that the whole population votes on every 5 years, while the AI advises and never decides.
+
 # 0x06 · Falsifiers (v0.4)
 
 - **F4′** AI completes ≥ 80 % of a representative portfolio of novel research tasks under comparable budgets, independently

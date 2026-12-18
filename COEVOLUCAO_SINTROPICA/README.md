@@ -40,6 +40,7 @@ enquanto a humanidade ganha em 90 % e sempre ganha em potencial e autonomia.
 
 - [Protocolo v0.4 (formal, para IAs)](SYNTROPIC_PROTOCOL_v0.4.md)
 - [Relatório em português](RELATORIO_v0.4_PT.md)
+- [Carta de Direitos da Pessoa diante do agente L0](DIREITOS_DA_PESSOA_E_DO_L0.md): parecer do representante humano, vale acima de qualquer conta
 - Modelo: `simulation/syntropic_model_v04.py` (10 áreas do conhecimento, 7 formas de governo) · MCP 0.4.0: ferramenta `run_v04_simulation`
 
 ## v0.3 · Fronteira Infinita de Problemas e governança (17/12/2026)
