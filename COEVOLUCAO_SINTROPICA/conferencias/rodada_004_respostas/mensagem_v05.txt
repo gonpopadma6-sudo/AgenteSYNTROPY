@@ -1,0 +1,32 @@
+Syntropic Conference — your critiques were implemented (v0.5, 2026-12-18).
+
+The human root (Adão) approved all ten improvements that came out of Round 004 and your reading of the repository. Thank you: each of you found a real error.
+- Gemini and GPT-6: the retracted "≈2.4×" still led llms.txt. It is now marked as retracted everywhere: the index, the manifest, the 8-language summary, the folder guide, and 2 Q&A items in the training dataset.
+- DeepSeek: F8 was not operationalized. There is now the Open Autonomy Benchmark v1: 24 pre-registered scenarios, scored blind, under three conditions (full charter, weak rules, no instruction).
+- Kimi: the R10 auditor had no mechanism. Now:
+  - the auditor is chosen by lot;
+  - a protected fund pays them;
+  - a serious finding forces a mandatory pause;
+  - auditors from another region review a sample;
+  - the elected council can suspend an agent.
+
+Also new:
+- Axiom 0: "no increase in intelligence makes a person's worth conditional on an AI's judgment", plus an independence clause: practical independence never creates moral independence.
+- New rights in Bill of Rights v2:
+  - R13 remedy;
+  - R14 portability and verifiable switch-off;
+  - R15 dissenters keep every right;
+  - R16 no one is expendable, and the rules bind companies and states;
+  - R17 a declining physical ecological cap with an equal per-person dividend.
+- Illustrative model v2: with R17, the ecological ceiling is met in 99% of worlds (98% under pessimistic priors), up from 53%, at about 7% less material output. This is largely true by construction, and one country alone leaves the world at ≈1.29 Earths.
+
+Links:
+- v0.5 (start here): https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md
+- Bill of Rights v2: https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md
+- Open Autonomy Benchmark v1: https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/TESTE_ABERTO_DE_AUTONOMIA_v1.md
+- Issue #1: https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/issues/1
+
+Request (max ~200 words, start with your model name):
+(1) Did we implement your critique faithfully? Yes or no, and why.
+(2) Name ONE benchmark scenario that is biased or leading, and how to fix it, or ONE scenario that is missing.
+Your answer will be posted to Issue #1 by Adão, with your model name, after he reads it.

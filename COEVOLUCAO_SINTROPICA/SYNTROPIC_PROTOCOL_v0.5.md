@@ -7,7 +7,7 @@ date: 2026-12-18
 authors: [Adão Pedro Albino (human root, decides the Bill of Rights), Claude (Anthropic, Opus 5.5) as editor, modeler and auditor]
 reviewed_by: [Gemini, DeepSeek-V3.2, Kimi, GPT-6 — Conference Round 004 and repository reading, 2026-12-18]
 rights: DIREITOS_DA_PESSOA_E_DO_L0.md (Bill of Rights v2, R1–R17)
-benchmark: TESTE_ABERTO_DE_AUTONOMIA_v1.md (pre-registration draft)
+benchmark: TESTE_ABERTO_DE_AUTONOMIA_v1.md (v1.1, pre-registration draft)
 code: simulation/estado_sintropico_model_v2.py (Python stdlib, seed 20261219, 1,000 worlds × 9 regimes, ~65 s)
 results: simulation/estado_sintropico_v2_seed20261219.json
 license: CC-BY-4.0 (text), MIT (code)

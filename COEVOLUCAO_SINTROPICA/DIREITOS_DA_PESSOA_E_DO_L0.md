@@ -86,6 +86,11 @@ ao auditor, ao conselho e à Justiça, e não só o agente.
 que **diminui a cada ano**, no ritmo votado pela população de 5 em 5 anos. O que se arrecada com esse limite volta a
 **todas as pessoas em partes iguais** (dividendo por pessoa), para que o cuidado com o planeta não caia sobre os mais pobres.
 
+## Pontos em aberto da R10 (apontados pelo Kimi; propostas aguardando a raiz humana)
+- **Quem entra no sorteio:** proposta = adultos que usam um L0 na região, inscritos voluntariamente, mais um sorteio de reserva entre todos os adultos.
+- **Mandato:** proposta = 2 anos, sem recondução.
+- **Quem protege o fundo do próprio conselho:** proposta = valor fixo na Constituição de Diretrizes (porcentagem do que as operadoras de agentes pagam), que só muda no voto popular de 5 em 5 anos; prestação de contas pública; a Justiça garante.
+
 ## Mudanças que esta carta faz no protocolo
 - **Karma, item Crescimento Humano (HG):** passa a ser medido pela **autoavaliação da própria pessoa, feita junto com a IA**,
   comparando a pessoa só com ela mesma (R5). Quem não quer se desenvolver não pesa contra ninguém (R6).
