@@ -39,6 +39,7 @@ limites de Georgescu-Roegen e Daly, agricultura sintrópica de Götsch, orçamen
 Quatro camadas (pessoa → comunidade → país → mundo), Índice Sintrópico, triagem de políticas em 6 perguntas, plano em fases.
 
 - [Projeto integrado (texto)](ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md) · [apresentação em página](estado_sintropico_apresentacao.html)
+- [Simulações do Estado Sintrópico](RELATORIO_SIMULACOES_ESTADO_SINTROPICO_v1.md): 1.000 futuros, 6 caminhos, peso de cada peça; modelo `simulation/estado_sintropico_model_v1.py`
 
 ## v0.4 · Desenvolver todas as pessoas custa quase nada à IA (17/12/2026) — versão atual
 

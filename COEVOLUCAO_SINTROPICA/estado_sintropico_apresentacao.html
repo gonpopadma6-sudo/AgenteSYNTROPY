@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>O Estado Sintrópico</title>
-<meta name="claude:search" content="Apresentação didática de um projeto de governança que junta a Felicidade Interna Bruta do Butão, as capacidades de Sen e Nussbaum, a economia da rosquinha e um agente de IA para cada pessoa. Uma agrofloresta em quatro camadas, da pessoa ao mundo, abre o que há em cada nível ao toque. Inclui o índice, a triagem de políticas, lições de experiências reais e um plano em fases.">
+<meta name="claude:search" content="Apresentação didática de um projeto de governança que junta a Felicidade Interna Bruta do Butão, as capacidades de Sen e Nussbaum, a economia da rosquinha e um agente de IA para cada pessoa. Uma agrofloresta em quatro camadas, da pessoa ao mundo, abre o que há em cada nível ao toque. Inclui o índice, a triagem de políticas, lições de experiências reais, resultados de simulações com barras comparando seis caminhos e um plano em fases.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
@@ -147,7 +147,7 @@ footer a{color:#fff}
 </header>
 
 <nav class="nav" aria-label="Seções">
-<a href="#pecas">As peças</a><a href="#indice">O índice</a><a href="#triagem">A triagem</a><a href="#licoes">Lições reais</a><a href="#contas">As contas</a><a href="#fases">As fases</a>
+<a href="#pecas">As peças</a><a href="#indice">O índice</a><a href="#triagem">A triagem</a><a href="#licoes">Lições reais</a><a href="#simulacoes">As simulações</a><a href="#contas">As contas</a><a href="#fases">As fases</a>
 </nav>
 
 <section class="band" id="pecas"><div class="in">
@@ -177,6 +177,24 @@ footer a{color:#fff}
 <h2>O que as experiências reais ensinaram</h2>
 <p class="lead">Acertos e erros viraram regras do projeto.</p>
 <div class="lessons" id="lessons"></div>
+</div></section>
+
+<section class="band" id="simulacoes" style="background:var(--panel)"><div class="in">
+<h2>Nas simulações, o projeto alcança as pessoas; o planeta é o ponto difícil</h2>
+<p class="lead">1.000 futuros possíveis de 2026 a 2076, com 5 grupos de renda e as 10 capacidades de Nussbaum. Comparamos seis caminhos e tiramos uma peça de cada vez.</p>
+<div class="two">
+<div class="stat"><div class="big">0%</div><p>das pessoas abaixo do piso social em 2076 (hoje são 20%). O grupo mais pobre vai de 0,45 para 0,89.</p></div>
+<div class="stat"><div class="big">52%</div><p>dos futuros ficam dentro da rosquinha, com o planeta respeitado. Quando acontece, é por volta de 2062.</p></div>
+<div class="stat"><div class="big">9%</div><p>de risco de colapso, contra 52% no caminho guiado só pelo PIB.</p></div>
+</div>
+<h3 style="margin-top:24px">Índice Sintrópico em 2076 (hoje: 0,72)</h3>
+<div id="simbars"></div>
+<h3 style="margin-top:24px">Controle da própria vida em 2076</h3>
+<div id="simctrl"></div>
+<p class="note">Sem a Carta de Direitos e o auditor, o agente de IA vira vigilância: a liberdade cai abaixo da do mercado. Tecnologia sem governança piora a vida.</p>
+<h3 style="margin-top:24px">As peças que mais pesam</h3>
+<div class="lessons" id="pesos" style="color:var(--ink)"></div>
+<p class="note" style="margin-top:12px">Modelo simplificado, escrito por nós: os efeitos de cada peça são premissas com faixas de incerteza. Ele mostra o que acontece se as premissas valerem. O próximo passo é testar com dados reais (Fase 0).</p>
 </div></section>
 
 <section class="band" id="contas"><div class="in">
@@ -262,6 +280,18 @@ const LE=[["Butão: em 2025, 28,6% dos jovens estavam sem emprego, e muitos form
 ["Créditos de carbono em blockchain tiveram problemas de qualidade.","Finanças regenerativas só com auditoria e resultados conferidos."]];
 document.getElementById('lessons').innerHTML=LE.map(l=>'<div><span><b>O que aconteceu</b>'+l[0]+'</span><span><b>Regra no projeto</b><span class="rule">'+l[1]+'</span></span></div>').join('');
 
+const SB=[["Mercado guiado pelo PIB",0.75],["Tipo Butão",0.82],["Tipo Nova Zelândia",0.81],["Estado Sintrópico",0.93,1],["Sem a Carta e o auditor",0.83],["Só tecnologia, sem governança",0.71]];
+const SC=[["Mercado guiado pelo PIB",0.75],["Tipo Butão",0.81],["Tipo Nova Zelândia",0.82],["Estado Sintrópico",0.97,1],["Sem a Carta e o auditor",0.61],["Só tecnologia, sem governança",0.59]];
+const bars=a=>a.map(b=>'<div class="phase"><div class="n" style="color:var(--ink)">'+b[1].toFixed(2).replace('.',',')+'</div><div>'+(b[2]?'<b>'+b[0]+'</b>':b[0])+'<div class="bar" style="width:'+(b[1]*100)+'%;background:'+(b[2]?'var(--forest)':'var(--line)')+'"></div></div></div>').join('');
+document.getElementById('simbars').innerHTML=bars(SB);
+document.getElementById('simctrl').innerHTML=bars(SC);
+const PW=[["Carta de Direitos","a peça que mais protege as pessoas: sem ela, o Índice e a liberdade caem mais do que sem qualquer outra"],
+["Triagem em 6 perguntas (crescer em conhecimento, não em matéria)","sem ela, só 1,5% dos futuros cabem no planeta"],
+["Constituição de Diretrizes","sem ela, as reversões voltam e só 11% dos futuros cabem no planeta"],
+["Conselho eleito e desenho híbrido","sem eles, quase 5 anos a mais nas mãos de um grupo"],
+["Acordos diplomáticos","sem eles, o risco de colapso sobe 16 pontos"],
+["Agente L0","útil, mas pequeno sozinho: só funciona bem dentro das regras"]];
+document.getElementById('pesos').innerHTML=PW.map(p=>'<div style="background:var(--bg)"><span><b>'+p[0]+'</b></span><span>'+p[1]+'</span></div>').join('');
 const F=[["Fase 0","Piloto pessoal nos seus apps (Estudo Ativo, Corpo Firme 60+, Leitura Eficaz): um Índice Sintrópico pessoal, com autoavaliação nas 10 capacidades e dados só no aparelho.",12],
 ["Fase 1","Uma escola ou um grupo do projeto R.I.L.: agente educativo, auditor e consentimento dos pais.",28],
 ["Fase 2","Um bairro ou uma cidade: orçamento participativo com agentes que explicam as propostas, e bens comuns.",48],

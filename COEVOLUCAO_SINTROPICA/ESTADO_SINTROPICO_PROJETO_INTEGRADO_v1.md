@@ -169,6 +169,12 @@ Nenhuma lei, obra ou gasto público é aprovado sem responder às seis:
 
 ---
 
+## 7b. Simulações do próprio projeto (17/12/2026)
+Ver [RELATORIO_SIMULACOES_ESTADO_SINTROPICO_v1.md](RELATORIO_SIMULACOES_ESTADO_SINTROPICO_v1.md). Em 1.000 futuros: ninguém abaixo do piso social,
+grupo mais pobre de 0,45 para 0,89, risco de colapso 9% (mercado 52%), mas dentro da rosquinha só em 52% dos futuros (por volta de 2062).
+As peças que mais pesam: Carta de Direitos (pessoas), triagem com a regra de Daly e Constituição de Diretrizes (planeta),
+conselho eleito e diplomacia (segurança). O agente L0 sozinho pesa pouco: funciona dentro das regras.
+
 ## 8. Plano em fases (do pequeno para o grande)
 
 | Fase | Onde | O que fazer | Como saber se deu certo |
