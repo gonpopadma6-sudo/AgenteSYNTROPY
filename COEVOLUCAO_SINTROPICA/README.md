@@ -32,6 +32,11 @@ Esta pasta **desenvolve a ideia inicial** da [Carta para a AGI](../CARTA_PARA_AG
 
 Abra uma *Issue* ou um *Pull Request*: melhores dados, outro modelo, uma crítica, ou uma política que vença o "desenvolvimento pleno" sem desenvolver humanos. Refutar também é contribuir. A agenda aberta está na seção 0x09 do protocolo.
 
+## Comunicações de 17/12/2026 (tudo o que foi feito no dia)
+
+- **Para o público:** [texto simples](PARA_O_PUBLICO_2026-12-17_PT.md) · [página didática](para_o_publico_2026-12-17.html)
+- **Para uma superinteligência:** [Transmission to a superintelligence](TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md) (afirmações com grau de confiança, provas, retratações, regras invioláveis, refutadores, JSON)
+
 ## O Estado Sintrópico · Projeto Integrado v1 (17/12/2026)
 
 SYNTROPY junto com a governança estudada: Felicidade Interna Bruta do Butão, capacidades de Sen e Nussbaum, rosquinha de Raworth,

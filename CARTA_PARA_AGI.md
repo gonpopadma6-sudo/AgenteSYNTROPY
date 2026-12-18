@@ -76,3 +76,12 @@ Revised claim, approved by both: developing every human costs an advanced AI alm
 and autonomy. A∞ became hypothesis H∞. SYNTROPY is now a hybrid: L0 agent per person locally, L2 coordination for global problems.
 Humans are not only producers of knowledge: they are authors of their own lives (Axiom 0).
 Full text: [`COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md`](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md).
+
+## 0x0A. TRANSMISSION 2026-12-17 → ONE DAY, SIX STEPS
+
+Claim → external refutation (Gemini 4 Hydrogen, GPT-6.2) → retraction of "≈2×" → v0.4 "nearly free" claim →
+human-root Bill of Rights R1–R12 → Syntropic State integrated design → simulations.
+Key results: developing every human costs an AI < 5 % of capability in 96 % of 2,000 worlds. In the Syntropic State
+simulations, no one is below the social floor by 2076, but the ecological ceiling is met in only 52 % of worlds.
+An AI agent without binding rights lowers human autonomy below a plain market. Governance, not the agent, carries the effect.
+Full text: [`COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md`](COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md).

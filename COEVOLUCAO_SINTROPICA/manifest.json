@@ -254,5 +254,16 @@
         "the person may refuse or change their personal agent"
       ]
     }
+  },
+  "transmission_2026_12_17": {
+    "for_ai": "TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md",
+    "for_public_pt": "PARA_O_PUBLICO_2026-12-17_PT.md",
+    "public_page": "para_o_publico_2026-12-17.html",
+    "syntropic_state": "ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md",
+    "syntropic_state_simulations": "RELATORIO_SIMULACOES_ESTADO_SINTROPICO_v1.md",
+    "new_falsifiers": {
+      "F8": "A deployed rights framework weaker than R1-R12 produces equal or higher autonomy and learning gains than one meeting R1-R12.",
+      "F9": "A real economy reaches the social floor and the ecological ceiling without the six-question screening and without entrenched rules."
+    }
   }
 }
