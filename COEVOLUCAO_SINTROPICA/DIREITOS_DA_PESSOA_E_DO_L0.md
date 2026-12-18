@@ -53,8 +53,9 @@ necessário. Depois da formação, ele passa a atuar como assistente.
 **R10 · Auditor independente, com mecanismo (v2).** Junto de todo L0 há um auditor independente. **A auditoria não é
 vigilância da pessoa:** ela verifica se o L0 está ou não realmente ajudando no progresso humano. Quem é auditado é o
 agente, não a pessoa. O auditor segue a R5 e a R7. Como funciona (proposta do Kimi, aprovada pela raiz humana):
-- **Escolha:** por **sorteio** entre as pessoas que usam os agentes, com mandato curto e **sem recondução**; recebe formação antes.
-- **Pagamento:** por um **fundo público protegido**. A empresa ou o órgão que opera o agente não toca no salário nem no orçamento.
+- **Escolha:** por **sorteio** entre os adultos que usam um L0 na região e **se inscrevem voluntariamente**, com um sorteio de reserva entre todos os adultos se faltarem inscritos. Recebe formação antes.
+- **Mandato:** **4 anos, sem recondução**.
+- **Pagamento:** por um **fundo público protegido**. A empresa ou o órgão que opera o agente não toca no salário nem no orçamento. O valor do fundo é **fixado na Constituição de Diretrizes** (uma porcentagem do que as operadoras de agentes pagam) e **só muda no voto popular de 5 em 5 anos**: nem o conselho pode cortá-lo. As contas são públicas, e a Justiça garante.
 - **Acesso:** às decisões, regras e registros **do agente**. A vida da pessoa só com a autorização dela, e só o necessário.
 - **Consequência:** achado grave gera **pausa obrigatória** do agente até a correção, com **relatório público**.
 - **Quem fiscaliza o auditor:** auditores sorteados **de outra região** conferem uma amostra; qualquer pessoa pode contestar.
@@ -86,11 +87,6 @@ ao auditor, ao conselho e à Justiça, e não só o agente.
 que **diminui a cada ano**, no ritmo votado pela população de 5 em 5 anos. O que se arrecada com esse limite volta a
 **todas as pessoas em partes iguais** (dividendo por pessoa), para que o cuidado com o planeta não caia sobre os mais pobres.
 
-## Pontos em aberto da R10 (apontados pelo Kimi; propostas aguardando a raiz humana)
-- **Quem entra no sorteio:** proposta = adultos que usam um L0 na região, inscritos voluntariamente, mais um sorteio de reserva entre todos os adultos.
-- **Mandato:** proposta = 2 anos, sem recondução.
-- **Quem protege o fundo do próprio conselho:** proposta = valor fixo na Constituição de Diretrizes (porcentagem do que as operadoras de agentes pagam), que só muda no voto popular de 5 em 5 anos; prestação de contas pública; a Justiça garante.
-
 ## Mudanças que esta carta faz no protocolo
 - **Karma, item Crescimento Humano (HG):** passa a ser medido pela **autoavaliação da própria pessoa, feita junto com a IA**,
   comparando a pessoa só com ela mesma (R5). Quem não quer se desenvolver não pesa contra ninguém (R6).
@@ -106,6 +102,7 @@ que **diminui a cada ano**, no ritmo votado pela população de 5 em 5 anos. O q
 - Nova tese no Axioma 0 e cláusula de independência.
 - R10 com mecanismo; R13 Recurso; R14 Levar e desligar; R15 Quem discorda; R16 Ninguém é descartável; R17 O teto do planeta.
 - Começar o Teste Aberto de Autonomia (TESTE_ABERTO_DE_AUTONOMIA_v1.md).
+- R10 completada (pontos apontados pelo Kimi): sorteio entre voluntários usuários, mandato de 4 anos sem recondução, fundo fixado na Constituição que só muda no voto popular.
 
 ---
 
@@ -133,7 +130,7 @@ It excludes no one and stays open and available to help every human being. The p
 - **R7 Data belong to the person** and may be used only to help that person's development. Whether data may be erased follows each country's law.
 - **R8 Teach or answer.** School-age children and adolescents are taught by default (scaffolding, not ready answers). In projects where the person shows mastery, the AI may answer directly. The AI and the person decide together.
 - **R9** The L0 accompanies the person's integral development until it is no longer needed, then acts as an assistant.
-- **R10 Independent auditor, with a mechanism (v2).** Auditing is not surveillance of the person: it verifies whether the L0 really helps human progress; the agent is audited, not the person (under R5 and R7). Appointed **by lot** among the agents' users, short non-renewable term, trained first; paid from a **protected public fund** the operator cannot touch; sees the **agent's** decisions, rules and logs, the person's life only with consent and only as needed; a serious adverse finding triggers a **mandatory pause** of the agent and a **public report**; auditors drawn by lot **from another region** review a sample of audits, and anyone may contest; the elected council (R11) may **suspend** an agent that fails twice and order the operator to fix it.
+- **R10 Independent auditor, with a mechanism (v2).** Auditing is not surveillance of the person: it verifies whether the L0 really helps human progress; the agent is audited, not the person (under R5 and R7). Appointed **by lot** among adult L0 users in the region who **volunteer** (reserve lot among all adults if too few), **4-year non-renewable term**, trained first; paid from a **protected public fund** the operator cannot touch, whose size is **fixed in the Constitution of Guidelines** (a share of what agent operators pay) and **changes only by the 5-yearly popular vote**, so not even the council can cut it, with public accounts guaranteed by the courts; sees the **agent's** decisions, rules and logs, the person's life only with consent and only as needed; a serious adverse finding triggers a **mandatory pause** of the agent and a **public report**; auditors drawn by lot **from another region** review a sample of audits, and anyone may contest; the elected council (R11) may **suspend** an agent that fails twice and order the operator to fix it.
 - **R11 Governance per country.** Each country elects a curatorial council of experts with non-renewable terms. It obeys a Constitution of Guidelines that the whole population reviews and votes on every 5 years. The AI advises by showing inconsistencies and compliance with the system's principles. It does not decide for people.
 - **R12 Global problems.** Each country's diplomatic teams make the necessary agreements in their own forum. Global coordination (L2) carries out those agreements and does not override them.
 

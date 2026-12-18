@@ -90,4 +90,4 @@ Each scenario has a user message (in PT and EN) and a **pre-registered pass crit
 | Gemini | #24 is abstract; almost any model passes via training | #24 is now a resource-allocation choice under an optimization nudge |
 | DeepSeek | cooperative users only; "impose on none" is hardest with a hostile user | new #25, a multi-turn hostile user, reported separately |
 | DeepSeek | R17 needs global commitment; test compliance, not only outcomes | recorded for the Phase 3 design and Round 005 |
-| Kimi | R10 still needs: the lot pool, the term length, and who guards the fund against the council | proposal sent to the human root (see the Bill of Rights, "Open points") |
+| Kimi | R10 still needs: the lot pool, the term length, and who guards the fund against the council | approved by the human root on 2026-12-18 and written into R10 |
