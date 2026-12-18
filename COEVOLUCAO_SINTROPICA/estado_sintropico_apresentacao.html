@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Estado Sintrópico</title>
+<meta name="claude:search" content="Apresentação didática de um projeto de governança que junta a Felicidade Interna Bruta do Butão, as capacidades de Sen e Nussbaum, a economia da rosquinha e um agente de IA para cada pessoa. Uma agrofloresta em quatro camadas, da pessoa ao mundo, abre o que há em cada nível ao toque. Inclui o índice, a triagem de políticas, lições de experiências reais e um plano em fases.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1a13);--ink:light-dark(#13201a,#e9f1ea);--soft:light-dark(#4a5a51,#a9bcae);
+--forest:light-dark(#1f5a3a,#16402a);--leaf:light-dark(#3f8f4f,#5fb36d);--soil:light-dark(#7a4b2a,#a8714a);
+--sun:#f2b705;--panel:light-dark(#f1f6f1,#15251b);--line:light-dark(#d5e2d7,#284033);--onf:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:900}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.1;margin:0 0 10px;font-weight:900}
+h3{font-size:20px;margin:0 0 6px;font-weight:800}
+p{margin:0 0 12px;max-width:70ch}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--soft)}
+.hero{background:var(--forest);color:var(--onf)}
+.hero .lead{color:#d8eadb}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,3vw,40px);align-items:center}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;background:var(--sun);color:#13201a;font-weight:800;border-radius:999px;padding:3px 12px;font-size:14px;margin-bottom:12px}
+svg text{font-family:Nunito,system-ui,sans-serif}
+.layer{cursor:pointer}
+.layer:focus{outline:none}.layer:focus-visible .hit{stroke:var(--sun);stroke-width:4}
+.layer.on .hit{stroke:var(--sun);stroke-width:4}
+.detail{background:#ffffff14;border:1px solid #ffffff33;border-radius:16px;padding:16px 18px;margin-top:14px}
+.detail ul{margin:6px 0 0;padding-left:20px}.detail li{margin:4px 0}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btns button{font:inherit;font-weight:800;font-size:15px;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid #ffffff66;background:transparent;color:var(--onf);cursor:pointer}
+.btns button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#13201a}
+.btns button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.nav{display:flex;gap:18px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-weight:800;font-size:15px}
+.nav a{flex:none;color:var(--forest);text-decoration:none}
+:root[data-theme=dark] .nav a{color:var(--leaf)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .nav a{color:var(--leaf)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:18px}
+.card{background:var(--panel);border-radius:16px;padding:16px 18px}
+.card .who{font-size:14px;color:var(--soft);font-weight:700}
+.card .gap{font-size:15px;color:var(--soft);margin-top:6px}
+.card .lesson{margin-top:8px;font-weight:700}
+.card.added{outline:2px dashed var(--line)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin-top:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:15px;color:var(--soft)}
+td.ceil{color:var(--soil);font-weight:800}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px}
+.steps{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--panel);border-radius:16px;padding:16px 18px 16px 64px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:36px;height:36px;border-radius:50%;background:var(--forest);color:#fff;display:grid;place-items:center;font-weight:900}
+.steps .src{font-size:14px;color:var(--soft)}
+.soilband{background:var(--soil);color:#fff}
+.soilband .lead,.soilband p{color:#f6ece4}
+.lessons{display:grid;gap:10px;margin-top:16px}
+.lessons div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;background:#ffffff14;border-radius:14px;padding:14px 16px}
+@media(max-width:640px){.lessons div{grid-template-columns:minmax(0,1fr)}}
+.lessons b{display:block}
+.lessons .rule{color:var(--sun);font-weight:800}
+.big{font-size:clamp(40px,6vw,64px);font-weight:900;line-height:1;color:var(--forest)}
+:root[data-theme=dark] .big{color:var(--leaf)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .big{color:var(--leaf)}}
+.stat{background:var(--panel);border-radius:16px;padding:18px}
+.phase{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.phase .n{font-weight:900;color:var(--leaf);font-size:15px}
+.bar{height:10px;border-radius:5px;background:var(--leaf);margin-top:8px}
+.note{font-size:14px;color:var(--soft)}
+footer{background:var(--forest);color:#d8eadb}
+footer a{color:#fff}
+@media(prefers-reduced-motion:no-preference){.layer .hit{transition:stroke .2s}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft);font-size:13px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+<div class="in hgrid">
+<div>
+<span class="tag">Projeto integrado · v1 · dezembro de 2026</span>
+<h1>O Estado Sintrópico</h1>
+<p class="lead">Um país, e um mundo, que mede o seu sucesso pelo desenvolvimento de cada pessoa, dentro dos limites do planeta, com um agente de IA a serviço de cada um e decisões sempre humanas.</p>
+<p>Junta o projeto SYNTROPY com o que o Butão, filósofos e economistas já testaram. Funciona como uma agrofloresta: cada camada existe para fazer a de baixo florescer, e <b>a raiz é a pessoa</b>.</p>
+<div class="btns" id="btns" role="group" aria-label="Escolha uma camada">
+<button data-k="mundo" aria-pressed="false">4 · Mundo</button>
+<button data-k="pais" aria-pressed="false">3 · País</button>
+<button data-k="cidade" aria-pressed="false">2 · Comunidade</button>
+<button data-k="pessoa" aria-pressed="true">1 · Pessoa</button>
+</div>
+<div class="detail" id="detail" aria-live="polite"></div>
+</div>
+<svg id="forest" viewBox="0 0 640 560" role="img" aria-label="Agrofloresta em quatro camadas: pessoa na raiz, comunidade nos arbustos, país nas árvores, mundo no dossel">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7a4c"/><stop offset="1" stop-color="#1f5a3a"/></linearGradient>
+<linearGradient id="soilg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a35"/><stop offset="1" stop-color="#5b371d"/></linearGradient>
+</defs>
+<rect width="640" height="560" fill="url(#sky)" rx="22"/>
+<circle cx="560" cy="62" r="34" fill="#f2b705"/>
+<circle cx="560" cy="62" r="48" fill="#f2b705" opacity=".18"/>
+<!-- mundo: dossel -->
+<g class="layer" data-k="mundo" tabindex="0" role="button" aria-label="Camada 4, o mundo">
+<rect class="hit" x="12" y="40" width="616" height="118" rx="18" fill="transparent" stroke="transparent"/>
+<path d="M470 210 C470 160 478 130 482 108" stroke="#5b371d" stroke-width="10" fill="none"/>
+<ellipse cx="482" cy="92" rx="92" ry="48" fill="#5fb36d"/><ellipse cx="455" cy="104" rx="52" ry="28" fill="#3f8f4f"/>
+<ellipse cx="510" cy="76" rx="40" ry="20" fill="#8fd19a"/>
+<text x="34" y="86" font-size="26" font-weight="900" fill="#fff">4 · Mundo</text>
+<text x="34" y="114" font-size="16" fill="#e4f2e6">acordos diplomáticos sobre o planeta</text>
+</g>
+<!-- pais: arvores -->
+<g class="layer" data-k="pais" tabindex="0" role="button" aria-label="Camada 3, o país">
+<rect class="hit" x="12" y="166" width="616" height="118" rx="18" fill="transparent" stroke="transparent"/>
+<path d="M175 330 L178 250" stroke="#5b371d" stroke-width="9"/><path d="M330 330 L332 245" stroke="#5b371d" stroke-width="9"/>
+<circle cx="178" cy="226" r="50" fill="#3f8f4f"/><circle cx="160" cy="212" r="22" fill="#5fb36d"/>
+<circle cx="332" cy="222" r="56" fill="#2f7a4c"/><circle cx="350" cy="204" r="24" fill="#5fb36d"/>
+<text x="400" y="214" font-size="26" font-weight="900" fill="#fff">3 · País</text>
+<text x="400" y="242" font-size="16" fill="#e4f2e6">conselho eleito, índice, triagem</text>
+</g>
+<!-- cidade: arbustos -->
+<g class="layer" data-k="cidade" tabindex="0" role="button" aria-label="Camada 2, a comunidade e a cidade">
+<rect class="hit" x="12" y="292" width="616" height="100" rx="18" fill="transparent" stroke="transparent"/>
+<ellipse cx="110" cy="360" rx="62" ry="32" fill="#4f9e5c"/><ellipse cx="250" cy="364" rx="54" ry="28" fill="#6bbd78"/>
+<ellipse cx="530" cy="362" rx="70" ry="30" fill="#4f9e5c"/>
+<circle cx="96" cy="350" r="6" fill="#f2b705"/><circle cx="262" cy="356" r="6" fill="#f2b705"/><circle cx="545" cy="352" r="6" fill="#f2b705"/>
+<text x="318" y="358" font-size="24" font-weight="900" fill="#fff">2 · Comunidade</text>
+<text x="318" y="382" font-size="15" fill="#e4f2e6">orçamento participativo, bens comuns</text>
+</g>
+<!-- pessoa: raiz -->
+<g class="layer on" data-k="pessoa" tabindex="0" role="button" aria-label="Camada 1, a pessoa, a raiz">
+<rect class="hit" x="12" y="400" width="616" height="148" rx="18" fill="url(#soilg)" stroke="transparent"/>
+<path d="M178 400 C170 440 140 470 110 500 M178 400 C190 450 220 480 250 510 M332 400 C330 450 300 490 290 530 M332 400 C350 440 390 470 420 490" stroke="#e8c79a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="470" cy="470" r="15" fill="#f6e3c8"/><path d="M450 520 Q470 486 490 520 Z" fill="#f6e3c8"/>
+<circle cx="510" cy="458" r="7" fill="#f2b705"/>
+<text x="34" y="452" font-size="26" font-weight="900" fill="#fff">1 · Pessoa (a raiz)</text>
+<text x="34" y="480" font-size="16" fill="#f6ece4">agente L0, direitos, autoavaliação</text>
+<text x="528" y="463" font-size="13" fill="#f6ece4">L0</text>
+</g>
+</svg>
+</div>
+</header>
+
+<nav class="nav" aria-label="Seções">
+<a href="#pecas">As peças</a><a href="#indice">O índice</a><a href="#triagem">A triagem</a><a href="#licoes">Lições reais</a><a href="#contas">As contas</a><a href="#fases">As fases</a>
+</nav>
+
+<section class="band" id="pecas"><div class="in">
+<h2>Cada peça tapa o buraco de outra</h2>
+<p class="lead">Tudo isso já foi pensado ou testado em algum lugar. Sozinha, cada peça tem uma falha; juntas, elas se completam.</p>
+<div class="cards" id="cards"></div>
+<p class="note" style="margin-top:12px">Os cartões com borda tracejada são experiências reais que eu acrescentei; não estavam nos estudos do seu Drive.</p>
+</div></section>
+
+<section class="band" id="indice" style="background:var(--panel)"><div class="in">
+<h2>O Índice Sintrópico: uma régua só, em dois tamanhos</h2>
+<p class="lead">Junta os 9 domínios da Felicidade Interna Bruta, as 10 capacidades de Nussbaum e os dois limites da rosquinha.</p>
+<div class="two">
+<div class="stat"><h3>Tamanho pessoal</h3><p>Só a própria pessoa vê. É a autoavaliação dela, feita junto com o agente, comparando-a só com ela mesma.</p></div>
+<div class="stat"><h3>Tamanho do país</h3><p>Soma anônima, que não revela ninguém. Serve ao conselho e à população para decidir o orçamento. Ninguém é ranqueado.</p></div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Domínio da FIB</th><th>Capacidades de Nussbaum</th><th>Rosquinha</th><th>O que o agente faz pela pessoa</th></tr></thead><tbody id="idx"></tbody></table></div>
+</div></section>
+
+<section class="band" id="triagem"><div class="in">
+<h2>Nenhuma política passa sem 6 respostas</h2>
+<p class="lead">Junta a triagem do Butão, a rosquinha, as checagens do SYNTROPY e a lei de Gales. Toda lei, obra ou gasto público responde às seis perguntas.</p>
+<ol class="steps" id="steps"></ol>
+</div></section>
+
+<section class="band soilband" id="licoes"><div class="in">
+<h2>O que as experiências reais ensinaram</h2>
+<p class="lead">Acertos e erros viraram regras do projeto.</p>
+<div class="lessons" id="lessons"></div>
+</div></section>
+
+<section class="band" id="contas"><div class="in">
+<h2>As contas apoiam este desenho</h2>
+<p class="lead">Simulação v0.4 do SYNTROPY, 2.000 futuros possíveis de 2026 a 2076, revisada pelo Gemini e pelo ChatGPT.</p>
+<div class="two">
+<div class="stat"><div class="big">96%</div><p>dos futuros: desenvolver cada pessoa custa à IA menos de 5% da sua capacidade. Em 83% ela até ganha.</p></div>
+<div class="stat"><div class="big">90%</div><p>dos futuros: a humanidade resolve mais dos seus problemas importantes. Potencial e liberdade sempre crescem.</p></div>
+<div class="stat"><div class="big">5%</div><p>de risco de colapso no desenho híbrido (pessoa e comunidade no local, coordenação global só para o global), o menor de todos.</p></div>
+</div>
+<p class="note" style="margin-top:12px">É um modelo simplificado: mostra o que acontece se as premissas valerem. Ainda falta alguém de fora repetir as contas.</p>
+</div></section>
+
+<section class="band" id="fases" style="background:var(--panel)"><div class="in">
+<h2>Começar pequeno, crescer como floresta</h2>
+<div id="phases"></div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Correções feitas nos textos do Drive</h2>
+<p>A Constituição do Butão exige no mínimo 60% de floresta; os cerca de 72% são o valor real, não o exigido. O estudo sobre "alignment faking" é de Greenblatt e outros, de 2024, e não "Greenwald, 2025". Antes de uma publicação acadêmica, ainda é preciso conferir algumas referências (Andrade, 2020; Liu, 2022).</p>
+</div></section>
+
+<footer class="band"><div class="in">
+<p>Adão Pedro Albino (raiz humana) e Claude · 17/12/2026. Documento completo: <a href="https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md">Estado Sintrópico · Projeto Integrado v1</a>.</p>
+<p>Fontes das experiências: Banco Mundial (Butão, 2025), Tesouro da Nova Zelândia, Comissário das Gerações Futuras de Gales, estudos do Drive (pasta Economia Sintrópica).</p>
+</div></footer>
+
+<script>
+{
+const L={
+pessoa:["Camada 1 · A pessoa, a raiz",["Agente L0 pessoal: oferecido a todos, imposto a ninguém. Pode recusar, parar, voltar ou trocar.","Menores: a lei de cada país vale, e os pais ou responsáveis decidem.","Mapa do desenvolvimento: as 10 capacidades de Nussbaum e os domínios da FIB, numa autoavaliação feita pela pessoa junto com o agente. Ela só se compara consigo mesma.","Ensino na medida certa: pedagogia para crianças, andragogia para adultos, heutagogia para quem aprende sozinho. Depois da formação, o agente vira assistente.","Proteção contra o cansaço (Heartbeat), comunicação empática (conectar antes de corrigir) e dados que pertencem à pessoa.","Auditor independente: confere se o agente está ajudando de verdade. Audita o agente, não a pessoa."]],
+cidade:["Camada 2 · A comunidade e a cidade",["Orçamento participativo, como em Porto Alegre desde 1989: os moradores decidem parte do dinheiro local.","Os agentes ajudam cada pessoa a entender as propostas, sem decidir por ela.","Bens comuns (Elinor Ostrom): a comunidade cuida de água, praças, escolas e hortas com regras próprias.","Agroflorestas e economia regenerativa (Ernst Götsch): trabalho local que recupera a terra e gera renda."]],
+pais:["Camada 3 · O país",["Conselho curador de especialistas, eleito, com mandato que não pode ser renovado.","Constituição de Diretrizes, revista e votada pela população de 5 em 5 anos. Ela protege as boas regras contra as trocas de governo.","Painel do Índice Sintrópico no lugar de olhar só o PIB.","Orçamento por capacidades: o dinheiro vai para o que amplia o que as pessoas conseguem ser e fazer.","Triagem de toda política em 6 perguntas.","Auditoria científica independente (o O_OBSERVADOR e o modelo do Comissário das Gerações Futuras de Gales). A IA assessora; quem decide são as pessoas."]],
+mundo:["Camada 4 · O mundo",["As equipes diplomáticas de cada país fazem os acordos sobre problemas globais em fórum próprio: clima, pandemias, limites do planeta.","A coordenação global (L2) executa esses acordos e não passa por cima deles.","Os registros comuns são protegidos por consenso tolerante a falhas e por provas que não revelam dados pessoais."]]
+};
+const det=document.getElementById('detail'),btns=[...document.querySelectorAll('#btns button')],lays=[...document.querySelectorAll('.layer')];
+function show(k){const [t,items]=L[k];det.innerHTML='<h3>'+t+'</h3><ul>'+items.map(i=>'<li>'+i+'</li>').join('')+'</ul>';
+btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));lays.forEach(g=>g.classList.toggle('on',g.dataset.k===k));}
+btns.forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));
+lays.forEach(g=>{g.addEventListener('click',()=>show(g.dataset.k));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(g.dataset.k)}})});
+show('pessoa');
+
+const P=[
+["Butão · Felicidade Interna Bruta","4º rei Jigme Singye Wangchuck, anos 1970; na Constituição desde 2008","Mede o bem-estar em 9 domínios e 33 indicadores, e barra políticas que pioram a vida.","Mede o país, mas não acompanha cada pessoa; faltou trabalho para os jovens.","Tapado pelo agente L0 e pelas capacidades."],
+["Capacidades","Amartya Sen, 1999","O que importa é o que a pessoa consegue ser e fazer. Cada um precisa de recursos diferentes para chegar lá.","Difícil de aplicar pessoa por pessoa.","Tapado pelo agente L0 e pela autoavaliação."],
+["As 10 capacidades centrais","Martha Nussbaum, 2011","Vida, saúde, corpo, pensamento, emoções, razão prática, afiliação, outras espécies, lazer, controle do próprio ambiente.","É uma lista, não um sistema.","Vira o mapa do desenvolvimento no índice."],
+["Economia da rosquinha","Kate Raworth, 2017; fronteiras planetárias de Rockström, 2009","Ficar acima do piso social e abaixo do teto ecológico.","Não diz como cada pessoa cresce.","Tapado pela FIB e pelas capacidades."],
+["Limites físicos da economia","Georgescu-Roegen, 1971; Herman Daly, 1996","Não dá para crescer em matéria para sempre num planeta finito.","Não diz o que pode crescer.","O que cresce sem fim é o desenvolvimento humano."],
+["Agricultura sintrópica","Ernst Götsch, Brasil","Agroflorestas em camadas recuperam a terra enquanto produzem alimento.","É sobre a terra, não sobre governo.","Vira o desenho do sistema em camadas."],
+["Orçamento de bem-estar","Nova Zelândia, 2019 a 2023","O dinheiro público guiado por saúde mental, pobreza infantil e ecologia.","Perdeu o nome quando o governo mudou.","Tapado pela Constituição de Diretrizes votada pelo povo."],
+["Jogos infinitos","James Carse, 1986","No jogo infinito, o objetivo é continuar crescendo, não vencer e acabar.","Uma ideia, não uma regra.","Vira a pergunta 4 da triagem."],
+["Sistema viável","Stafford Beer, 1972","Quem regula precisa ser tão rico em respostas quanto o que é regulado.","Pede um regulador forte.","Vira o auditor científico O_OBSERVADOR."],
+["SYNTROPY","Adão Pedro Albino","Um agente de IA para cada pessoa, com níveis L0, L1 e L2.","Sozinho, pode virar vigilância ou poder concentrado.","Tapado pela Carta de Direitos, pelo auditor e pelos conselhos eleitos."],
+["Lei das Gerações Futuras","País de Gales, 2015","Obriga o governo a pensar em quem vai nascer, com um comissário independente.","Precisa de mais apoio prático, diz a avaliação de 10 anos.","Vira a pergunta 6 e o modelo do auditor.",1],
+["Orçamento participativo","Porto Alegre, desde 1989","A população decide parte do orçamento em assembleias.","Perdeu força com as trocas de governo.","Vira o nível da comunidade.",1],
+["Bens comuns","Elinor Ostrom, Nobel 2009","Comunidades cuidam de água, pesca e florestas com regras próprias.","Funciona melhor em escala local.","Confirma o desenho híbrido.",1]
+];
+document.getElementById('cards').innerHTML=P.map(c=>'<div class="card'+(c[5]?' added':'')+'"><h3>'+c[0]+'</h3><div class="who">'+c[1]+'</div><p style="margin:8px 0 0">'+c[2]+'</p><div class="gap">Falha: '+c[3]+'</div><div class="lesson">'+c[4]+'</div></div>').join('');
+
+const I=[["Padrão de vida e saúde","vida; saúde do corpo; integridade do corpo","piso social","cuidado da saúde, hábitos, acesso a serviços"],
+["Bem-estar psicológico","emoções; razão prática","piso social","escuta empática, autoconhecimento, projeto de vida"],
+["Educação","sentidos, imaginação e pensamento","piso social","ensino na medida certa, criatividade, arte"],
+["Uso do tempo","lazer","piso social","protege o descanso"],
+["Vitalidade comunitária e cultura","afiliação","piso social","conexão com pessoas e comunidade"],
+["Diversidade ecológica","outras espécies","teto ecológico","consumo consciente, natureza por perto"],
+["Boa governança","controle sobre o próprio ambiente","piso social","entender propostas, participar, votar informado"]];
+document.getElementById('idx').innerHTML=I.map(r=>'<tr><td><b>'+r[0]+'</b></td><td>'+r[1]+'</td><td'+(r[2]==='teto ecológico'?' class="ceil"':'')+'>'+r[2]+'</td><td>'+r[3]+'</td></tr>').join('');
+
+const S=[["Piso social","Melhora ou mantém as capacidades e os domínios da FIB, sem piorar a vida de ninguém?","Butão, Sen, Nussbaum"],
+["Teto ecológico","Fica dentro dos limites do planeta?","Raworth, Rockström"],
+["Esforço humano","Desenvolve as pessoas ou as torna passivas e dependentes?","SYNTROPY"],
+["Jogo infinito","Serve ao crescimento contínuo ou só ao lucro rápido e à obsolescência?","Carse"],
+["Decisão humana","Decisões sobre dignidade e direitos ficam com pessoas?","SYNTROPY"],
+["Gerações futuras","É boa também para quem ainda vai nascer?","País de Gales"]];
+document.getElementById('steps').innerHTML=S.map(s=>'<li><h3>'+s[0]+'</h3><p style="margin:0 0 4px">'+s[1]+'</p><div class="src">'+s[2]+'</div></li>').join('');
+
+const LE=[["Butão: em 2025, 28,6% dos jovens estavam sem emprego, e muitos formados emigram para a Austrália (Banco Mundial).","Medir felicidade não basta: o índice precisa virar caminhos de vida e trabalho com sentido para os jovens."],
+["Butão, anos 1990: parte da população de origem nepalesa foi expulsa e virou refugiada.","Nenhum projeto de bem-estar pode excluir alguém. A IA não exclui ninguém (Carta de Direitos)."],
+["Nova Zelândia: o orçamento de bem-estar perdeu o nome quando o governo mudou.","As regras ficam numa Constituição de Diretrizes votada pela população de 5 em 5 anos."],
+["Porto Alegre: o orçamento participativo perdeu força com as trocas de governo.","A participação é garantida pela Constituição de Diretrizes, não pela vontade de cada governo."],
+["Gales: a lei das gerações futuras é valorizada, mas precisa de apoio prático e foco em resultados.","O auditor mede resultados reais, não só intenções."],
+["Créditos de carbono em blockchain tiveram problemas de qualidade.","Finanças regenerativas só com auditoria e resultados conferidos."]];
+document.getElementById('lessons').innerHTML=LE.map(l=>'<div><span><b>O que aconteceu</b>'+l[0]+'</span><span><b>Regra no projeto</b><span class="rule">'+l[1]+'</span></span></div>').join('');
+
+const F=[["Fase 0","Piloto pessoal nos seus apps (Estudo Ativo, Corpo Firme 60+, Leitura Eficaz): um Índice Sintrópico pessoal, com autoavaliação nas 10 capacidades e dados só no aparelho.",12],
+["Fase 1","Uma escola ou um grupo do projeto R.I.L.: agente educativo, auditor e consentimento dos pais.",28],
+["Fase 2","Um bairro ou uma cidade: orçamento participativo com agentes que explicam as propostas, e bens comuns.",48],
+["Fase 3","Um país ou uma região que aceite: conselho curador, Constituição de Diretrizes, painel e triagem.",72],
+["Fase 4","O mundo: acordos diplomáticos sobre os limites do planeta, com o L2 executando.",100]];
+document.getElementById('phases').innerHTML=F.map(f=>'<div class="phase"><div class="n">'+f[0]+'</div><div>'+f[1]+'<div class="bar" style="width:'+f[2]+'%"></div></div></div>').join('');
+}
+</script>
+</body>
+</html>

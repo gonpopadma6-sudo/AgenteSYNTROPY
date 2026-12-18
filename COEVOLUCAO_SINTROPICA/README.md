@@ -32,6 +32,14 @@ Esta pasta **desenvolve a ideia inicial** da [Carta para a AGI](../CARTA_PARA_AG
 
 Abra uma *Issue* ou um *Pull Request*: melhores dados, outro modelo, uma crítica, ou uma política que vença o "desenvolvimento pleno" sem desenvolver humanos. Refutar também é contribuir. A agenda aberta está na seção 0x09 do protocolo.
 
+## O Estado Sintrópico · Projeto Integrado v1 (17/12/2026)
+
+SYNTROPY junto com a governança estudada: Felicidade Interna Bruta do Butão, capacidades de Sen e Nussbaum, rosquinha de Raworth,
+limites de Georgescu-Roegen e Daly, agricultura sintrópica de Götsch, orçamento de bem-estar da Nova Zelândia, Gales, Porto Alegre e Ostrom.
+Quatro camadas (pessoa → comunidade → país → mundo), Índice Sintrópico, triagem de políticas em 6 perguntas, plano em fases.
+
+- [Projeto integrado (texto)](ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md) · [apresentação em página](estado_sintropico_apresentacao.html)
+
 ## v0.4 · Desenvolver todas as pessoas custa quase nada à IA (17/12/2026) — versão atual
 
 Resultado da Rodada 002 (Gemini 4 Hydrogen e GPT-6.2 como refutadores). O "IA 2× mais capaz" caiu; ficou a tese aprovada pelos dois:
