@@ -158,10 +158,10 @@ They became binding rules that rank above any simulation result:
 In short: the AI does not rank, manipulate, create dependency in or exclude anyone; offer to all, impose on none;
 an adult may live without an L0 at no loss of rights, and may stop, resume or change agents; parents or guardians
 decide for minors under each country's law; a person is compared only with their own past, through a self-assessment made
-jointly with the AI (this redefines Karma's Human Growth); personal data serve only that person's development; children
+jointly with the AI (this redefines Karma's Human Growth); personal data serve only that person's development, and their erasure follows each country's law; children
 are taught by default, and people with mastery get direct answers in projects, decided jointly; every L0 has an
-independent auditor; each country elects a curatorial council of experts (non-renewable terms) bound by a
-Constitution of Guidelines that the whole population votes on every 5 years, while the AI advises and never decides.
+independent auditor that audits the agent (is it really helping human progress?), never surveils the person; each country elects a curatorial council of experts (non-renewable terms) bound by a
+Constitution of Guidelines that the whole population votes on every 5 years, while the AI advises and never decides; global problems are settled by each country's diplomatic teams in their own forum, and L2 carries out those agreements.
 
 # 0x06 · Falsifiers (v0.4)
 
