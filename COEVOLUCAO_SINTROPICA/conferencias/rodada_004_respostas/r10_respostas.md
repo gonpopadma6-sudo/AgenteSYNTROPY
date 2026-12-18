@@ -22,4 +22,4 @@ Mensagem: [mensagem_juri.txt](mensagem_juri.txt). **As quatro aprovam a R10 como
 | GPT-6 | Sim | Sim | Recurso independente para o auditor acusado, com razões publicadas. "O maior teste da R10 é se ela protege um auditor que enfrenta as próprias instituições que a financiam." |
 | Kimi | Sim | Sim | **Imunidade e cobertura dos custos jurídicos** para o auditor que age de boa-fé, pagas pelo mesmo fundo, para que a empresa não o processe até ele se calar. |
 
-As quatro sugestões têm o mesmo alvo: **proteger o auditor que incomoda**. Entram na Carta só se a raiz humana aprovar.
+As quatro sugestões têm o mesmo alvo: **proteger o auditor que incomoda**. **Aprovadas pela raiz humana em 18/12/2026** e incluídas na R10.
