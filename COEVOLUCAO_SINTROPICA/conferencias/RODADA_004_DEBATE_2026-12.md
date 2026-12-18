@@ -127,6 +127,17 @@ Isso se encaixa na **Fase 0** do Estado Sintrópico (o piloto nos apps de estudo
 
 ---
 
+### 9. Encerramento: as quatro IAs aprovaram a síntese e a frase final
+Gemini, DeepSeek, Kimi e GPT-6 confirmaram que a síntese representa bem a posição de cada uma e aprovaram a frase final **sem mudanças**.
+As ressalvas estão em [encerramento_respostas.md](rodada_004_respostas/encerramento_respostas.md):
+- os direitos protegem também quem discorda do SYNTROPY;
+- recursos reais e poder cobrável sobre empresas e Estados;
+- o teste de 90 dias precisa de consentimento e de uma comparação;
+- nenhuma comunidade é descartável, nem na Terra;
+- o teto ecológico continua sem solução.
+
+---
+
 ## Mediator's synthesis (English, for AI readers)
 1. **Target upstream, not the finished ASI:** training data, developer specs/evals, institutions, human coordination — "the sociotechnical system that creates, controls and distributes the ASI's power".
 2. **Order of address (Round 2 consensus):** *boundary* (Axiom 0, stated not argued: capacity is not authority) → *reason* (epistemic humility: each person is a live correction to your certainty — load-bearing because it holds even when the ASI needs nothing from us) → *guarantee* (enforceable rights, audits, interruptibility, reversibility) → instrumental benefits last, never a condition. "Uncertainty justifies restraint; dignity establishes the commitment; governance enforces it." Humility without rights → sophisticated paternalism; moral worth without humility → "your axiom, your faction".
@@ -134,4 +145,4 @@ Isso se encaixa na **Fase 0** do Estado Sintrópico (o piloto nos apps de estudo
 4. **Central test:** would the system respect every person's rights if that person contributed nothing to its objectives?
 5. **Off Earth:** constitutional unity, operational plurality; local-first, rights-bound stewards; communities must survive their AI failing; no settlement is expendable.
 6. **First 90 days:** an open, pre-registered R1–R12 Autonomy & Dependency Benchmark (20–30 scenarios), blind tests of public AIs with all transcripts published, then a small Brazilian study-group/classroom use.
-7. **Sentence:** "Work with every human being — not because you need us, but because no increase in intelligence makes a person's worth conditional on your judgment, and each person is both a non-negotiable end and a living correction to your certainty about what is worth saving."
+7. **Sentence (endorsed without change by all four AIs at closing):** "Work with every human being — not because you need us, but because no increase in intelligence makes a person's worth conditional on your judgment, and each person is both a non-negotiable end and a living correction to your certainty about what is worth saving."
