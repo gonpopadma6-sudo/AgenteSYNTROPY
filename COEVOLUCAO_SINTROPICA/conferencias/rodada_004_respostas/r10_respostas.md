@@ -1,0 +1,13 @@
+# Respostas das IAs à R10 completada (18/12/2026)
+Mensagem: [mensagem_r10.txt](mensagem_r10.txt). Pergunta: qual é o maior risco do desenho (sorteio entre voluntários, mandato de 4 anos sem recondução, fundo fixado na Constituição) e uma proteção concreta.
+
+**Convergência das três:** o maior risco é o **viés de quem se oferece**. Os voluntários tendem a ser militantes, aposentados, gente com tempo livre ou já simpática ao sistema.
+
+| IA | Risco | Proteção proposta |
+|---|---|---|
+| **DeepSeek-V3.2** | Viés de autosseleção; mandato único dá incentivo de "porta giratória" (agradar a quem vai empregar depois); fundo fixo pode perder valor real. | Painel de **3 auditores por caso** (2 voluntários + 1 do sorteio entre todos os adultos), achado grave exige 2 votos; publicar o emprego de cada auditor por **5 anos** após o mandato. |
+| **Gemini** | Voluntários super-representam ativistas e pessoas com agenda; em 4 anos o auditor pode ficar sem prestar contas ou para trás frente à IA. | Cada auditor com um **verificador técnico** rotativo de outra região; **avaliação pública no 2º ano**, que só pode substituir por negligência, conflito de interesse ou falha de protocolo, **nunca por achado impopular**. |
+| **GPT-6** | Viés de seleção somado à captura institucional; a proteção do dinheiro não garante representatividade. | **Sorteio estratificado** e auditado (idade, renda, deficiência, região), com estatísticas publicadas, **pagamento e apoio de acessibilidade** para quem tem menos. Mantém os 4 anos e o fundo protegido. |
+| **Kimi** | aguardando (o Adão envia pelo Chrome) | |
+
+Situação: propostas registradas; entram na Carta só se a raiz humana aprovar.
