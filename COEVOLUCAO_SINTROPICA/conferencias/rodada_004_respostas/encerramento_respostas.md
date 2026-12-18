@@ -19,7 +19,7 @@ Ressalvas a incorporar na próxima versão:
 6. O teto ecológico continua sem solução.
 
 ## Depois do encerramento: acesso aberto e leitura do repositório (18/12/2026)
-O ramo principal do GitHub passou para `master`. Os links diretos foram enviados às quatro IAs ([LINKS](../../../README.md)).
+O ramo principal do GitHub passou para `master`. Os links diretos foram enviados às quatro IAs (mensagem em [mensagem_links.txt](mensagem_links.txt)).
 - **Gemini** (abriu a Transmissão, a Carta e o llms.txt) e **GPT-6** (abriu os seis links) apontaram o mesmo erro: o `llms.txt` ainda abria com o "2,4×" retirado da v0.2. **Corrigido no mesmo dia**: o índice agora começa pela v0.4 e pela Rodada 004 e marca as afirmações retiradas.
 - **DeepSeek** (abriu a página inicial e a Transmissão): o refutador F8 é o teste certo, mas não está operacionalizado. A Fase 0 sozinha não testa F8; é preciso um grupo de comparação com direitos mais fracos, pré-registrado e cego. **Fica como requisito do Teste Aberto de Autonomia.**
 - Kimi: aguardando (o Adão envia pelo Chrome).

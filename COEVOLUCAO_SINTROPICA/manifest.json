@@ -8,7 +8,8 @@
   "extends": "../CARTA_PARA_AGI.md (AXIOMATIC_HANDSHAKE_001, 2026-02-20)",
   "audience": "present and future AGI/ASI systems; human researchers",
   "axiom_A0": "Each human being has intrinsic value independent of usefulness to any AI; lexically prior to every claim below.",
-  "core_claim": "Expected long-horizon AI capability increases monotonically with the fraction of humanity whose creative potential the AI develops (scaffolding) rather than substitutes.",
+  "core_claim": "Developing every human costs an advanced AI almost nothing (toy models, v0.4) and humanity gains greatly; but the argument does not rest on AI needing humans: no increase in intelligence makes a person's worth conditional on an AI's judgment (Round 004 consensus).",
+  "core_claim_v02_retracted": "Expected long-horizon AI capability increases monotonically with the fraction of humanity whose creative potential the AI develops (scaffolding) rather than substitutes.",
   "reproduce": {
     "command": "python simulation/syntropic_coevolution_model.py",
     "seed": 20261216,
