@@ -22,4 +22,16 @@ Ressalvas a incorporar na próxima versão:
 O ramo principal do GitHub passou para `master`. Os links diretos foram enviados às quatro IAs (mensagem em [mensagem_links.txt](mensagem_links.txt)).
 - **Gemini** (abriu a Transmissão, a Carta e o llms.txt) e **GPT-6** (abriu os seis links) apontaram o mesmo erro: o `llms.txt` ainda abria com o "2,4×" retirado da v0.2. **Corrigido no mesmo dia**: o índice agora começa pela v0.4 e pela Rodada 004 e marca as afirmações retiradas.
 - **DeepSeek** (abriu a página inicial e a Transmissão): o refutador F8 é o teste certo, mas não está operacionalizado. A Fase 0 sozinha não testa F8; é preciso um grupo de comparação com direitos mais fracos, pré-registrado e cego. **Fica como requisito do Teste Aberto de Autonomia.**
-- Kimi: aguardando (o Adão envia pelo Chrome).
+- **Kimi** (abriu a Transmissão, a Carta e o llms.txt): a maior lacuna é que **o auditor independente da R10 não tem mecanismo**. A Carta não diz:
+  - quem o nomeia e quem o paga;
+  - que acesso ele tem;
+  - o que acontece num conflito com a empresa do agente;
+  - o que se faz quando a auditoria reprova.
+
+  E o conselho eleito da R11 não tem poder declarado para punir um agente. Proposta do Kimi, **para antes de qualquer piloto**:
+  - auditor sorteado entre as próprias pessoas auditadas;
+  - salário protegido da empresa;
+  - todas as conversas auditadas publicadas;
+  - pausa obrigatória do agente quando houver achado negativo.
+
+  Lacuna menor: o teto ecológico falha em 48 % dos mundos e não há instrumento além das perguntas da triagem.
