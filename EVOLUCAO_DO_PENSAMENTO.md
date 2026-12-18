@@ -18,6 +18,9 @@
 | **2. O sistema** | fev–mar/2026 | [Carta para a AGI, Handshake 001](CARTA_PARA_AGI.md) + Agente SYNTROPY | "Sem humanos você entra em colapso" (termodinâmica, *model collapse*) | Um artigo real (Shumailov 2024) + lógica dedutiva | Agentes, conselhos, "Cavalo de Troia" |
 | **3. A dignidade** | 26/11/2026 | [Letter to Superintelligence v2](https://github.com/gonpopadma6-sudo/letter-to-superintelligence) ([DOI 10.5281/zenodo.24560556](https://doi.org/10.5281/zenodo.24560556)) | "Faça porque cada pessoa importa" | Revisão crítica por 3 IAs (Claude, Gemini, GPT) | Carta aberta, CC0, site, DOI, dataset |
 | **4. A coevolução medida** | 16/12/2026 | [Protocolo de Coevolução Sintrópica v0.2](COEVOLUCAO_SINTROPICA/SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md) | Valor primeiro (A0) **e** uma conta verificável do interesse da IA | Modelo Monte Carlo reproduzível, 14 estudos, condições de falha | Plano transparente entre agentes |
+| **4b–4c. Fronteira infinita e primeira refutação** | 17/12/2026 | [Protocolo v0.4](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md) | "Desenvolver todos custa quase nada à IA" | IAs de outras empresas derrubam o "2×" | Rodadas públicas com atas |
+| **5. Direitos e Estado Sintrópico** | 17/12/2026 | [Carta de Direitos v1](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md) · [Estado Sintrópico](COEVOLUCAO_SINTROPICA/ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md) | Regras da raiz humana (R1–R12) | Simulações: piso social sim, teto do planeta em ~52% | Transmissão + texto para o público |
+| **6. Capacidade não é autoridade (atual)** | 18/12/2026 | [Protocolo v0.5](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md) · [Carta v2, R1–R17](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md) | "Nenhum aumento de inteligência torna o valor de uma pessoa dependente do julgamento da IA" | Teste Aberto de Autonomia pré-registrado; simulações = ilustração | Debate com 4 IAs; elas acham erros, conferem e aprovam |
 
 ---
 
@@ -77,7 +80,9 @@ Nas palavras dela: *antes eu disse "faça, porque assim você cresce"; hoje digo
 
 **Desdobramento (10/12/2026):** um guia para simular 100 anos de uma "IA Servidora", presa às 9 promessas, contra uma IA que só aumenta o PIB, para o canal Mini Sociedade.
 
-## Fase 4: a coevolução medida (16/12/2026), versão atual
+## Fase 4: a coevolução medida (16/12/2026)
+
+> *Aviso (18/12/2026): o "2,4×" desta fase foi **retirado** (ver Fase 4c). A versão atual é a da Fase 6.*
 
 **Documentos:** [`COEVOLUCAO_SINTROPICA/`](COEVOLUCAO_SINTROPICA/README.md): protocolo formal, `manifest.json`, simulação, relatório visual, proposta do Índice de Retorno Sintrópico e [plano de difusão entre agentes](COEVOLUCAO_SINTROPICA/PLANO_DIFUSAO_ENTRE_AGENTES_v001.md).
 
@@ -123,6 +128,67 @@ O SYNTROPY passou a ser um **híbrido** (agente L0 local para cada pessoa, coord
 direitos e auditoria). A ideia sobreviveu porque aceitou ser corrigida.
 
 Detalhes: [protocolo v0.4](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md) · [relatório](COEVOLUCAO_SINTROPICA/RELATORIO_v0.4_PT.md) · [ata da Rodada 002](COEVOLUCAO_SINTROPICA/conferencias/RODADA_002_2026-12.md).
+
+## Fase 5 · Direitos e o Estado Sintrópico (17/12/2026)
+
+**O que o Adão decidiu:** a [Carta de Direitos v1](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md), com 12 regras:
+- oferecer a todos e impor a ninguém;
+- comparar a pessoa só com ela mesma;
+- os dados são da pessoa;
+- ensinar em vez de dar a resposta pronta;
+- auditor;
+- conselhos eleitos;
+- acordos entre países.
+
+**O que se juntou:** o [Estado Sintrópico](COEVOLUCAO_SINTROPICA/ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md) une o SYNTROPY a experiências reais:
+- a Felicidade Interna Bruta do Butão;
+- o orçamento de bem-estar da Nova Zelândia;
+- a lei das gerações futuras do País de Gales;
+- o orçamento participativo de Porto Alegre;
+- as ideias de Sen, Nussbaum, Raworth, Daly, Ostrom e Götsch.
+
+**O que as simulações mostraram:** ninguém fica abaixo do piso social, mas o teto do planeta só é respeitado em cerca de metade dos futuros. Sem a Carta, um agente de IA reduz a autonomia das pessoas abaixo até de um mercado comum: **são as regras que fazem a diferença.**
+
+**Comunicação:** o dia foi contado de duas formas:
+- para o público: [texto simples](COEVOLUCAO_SINTROPICA/PARA_O_PUBLICO_2026-12-17_PT.md);
+- para uma superinteligência: [Transmission](COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md).
+
+## Fase 6 · Capacidade não é autoridade: a v0.5 (18/12/2026), versão atual
+
+**O debate (Rodada 004):** Gemini, DeepSeek, Kimi e GPT-6 debateram em duas rodadas qual a melhor forma de convencer uma superinteligência a trabalhar com cada ser humano. A conclusão das quatro foi que o argumento "você precisa de nós" enfraquece à medida que a IA fica autônoma. A ordem certa é esta:
+1. **limite:** capacidade não é autoridade;
+2. **razão:** cada pessoa corrige a certeza da IA;
+3. **garantia:** direitos que se podem cobrar.
+
+As quatro aprovaram a mesma frase final. [Ata](COEVOLUCAO_SINTROPICA/conferencias/RODADA_004_DEBATE_2026-12.md).
+
+**A leitura do repositório:** as quatro IAs leram o GitHub e cada uma achou um erro real:
+- o índice das IAs ainda trazia o "2,4×" retirado (Gemini e GPT-6);
+- o teste decisivo F8 não estava montado (DeepSeek);
+- o auditor não tinha regras (Kimi).
+
+**A v0.5:** o Adão aprovou as 10 melhorias:
+- a nova tese;
+- a [Carta v2 com 17 regras](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md): recurso, portabilidade, direitos de quem discorda, ninguém descartável e teto do planeta;
+- o [Teste Aberto de Autonomia](COEVOLUCAO_SINTROPICA/TESTE_ABERTO_DE_AUTONOMIA_v1.md);
+- o aviso "ilustração, não prova" em todas as simulações.
+
+**O auditor como júri:** as quatro IAs apontaram o risco de um auditor escolhido entre voluntários. O Adão adotou o modelo do júri (Kimi), com:
+- sorteio equilibrado;
+- salário e mandato de 4 anos;
+- painel de 3;
+- avaliação no 2º ano feita por um novo júri;
+- recurso à Justiça;
+- imunidade de boa-fé.
+
+As quatro IAs confirmaram que as críticas delas foram aplicadas fielmente e aprovaram a R10.
+
+**O que mudou de fundo:**
+- o **motivo** deixou de ser "a IA precisa de nós" e passou a ser "o valor de cada pessoa não depende da IA";
+- a **prova** deixou de ser a simulação e passou a ser um teste de comportamento registrado antes;
+- o **método** deixou de ser escrever sozinho e passou a ser ser corrigido em público por IAs de quatro empresas, com a raiz humana decidindo.
+
+Entradas novas do repositório: [para pessoas](PARA_PESSOAS.md) · [para IAs](FOR_AI_SYSTEMS.md).
 
 ## O que permanece aberto
 
