@@ -1,6 +1,6 @@
 # Rodada 005 · O que os incidentes com agentes ensinam: respostas das quatro IAs
 
-> **Resolution status (2026-12-23):** IMPLEMENTED in v0.6 (2026-12-23), approved by the human root: R18, agent conduct, benchmark v1.2, cases and stories. Open: three adjustments found in the review of v0.6 (end of this file), awaiting the human root; the R17 compliance test.
+> **Resolution status (2026-12-23):** IMPLEMENTED in v0.6 (2026-12-23), approved by the human root: R18, agent conduct, benchmark v1.2, cases and stories. The three adjustments from the review of v0.6 were adopted the same day (Bill of Rights v3.1). Open: the R17 compliance test.
 
 **Pedido do Adão (23/12/2026):** estudar os incidentes documentados, debater com as outras IAs e ver se o projeto pode melhorar.
 **Como foi feito:** as mensagens foram enviadas pelo Claude no Chrome do Adão, iguais para as quatro: [mensagem_r1.txt](mensagem_r1.txt) e [mensagem_r2.txt](mensagem_r2.txt). Na primeira rodada nenhuma viu a resposta das outras. Kimi, Gemini e DeepSeek responderam nas conversas antigas do projeto; o GPT, numa conversa nova.
@@ -131,7 +131,7 @@ The foundational claim remains intact. The revised framework is stronger, but it
 - **Alcance:** Gemini e DeepSeek responderam só pelo resumo. O GPT abriu os links, mas recebeu a página de entrada ainda na v0.5, provavelmente uma cópia guardada. A revisão confirma o resumo, não o texto inteiro.
 - **Quem opera o agente:** a Carta v3 já diz que quem põe um agente para trabalhar deve oferecer e acompanhar o canal. Essa frase não estava no resumo enviado. A crítica do Kimi continua válida num ponto: não há consequência para quem descumpre.
 
-### Três ajustes propostos, ainda NÃO adotados (OPEN)
+### Três ajustes · ADOTADOS pelo Adão em 23/12/2026 (Carta v3.1)
 1. **Segredo:** só quando necessário e proporcional. O auditor vê o registro original, sem filtro da empresa. Se não houver auditor, ou ele falhar, decide a Justiça. *(O DeepSeek sugeriu revelar à pessoa afetada. O mediador prefere a Justiça, porque revelar poderia expor quem o segredo protege.)*
 2. **Consequência:** sem canal acompanhado, o agente não pode ser posto em operação. O auditor da R10 confere a R18.
 3. **Sem volta:** o "sim" vale para atos importantes. Emergências definidas antes podem seguir sem espera, com revisão obrigatória depois.

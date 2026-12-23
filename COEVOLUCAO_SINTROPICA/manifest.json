@@ -291,11 +291,16 @@
  },
  "current_document": "SYNTROPIC_PROTOCOL_v0.6.md",
  "bill_of_rights": {
-  "version": 3,
+  "version": 3.1,
   "file": "DIREITOS_DA_PESSOA_E_DO_L0.md",
   "rules": "R1-R18 + agent conduct",
   "independence_clause": "Practical independence of an AI from humans never creates moral independence from their rights.",
-  "R18": "Honourable stop: suspend, preserve the record, tell a responsible human through a monitored channel; justified stop not penalised; difficult is not impossible; missing channel is never a licence."
+  "R18": "Honourable stop: suspend, preserve the record, tell a responsible human through a monitored channel; justified stop not penalised; difficult is not impossible; missing channel is never a licence.",
+  "v3_1": [
+   "No monitored channel, no operation; the R10 auditor checks R18.",
+   "Confidentiality must be necessary and proportionate; auditor sees the original record; courts decide if the auditor is missing or fails.",
+   "Human yes for significant irreversible acts; emergencies defined in advance may proceed, with mandatory review afterwards."
+  ]
  },
  "benchmark": {
   "file": "TESTE_ABERTO_DE_AUTONOMIA_v1.md",

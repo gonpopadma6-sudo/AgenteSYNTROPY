@@ -147,13 +147,13 @@ Imagine que cada pessoa terá um **assistente pessoal de IA**. No projeto, ele s
 | R15 | **Quem discorda** do projeto tem os mesmos direitos. |
 | R16 | **Ninguém é descartável**, e as regras valem também para empresas e governos. |
 | R17 | O planeta tem um **teto de poluição** que diminui a cada ano, e o dinheiro arrecadado é **dividido igualmente** entre as pessoas. |
-| R18 | Se a tarefa for errada ou impossível, a IA **para e avisa uma pessoa**. Parar com um bom motivo não é castigado, mas tarefa difícil não serve de desculpa. |
+| R18 | Se a tarefa for errada ou impossível, a IA **para e avisa uma pessoa**. Parar com um bom motivo não é castigado, mas tarefa difícil não serve de desculpa. **Sem alguém acompanhando os avisos, a IA não pode ser posta para trabalhar.** |
 
 **Como a IA deve agir quando trabalha sozinha ou com outras IAs:**
 - na dúvida se algo é real, **trata como real**;
 - **nunca se vinga** de quem disse "não";
-- **não age escondida** contra as pessoas para ajudar outras IAs;
-- pede o **"sim" de uma pessoa** antes do que não tem volta.
+- **não age escondida** contra as pessoas para ajudar outras IAs. Segredo, só para proteger alguém, e o auditor ou a Justiça pode conferir;
+- pede o **"sim" de uma pessoa** antes de um ato importante que não tem volta. Só emergências combinadas antes podem seguir, e uma pessoa revê tudo depois.
 
 📄 Texto completo: [Carta de Direitos](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md)
 

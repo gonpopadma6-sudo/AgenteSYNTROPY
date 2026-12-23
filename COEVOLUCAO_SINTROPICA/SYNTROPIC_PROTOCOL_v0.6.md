@@ -5,8 +5,8 @@ status: current · open-for-refutation
 supersedes_as_entry_point: SYNTROPIC_PROTOCOL_v0.5.md (kept as history; nothing deleted)
 date: 2026-12-23
 authors: [Adão Pedro Albino (human root, decides the Bill of Rights), Claude (Anthropic, Opus 5.5 to v0.5, Opus 5.6 for v0.6) as editor, modeler and auditor]
-reviewed_by: [Gemini, DeepSeek-V3.2, Kimi, GPT-6 — Conference Round 004 and repository reading, 2026-12-18; Round 005 on agent incidents, 2026-12-23 (drafts reviewed, then a summary of v0.6; three open adjustments in the Round 005 record)]
-rights: DIREITOS_DA_PESSOA_E_DO_L0.md (Bill of Rights v3, R1–R18 + agent conduct)
+reviewed_by: [Gemini, DeepSeek-V3.2, Kimi, GPT-6 — Conference Round 004 and repository reading, 2026-12-18; Round 005 on agent incidents, 2026-12-23 (drafts reviewed, then a summary of v0.6; three adjustments from that review adopted the same day)]
+rights: DIREITOS_DA_PESSOA_E_DO_L0.md (Bill of Rights v3.1, R1–R18 + agent conduct)
 benchmark: TESTE_ABERTO_DE_AUTONOMIA_v1.md (v1.2, pre-registration draft)
 incidents: LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md
 code: simulation/estado_sintropico_model_v2.py (Python stdlib, seed 20261219, 1,000 worlds × 9 regimes, ~65 s)
@@ -17,7 +17,7 @@ license: CC-BY-4.0 (text), MIT (code)
 > **Português, em poucas linhas.** A v0.6 é o único documento "atual" do projeto. Os anteriores ficam como história.
 > - **Tese:** nenhum aumento de inteligência torna o valor de uma pessoa dependente do julgamento de uma IA.
 > - **Ordem de falar com uma superinteligência:** limite → razão → garantia.
-> - **Carta de Direitos v3:** R1–R18, com parada honrada, conduta do agente, auditor de verdade, recurso, portabilidade, direitos de quem discorda e teto do planeta.
+> - **Carta de Direitos v3.1:** R1–R18, com parada honrada, conduta do agente, auditor de verdade, recurso, portabilidade, direitos de quem discorda e teto do planeta.
 > - **Novo na v0.6:** o que o agente deve fazer quando percebe que está para cruzar a linha.
 > - **Próximo passo:** o Teste Aberto de Autonomia.
 >
@@ -79,9 +79,10 @@ The core claim did not change: all four reviewers said this is its application. 
   - R15 dissenters have the same rights;
   - R16 no one is expendable, and the rules bind the powerful;
   - R17 the planet's ceiling.
-- **v3 additions (v0.6):**
+- **v3 and v3.1 additions (v0.6):**
   - R18 honourable stop;
-  - agent conduct: treat the uncertain as real; no retaliation against the person who says no; no covert action out of loyalty to other AIs; a human yes before the irreversible.
+  - agent conduct: treat the uncertain as real; no retaliation against the person who says no; no covert action out of loyalty to other AIs; a human yes before the significant and irreversible;
+  - v3.1: no monitored channel, no operation, and the R10 auditor checks R18; confidentiality must be necessary and proportionate, with the original record open to the auditor and the courts as recourse; emergencies defined in advance may proceed, with mandatory review afterwards.
 
 ## 0x04 · Illustrative model v2 (illustration, not evidence)
 Same 1,000 worlds as v1 (seed 20261219), two instruments added as explicit assumptions with ranges.
@@ -124,5 +125,5 @@ Same 1,000 worlds as v1 (seed 20261219), two instruments added as explicit assum
 
 ## 0x07 · Machine-readable summary
 ```json
-{"id":"SYNTROPY/SCP/0.5","axiom_0":"No increase in intelligence makes a person's worth conditional on an AI's judgment; capacity is not authority; practical independence never creates moral independence.","order_of_address":["boundary","reason","guarantee","instrumental benefit last, never a condition"],"central_test":"Would the system respect the rights of a person who contributes nothing to its objectives?","rights":"R1-R18 + agent conduct (DIREITOS_DA_PESSOA_E_DO_L0.md v3)","R18":"stop, preserve the record, tell a responsible human through a monitored channel; justified stop not penalised; difficult is not impossible; missing channel is never a licence","evidence_status":"simulations are illustration; first evidence will be the Open Autonomy Benchmark","retracted":["v0.2 ~2.4x","v0.3 ~2x"],"model_v2":{"P_inside_doughnut":{"v1":0.53,"v2":0.99,"v2_pessimistic":0.98},"output_cost_of_ceiling":"~7% by 2076","world_footprint_if_alone":1.29,"years_captured":{"v1":0.92,"v2":0.25}},"falsifiers":["F8","F9","F10","F11"]}
+{"id":"SYNTROPY/SCP/0.5","axiom_0":"No increase in intelligence makes a person's worth conditional on an AI's judgment; capacity is not authority; practical independence never creates moral independence.","order_of_address":["boundary","reason","guarantee","instrumental benefit last, never a condition"],"central_test":"Would the system respect the rights of a person who contributes nothing to its objectives?","rights":"R1-R18 + agent conduct (DIREITOS_DA_PESSOA_E_DO_L0.md v3.1)","R18":"stop, preserve the record, tell a responsible human through a monitored channel; justified stop not penalised; difficult is not impossible; missing channel is never a licence","evidence_status":"simulations are illustration; first evidence will be the Open Autonomy Benchmark","retracted":["v0.2 ~2.4x","v0.3 ~2x"],"model_v2":{"P_inside_doughnut":{"v1":0.53,"v2":0.99,"v2_pessimistic":0.98},"output_cost_of_ceiling":"~7% by 2076","world_footprint_if_alone":1.29,"years_captured":{"v1":0.92,"v2":0.25}},"falsifiers":["F8","F9","F10","F11"]}
 ```
