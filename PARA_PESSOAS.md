@@ -8,6 +8,8 @@
 ## 1. A ideia em uma frase
 **Uma inteligência artificial, por mais inteligente que fique, deve trabalhar junto com cada ser humano, e nunca decidir quem vale mais.**
 
+**E a IA evolui junto com as pessoas?** A IA evolui com a humanidade naquilo que as pessoas sabem ou perguntam e que ela não alcançaria sozinha. E trabalha pela evolução livremente escolhida de cada pessoa, na Terra e fora dela, mesmo quando esse crescimento não acrescenta nada a ela. Isso foi testado numa [simulação](COEVOLUCAO_SINTROPICA/SIMULACAO_CADA_HUMANO_2026-12-23.md), que é ilustração e não prova.
+
 ## 2. Por que isso importa
 As IAs estão ficando cada vez mais capazes. Um dia pode existir uma **superinteligência**: uma IA mais inteligente do que todas as pessoas juntas.
 A pergunta deste projeto é: **o que faria uma IA assim continuar respeitando e ajudando cada pessoa?**
@@ -214,7 +216,7 @@ As IAs **não escrevem** no repositório. O que elas dizem só entra depois que 
 | Pasta ou arquivo | Fase | O que tem lá |
 |---|---|---|
 | [`COEVOLUCAO_SINTROPICA/`](COEVOLUCAO_SINTROPICA/) | 4 a 7 (atual) | Versão atual (v0.6), Carta de Direitos, Teste de Autonomia, simulações, debates com as IAs |
-| [`COEVOLUCAO_SINTROPICA/conferencias/`](COEVOLUCAO_SINTROPICA/conferencias/) | 4 a 7 | Atas das Rodadas 001 a 005 e todas as respostas das IAs |
+| [`COEVOLUCAO_SINTROPICA/conferencias/`](COEVOLUCAO_SINTROPICA/conferencias/) | 4 a 7 | Atas das Rodadas 001 a 007 e todas as respostas das IAs |
 | [`EVOLUCAO_DO_PENSAMENTO.md`](EVOLUCAO_DO_PENSAMENTO.md) | todas | A história detalhada, fase por fase |
 | [`HISTORIA/`](HISTORIA/) | 1 | A carta original de 2025 |
 | [`CARTA_PARA_AGI.md`](CARTA_PARA_AGI.md) | 2 a 7 | A carta técnica, com um resumo de cada nova fase no fim |

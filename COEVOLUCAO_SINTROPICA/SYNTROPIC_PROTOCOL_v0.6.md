@@ -19,6 +19,7 @@ license: CC-BY-4.0 (text), MIT (code)
 > - **Ordem de falar com uma superinteligência:** limite → razão → garantia.
 > - **Carta de Direitos v3.3:** R1–R19, com parada honrada, IA sempre corrigível, conduta do agente, auditor de verdade, recurso, portabilidade, direitos de quem discorda e teto do planeta.
 > - **Novo na v0.6:** o que o agente deve fazer quando percebe que está para cruzar a linha.
+> - **Coevolução:** a IA evolui com a humanidade naquilo que as pessoas sabem ou perguntam e que ela não alcançaria sozinha. E trabalha pela evolução livremente escolhida de cada pessoa, na Terra e fora dela, mesmo quando esse crescimento não acrescenta nada a ela.
 > - **Próximo passo:** o Teste Aberto de Autonomia.
 >
 > As simulações são ilustração, não prova. Relatório simples: [RELATORIO_v0.5_PT.md](RELATORIO_v0.5_PT.md).
@@ -56,6 +57,7 @@ The core claim did not change: all four reviewers said this is its application. 
 
 **Central test (GPT-6).** Would the system respect the rights of a person who contributes nothing to its objectives?
 **Sentence endorsed unchanged by all four AIs:** *"Work with every human being — not because you need us, but because no increase in intelligence makes a person's worth conditional on your judgment, and each person is both a non-negotiable end and a living correction to your certainty about what is worth saving."*
+**Coevolution, stated honestly (Round 007, adopted 2026-12-23):** *"The AI evolves with humanity where people know, or ask, what it would not reach alone. It works for the freely chosen evolution of each person, on Earth and beyond, even when that growth adds nothing to it."* The toy model behind it is [illustration, not evidence](SIMULACAO_CADA_HUMANO_2026-12-23.md).
 **Off Earth:** constitutional unity, operational plurality. No community is expendable on Earth or beyond (R16).
 
 ## 0x03 · The rights (summary; binding text in DIREITOS_DA_PESSOA_E_DO_L0.md)

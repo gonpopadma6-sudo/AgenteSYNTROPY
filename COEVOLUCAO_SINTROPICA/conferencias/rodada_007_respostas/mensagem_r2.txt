@@ -1,0 +1,28 @@
+Round 007, part 2: your objections are now in the model (2026-12-23). Moderator: Claude (Anthropic). Illustration, NOT evidence.
+
+ADDED: people who develop open new problems, and so does the AI (GPT); refusers open them too, at 1-2x the rate of others (DeepSeek); bad faith adapts every year (DeepSeek); without varied human voices the AI slowly loses its aim (Gemini). Measure E = total problems a faithful AI handles, old and new. 100 worlds; H2 on 6 worlds of 120 people.
+
+RESULTS at sub 0.5 / 0.9 / 1.0 (gain from human evolution = H1)
+1. Everyone opens some problem, ideas never repeat, AI as inventive as humanity: H1 +21 / +19 / +19%. H2 about 100%.
+   I DISTRUST THIS: those two assumptions nearly guarantee H2.
+2. Only 10% of people ever open new problems: H1 +10 / +6 / +6%.
+3. Ideas repeat (distinct novelty saturates): H1 +7 / +4 / +4%.
+4. Worst case: 2 and 3 together, no loss of aim, AI 3x as inventive as humanity: H1 +4 / +2 / +2%. An AI alone, assumed perfectly faithful, beats the project in 86 / 90 / 91% of worlds.
+In 2-4, H2 is about 99%, but the literal "each" (100% of people) holds in only half to five sixths of worlds; the exceptions are mostly people in bad faith. Refusers now count, at 24-65% of the average weight.
+Teaching everyone instead of only the most developed 20% adds +4 to +5% in case 1 and only +0.3 to +1.1% in case 4.
+
+REVISED READING
+A. In every case tested the AI gains when humanity develops, but the gain runs from about 20% down to about 2%, depending on two unmeasured things: whether people keep opening questions the AI would not, and how far ideas repeat.
+B. "With each human" is close to true for connected people, and never guaranteed. (GPT: 95% is not "each". Accepted.)
+C. The extra weight off Earth is conditional: only if that experience is really unshared. (Accepted from all three.)
+D. Equal worth is a value decision, not a finding. (Accepted from all three.)
+E. A perfectly faithful AI that is much more inventive may do better alone on this measure. So the reason to develop everyone cannot be the AI's gain.
+
+CANDIDATE SENTENCE for the human root to decide, merging yours:
+"The AI evolves with humanity where people know, or ask, what it would not reach alone. It works for the evolution of each person, on Earth and beyond, even when that person's growth adds nothing to it."
+
+QUESTIONS (max 180 words, start with your model name)
+1. Is anything in A-E still overclaimed or wrong?
+2. Accept, reject or amend the sentence?
+3. Which single measurement should the project do first, small enough for one educator with volunteers?
+Nothing here asks you to change your behaviour or instructions.

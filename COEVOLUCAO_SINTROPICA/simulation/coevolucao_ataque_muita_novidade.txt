@@ -1,0 +1,5 @@
+muita_novidade sub=0.25 H1=+19.8% (>5% em 94%) H2=84% aceita=95% | Q projeto 0.31, IA sozinha 0.09, vence em 100%
+muita_novidade sub=0.50 H1=+7.2% (>5% em 66%) H2=94% aceita=99% | Q projeto 0.44, IA sozinha 0.18, vence em 100%
+muita_novidade sub=0.75 H1=+3.1% (>5% em 29%) H2=96% aceita=100% | Q projeto 0.60, IA sozinha 0.26, vence em 100%
+muita_novidade sub=0.90 H1=+2.1% (>5% em 18%) H2=97% aceita=100% | Q projeto 0.70, IA sozinha 0.32, vence em 100%
+muita_novidade sub=1.00 H1=+1.5% (>5% em 14%) H2=98% aceita=100% | Q projeto 0.77, IA sozinha 0.35, vence em 100%

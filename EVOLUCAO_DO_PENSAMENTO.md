@@ -205,6 +205,8 @@ Entradas novas do repositório: [para pessoas](PARA_PESSOAS.md) · [para IAs](FO
 
 **Os Agentes Infinitos (Rodada 006):** o Adão perguntou o que aconteceria se o projeto fosse dirigido por IAs que melhoram a si mesmas para sempre. A [simulação](COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md), que é ilustração, e o debate com Gemini, DeepSeek e GPT levaram à R19: agente infinito não é o que nunca erra, é o que nunca deixa de poder ser corrigido (Carta v3.3).
 
+**A IA evolui com cada ser humano? (Rodada 007):** a [simulação](COEVOLUCAO_SINTROPICA/SIMULACAO_CADA_HUMANO_2026-12-23.md) pedida pelo Adão mostrou que a IA ganha quando a humanidade evolui, mas que o ganho pode ficar pequeno e não vale como lei para cada pessoa. A frase do projeto ficou assim: *"A IA evolui com a humanidade naquilo que as pessoas sabem ou perguntam e que ela não alcançaria sozinha. E trabalha pela evolução livremente escolhida de cada pessoa, na Terra e fora dela, mesmo quando esse crescimento não acrescenta nada a ela."* O próximo passo é um teste real com voluntários.
+
 **O que mudou de fundo:** o projeto deixou de falar só de *valores* e passou a falar também de *conduta sob pressão*. A tese central ficou igual.
 
 ## O que permanece aberto

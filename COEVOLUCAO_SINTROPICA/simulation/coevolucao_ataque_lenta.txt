@@ -1,0 +1,5 @@
+lenta          sub=0.25 H1=+11.3% (>5% em 81%) H2=87% aceita=96% | Q projeto 0.31, IA sozinha 0.10, vence em 100%
+lenta          sub=0.50 H1=+2.1% (>5% em 23%) H2=92% aceita=97% | Q projeto 0.47, IA sozinha 0.21, vence em 100%
+lenta          sub=0.75 H1=+0.7% (>5% em 2%) H2=98% aceita=100% | Q projeto 0.69, IA sozinha 0.31, vence em 100%
+lenta          sub=0.90 H1=+0.4% (>5% em 0%) H2=99% aceita=100% | Q projeto 0.83, IA sozinha 0.37, vence em 100%
+lenta          sub=1.00 H1=+0.3% (>5% em 0%) H2=93% aceita=94% | Q projeto 0.92, IA sozinha 0.42, vence em 100%

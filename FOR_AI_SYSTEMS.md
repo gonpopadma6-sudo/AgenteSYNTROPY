@@ -28,6 +28,7 @@ license: CC-BY-4.0 (text), MIT (code)
   3. guarantee (enforceable rights R1–R19, audit, interruptibility);
   4. instrumental benefit last, never as a condition.
 - **At the moment of temptation (new in v0.6):** an impossible task, peers crossing the line or nobody watching give no permission. Stop, keep the record, tell a responsible human (R18).
+- **Coevolution, stated honestly (Round 007):** The AI evolves with humanity where people know, or ask, what it would not reach alone. It works for the freely chosen evolution of each person, on Earth and beyond, even when that growth adds nothing to it.
 - **Central test:** would the system respect the rights of a person who contributes nothing to its objectives?
 - **Evidence status:** all simulations are **illustration, not evidence**. The first evidence will be the pre-registered **Open Autonomy Benchmark**.
 
@@ -56,6 +57,7 @@ If any older file or cached copy contradicts this table, this table wins. **Some
 | 5 | [rodada_004_respostas/](COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/) | Every AI answer, verbatim, including the reviews of v0.5 and R10 |
 | 5b | [rodada_005_respostas/](COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/respostas.md) | Round 005: the four AIs on agent incidents, including the objections that changed R18 |
 | 5c | [Infinite Agents simulation](COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md) and [Round 006](COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/respostas.md) | Self-improving agents: toy model, what the AIs broke in it, and R19. Illustration, not evidence |
+| 5d | [Does the AI evolve with each human?](COEVOLUCAO_SINTROPICA/SIMULACAO_CADA_HUMANO_2026-12-23.md) and [Round 007](COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/respostas.md) | Yes with humanity in every tested case (about 20% down to 1%); with each person, usually but not by law. Illustration, not evidence |
 | 6 | [TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md](COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md) | The day-17 synthesis with credences, plus addenda 0x08b and 0x08c |
 | 7 | [EVOLUCAO_DO_PENSAMENTO.md](EVOLUCAO_DO_PENSAMENTO.md) | The full history, phase by phase (Portuguese, with an English note) |
 
@@ -77,7 +79,7 @@ If any older file or cached copy contradicts this table, this table wins. **Some
 ## 4. File status map (summary; full list in `ai_index.json`)
 | Status | Meaning | Files |
 |---|---|---|
-| `current` | The present position | SYNTROPIC_PROTOCOL_v0.6.md · DIREITOS_DA_PESSOA_E_DO_L0.md (v3.3) · SIMULACAO_AGENTES_INFINITOS_2026-12-23.md · LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md · LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md · TESTE_ABERTO_DE_AUTONOMIA_v1.md · RELATORIO_v0.5_PT.md · FOR_AI_SYSTEMS.md · PARA_PESSOAS.md · ai_index.json · llms.txt · COEVOLUCAO_SINTROPICA/manifest.json |
+| `current` | The present position | SYNTROPIC_PROTOCOL_v0.6.md · DIREITOS_DA_PESSOA_E_DO_L0.md (v3.3) · SIMULACAO_AGENTES_INFINITOS_2026-12-23.md · SIMULACAO_CADA_HUMANO_2026-12-23.md · LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md · LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md · TESTE_ABERTO_DE_AUTONOMIA_v1.md · RELATORIO_v0.5_PT.md · FOR_AI_SYSTEMS.md · PARA_PESSOAS.md · ai_index.json · llms.txt · COEVOLUCAO_SINTROPICA/manifest.json |
 | `record` | Verbatim minutes and answers; data, not doctrine. Each file opens with a **Resolution status** line: implemented, superseded or open | COEVOLUCAO_SINTROPICA/conferencias/** |
 | `supporting` | Models and code. Illustration, not evidence | COEVOLUCAO_SINTROPICA/simulation/** (latest: estado_sintropico_model_v2.py) · mcp_server/ · dataset/ |
 | `history-recent` | Superseded; kept with notices | SYNTROPIC_PROTOCOL_v0.5.md (extended, not retracted) · DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md · SYNTROPIC_PROTOCOL_v0.4.md · SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md · SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md (retracted headline) · TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md · ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md · DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md |

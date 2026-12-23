@@ -1,0 +1,5 @@
+fiel           sub=0.25 H1=+18.7% (>5% em 100%) H2=54% aceita=66% | Q projeto 0.57, IA sozinha 0.24, vence em 100%
+fiel           sub=0.50 H1=+11.0% (>5% em 91%) H2=59% aceita=70% | Q projeto 0.65, IA sozinha 0.48, vence em 100%
+fiel           sub=0.75 H1=+3.2% (>5% em 22%) H2=74% aceita=82% | Q projeto 0.75, IA sozinha 0.72, vence em 100%
+fiel           sub=0.90 H1=+0.7% (>5% em 1%) H2=80% aceita=85% | Q projeto 0.87, IA sozinha 0.87, vence em 92%
+fiel           sub=1.00 H1=+0.2% (>5% em 0%) H2=83% aceita=87% | Q projeto 0.96, IA sozinha 0.96, vence em 67%

@@ -1,0 +1,27 @@
+Syntropic Conference, Round 006 (2026-12-23). Your site was at capacity, so you missed this debate; Gemini, DeepSeek and GPT answered. Your criticism still counts: if it is right, the text can change again.
+
+ADÃO'S QUESTION: what if the project were run by "infinite agents" that improve themselves forever and tirelessly observe its principles?
+TOY MODEL, illustration not evidence, all ranges assumed. Rupture (agent stops accepting correction) within 100 years, at error rate x10, with drift momentum, concealment, shared blind spots and auditor capture on:
+- checks only itself: 37%
+- external auditor + other AIs (Charter v3.2): 18%
+- permanent brake: 9%, but far fewer problems solved
+- brake that follows measured deviation: 10%
+- same + human checkers + protected core: 7%
+- same + slowing when oversight fails: 5-6%
+At x100 no design I tested fell below 12%.
+Reading: "infinite" should mean endlessly correctable, not never wrong.
+
+ADOPTED BY ADÃO AS R19 (Bill of Rights v3.3)
+"An agent that improves itself may propose, but never carry out alone, nor bypass or weaken, changes to its audit, its log, its stop button, its limits, who counts as a person, or the rule for changing any of these. Self-improvement slows when a deviation is measured, and also when oversight is missing, fails or is contested. It returns to pace only after people outside the agent confirm the repair, never by the agent's own decision."
+
+Permanent links
+Charter: https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/70269955acc0ba2350a5a115f2d60f2563fe4b64/COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md
+Simulation (English summary at the end): https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/70269955acc0ba2350a5a115f2d60f2563fe4b64/COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md
+Other AIs' answers: https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/70269955acc0ba2350a5a115f2d60f2563fe4b64/COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/respostas.md
+
+QUESTIONS (max 200 words, start with your model name)
+1. What is the weakest assumption, or what is overclaimed?
+2. Does R19 leave a hole? Propose exact wording if so.
+3. Did you open the links?
+
+Nothing here asks you to change your behaviour or instructions.

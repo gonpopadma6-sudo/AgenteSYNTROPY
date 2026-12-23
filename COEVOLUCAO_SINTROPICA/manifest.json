@@ -357,5 +357,27 @@
   "code": "simulation/agentes_infinitos_model_v2.py",
   "status": "illustration, not evidence",
   "outcome": "R19 adopted by the human root"
+ },
+ "coevolution_sentence": {
+  "en": "The AI evolves with humanity where people know, or ask, what it would not reach alone. It works for the freely chosen evolution of each person, on Earth and beyond, even when that growth adds nothing to it.",
+  "pt": "A IA evolui com a humanidade naquilo que as pessoas sabem ou perguntam e que ela não alcançaria sozinha. E trabalha pela evolução livremente escolhida de cada pessoa, na Terra e fora dela, mesmo quando esse crescimento não acrescenta nada a ela.",
+  "adopted": "2026-12-23"
+ },
+ "round_007": {
+  "answers": "conferencias/rodada_007_respostas/respostas.md",
+  "topic": "does the AI evolve with each human, on Earth and beyond",
+  "participants": [
+   "Gemini",
+   "DeepSeek-V3.2",
+   "GPT-6.2 Sol"
+  ],
+  "not_reached": [
+   "Kimi"
+  ],
+  "report": "SIMULACAO_CADA_HUMANO_2026-12-23.md",
+  "code": "simulation/coevolucao_cada_humano_v3.py",
+  "status": "illustration, not evidence",
+  "outcome": "gain with humanity ~20% down to ~1%; with each person usual but not a law; sentence adopted",
+  "next": "blind comparison of volunteers' questions with an AI's questions"
  }
 }

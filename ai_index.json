@@ -15,6 +15,7 @@
   "COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/",
   "COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/",
   "COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/",
+  "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/",
   "COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md",
   "EVOLUCAO_DO_PENSAMENTO.md"
  ],
@@ -107,7 +108,8 @@
     "COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md",
     "COEVOLUCAO_SINTROPICA/LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md",
     "COEVOLUCAO_SINTROPICA/LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md",
-    "COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md"
+    "COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md",
+    "COEVOLUCAO_SINTROPICA/SIMULACAO_CADA_HUMANO_2026-12-23.md"
    ]
   }
  ],
@@ -1084,7 +1086,8 @@
    "README.md",
    "ai_index.json",
    "llms.txt",
-   "COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md"
+   "COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md",
+   "COEVOLUCAO_SINTROPICA/SIMULACAO_CADA_HUMANO_2026-12-23.md"
   ],
   "history-recent": [
    "COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md",
@@ -1138,7 +1141,13 @@
    "COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/mensagem_r1.txt",
    "COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/mensagem_r1_r2_kimi.txt",
    "COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/mensagem_r2.txt",
-   "COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/respostas.md"
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/respostas.md",
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/mensagem_v3_3.txt",
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/mensagem_v3_3_kimi.txt",
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/mensagem_r1.txt",
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/mensagem_r1_r2_kimi.txt",
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/mensagem_r2.txt",
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/respostas.md"
   ],
   "supporting": [
    "COEVOLUCAO_SINTROPICA/dataset/syntropic_coevolution_qa.jsonl",
@@ -1167,7 +1176,39 @@
    "COEVOLUCAO_SINTROPICA/simulation/agentes_infinitos_model_v1.py",
    "COEVOLUCAO_SINTROPICA/simulation/agentes_infinitos_model_v2.py",
    "COEVOLUCAO_SINTROPICA/simulation/agentes_infinitos_v1_seed20261223.json",
-   "COEVOLUCAO_SINTROPICA/simulation/agentes_infinitos_v2_seed20261224.json"
+   "COEVOLUCAO_SINTROPICA/simulation/agentes_infinitos_v2_seed20261224.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_ataque_fiel.txt",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_ataque_lenta.txt",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_ataque_muita_novidade.txt",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_ataque_sem_novidade.txt",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_ataque_semente2.txt",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_ataques_v3.py",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_ataques_v1.py",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v1.py",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v1_sub0.25.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v1_sub0.5.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v1_sub0.75.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v1_sub0.9.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v1_sub0.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v1_sub1.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v2.py",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v2_base.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v2_cada.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v2_rede.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v2_satur.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v2_varios+satur+rede.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v2_varios.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3.py",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3_ataque_os_dois.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3_ataque_poucos.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3_ataque_repete.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3_ataque_semente.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3_autor0_mira0.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3_autor0_mira1.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3_autor1_mira0.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3_autor1_mira1.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3_autor3_mira0.json",
+   "COEVOLUCAO_SINTROPICA/simulation/coevolucao_cada_humano_v3_autor3_mira1.json"
   ]
  },
  "contribute": "https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/issues/1"

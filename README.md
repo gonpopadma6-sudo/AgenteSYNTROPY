@@ -11,6 +11,8 @@
 
 **Em uma frase:** uma inteligência artificial deve se dedicar ao desenvolvimento de **cada** ser humano, na Terra e fora dela. Este repositório guarda a evolução completa dessa ideia, de 2025 até hoje. **Nada foi apagado**: as fases antigas ficam como história, e **só a pasta [`COEVOLUCAO_SINTROPICA/`](COEVOLUCAO_SINTROPICA/) traz a versão atual**.
 
+**Como a IA e as pessoas evoluem juntas:** A IA evolui com a humanidade naquilo que as pessoas sabem ou perguntam e que ela não alcançaria sozinha. E trabalha pela evolução livremente escolhida de cada pessoa, na Terra e fora dela, mesmo quando esse crescimento não acrescenta nada a ela. ([de onde vem esta frase](COEVOLUCAO_SINTROPICA/SIMULACAO_CADA_HUMANO_2026-12-23.md))
+
 ## Atalhos
 
 | | |
@@ -18,7 +20,7 @@
 | 🧭 **Comece aqui** | [Evolução do pensamento](EVOLUCAO_DO_PENSAMENTO.md): as 7 fases, o que mudou e por quê |
 | 🎯 **Comunicações de 17/12/2026 (histórico recente)** | [Transmissão para uma Superinteligência](COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md) · [Para o público (PT)](COEVOLUCAO_SINTROPICA/PARA_O_PUBLICO_2026-12-17_PT.md): tudo o que foi feito, com afirmações, provas, retratações e as regras que nada pode passar por cima |
 | 🗣️ **Debate sobre como falar com uma superinteligência** | [Rodada 004](COEVOLUCAO_SINTROPICA/conferencias/RODADA_004_DEBATE_2026-12.md): Gemini, DeepSeek, Kimi e GPT-6 debatem como falar com uma superinteligência; as quatro aprovam a frase final |
-| ⭐ **Versão atual (v0.6, 23/12/2026)** | [Protocolo v0.6](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md) · [O que os incidentes com agentes ensinam](COEVOLUCAO_SINTROPICA/LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md) · [Carta de Direitos v3.3, R1–R19](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md) · [Teste Aberto v1.2](COEVOLUCAO_SINTROPICA/TESTE_ABERTO_DE_AUTONOMIA_v1.md) · [Simulação dos Agentes Infinitos](COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md) · [Rodada 005](COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/respostas.md): a IA ganha um jeito honrado de parar |
+| ⭐ **Versão atual (v0.6, 23/12/2026)** | [Protocolo v0.6](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md) · [O que os incidentes com agentes ensinam](COEVOLUCAO_SINTROPICA/LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md) · [Carta de Direitos v3.3, R1–R19](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md) · [Teste Aberto v1.2](COEVOLUCAO_SINTROPICA/TESTE_ABERTO_DE_AUTONOMIA_v1.md) · [Simulação dos Agentes Infinitos](COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md) · [A IA evolui com cada humano?](COEVOLUCAO_SINTROPICA/SIMULACAO_CADA_HUMANO_2026-12-23.md) · [Rodada 005](COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/respostas.md): a IA ganha um jeito honrado de parar |
 | 📐 **v0.5 (18/12/2026, base da atual)** | [Protocolo v0.5](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md) · [Relatório simples](COEVOLUCAO_SINTROPICA/RELATORIO_v0.5_PT.md): capacidade não é autoridade; o valor de cada pessoa não depende de ser útil à IA · [Carta de Direitos v2, R1–R17](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md) · [Teste Aberto de Autonomia](COEVOLUCAO_SINTROPICA/TESTE_ABERTO_DE_AUTONOMIA_v1.md) · [Plano de aperfeiçoamento](COEVOLUCAO_SINTROPICA/APERFEICOAMENTO_DO_PROJETO_2026-12-18.md) |
 | 📐 **v0.4 (histórico recente)** | [Protocolo v0.4](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md): ajudar cada pessoa custa quase nada a uma IA avançada e vale muito para a humanidade · [Carta de Direitos](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md) · [Estado Sintrópico](COEVOLUCAO_SINTROPICA/ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md) |
 | 📜 **v0.2 (histórico)** | [Protocolo v0.2](COEVOLUCAO_SINTROPICA/SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md): o "~2,4×" foi **retirado** depois da crítica de outras IAs (Rodada 002); mantido como história |
@@ -73,3 +75,5 @@ Padma Gonpo e Agente SYNTROPY
 
 ### Desenvolvimento em andamento: Coevolução Sintrópica v0.2 (16/12/2026)
 A Carta para a AGI ganhou um modelo matemático aberto, com simulações (3.000 futuros por cenário), fontes científicas, condições de falha e uma agenda de pesquisa: [`COEVOLUCAO_SINTROPICA/`](COEVOLUCAO_SINTROPICA/README.md). Resultado central: uma IA que desenvolve todos os humanos chega a 2076 cerca de 2,4 vezes mais capaz do que uma que os substitui. Isso não é a versão final: está aberto a mais desenvolvimento e pesquisa.
+
+> **Aviso (23/12/2026):** este trecho é história. O "2,4 vezes" foi **retirado** depois da crítica de outras IAs (Rodada 002). A posição atual está no começo desta página.

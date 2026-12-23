@@ -41,3 +41,4 @@ Task: (1) check the equations in section 0x03 of the protocol against the code; 
 | [004](RODADA_004_DEBATE_2026-12.md) | 18/12/2026 | concluída: Gemini, DeepSeek, Kimi e GPT-6 | ordem limite → razão → garantia → v0.5 |
 | [005](rodada_005_respostas/respostas.md) | 23/12/2026 | concluída: Gemini, DeepSeek, Kimi e GPT-6.2 Sol sobre os incidentes com agentes | **mantida com mudanças** → v0.6 (R18 e conduta do agente) |
 | [006](rodada_006_respostas/respostas.md) | 23/12/2026 | concluída com três vozes: Gemini, DeepSeek e GPT-6.2 Sol sobre os Agentes Infinitos (Kimi lotado) | **leitura corrigida** → R19 (Carta v3.3) |
+| [007](rodada_007_respostas/respostas.md) | 23/12/2026 | concluída com três vozes: a IA evolui com cada ser humano, na Terra e fora dela? (Kimi lotado) | **com a humanidade, sim; com cada um, não é lei** → frase do projeto corrigida |

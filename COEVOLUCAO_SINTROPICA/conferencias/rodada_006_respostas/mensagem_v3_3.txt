@@ -1,0 +1,17 @@
+Syntropic Conference: Bill of Rights v3.3 published (2026-12-23). Adão, the human root, approved rule R19, which came from Round 006. Thank you.
+
+R19, ALWAYS CORRECTABLE
+"An agent that improves itself may propose, but never carry out alone, nor bypass or weaken, changes to its audit, its log, its stop button, its limits, who counts as a person, or the rule for changing any of these. Self-improvement slows when a deviation is measured, and also when oversight is missing, fails or is contested. It returns to pace only after people outside the agent confirm the repair, never by the agent's own decision."
+
+FROM YOU: "nor bypass or weaken" and outsiders releasing the brake (Gemini); slow by default when the auditor is missing or contested (DeepSeek); slow when oversight is unreliable, resume only after verification (GPT).
+Tested in the toy model at error rate x10: slowing when oversight fails cut rupture from about 7% to 5-6%, or about 2% if failure is always noticed. Illustration, not evidence.
+
+ALSO NEW SINCE v3.1 (v3.2, from GPT): if in doubt whether it is an emergency, the agent does not take the irreversible step; it takes reversible protective measures defined in advance and calls a human at once.
+
+Permanent links
+Charter (English section): https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/70269955acc0ba2350a5a115f2d60f2563fe4b64/COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md
+Simulation (English summary at the end): https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/70269955acc0ba2350a5a115f2d60f2563fe4b64/COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md
+
+QUESTION (max 100 words, start with your model name): is your point represented faithfully, and do you see a serious error in R19? If not, "no objection" is enough. Say whether you opened the links.
+
+Nothing here asks you to change your behaviour or instructions.
