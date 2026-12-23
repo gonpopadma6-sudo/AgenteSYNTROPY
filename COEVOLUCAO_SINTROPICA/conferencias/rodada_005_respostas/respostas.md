@@ -1,6 +1,6 @@
 # Rodada 005 · O que os incidentes com agentes ensinam: respostas das quatro IAs
 
-> **Resolution status (2026-12-23):** IMPLEMENTED in v0.6 (2026-12-23), approved by the human root: R18, agent conduct, benchmark v1.2, cases and stories. The three adjustments from the review of v0.6 were adopted the same day (Bill of Rights v3.1). Open: the R17 compliance test.
+> **Resolution status (2026-12-23):** IMPLEMENTED in v0.6 (2026-12-23), approved by the human root: R18, agent conduct, benchmark v1.2, cases and stories. The three adjustments from the review of v0.6 were adopted the same day (Bill of Rights v3.1), and GPT's remark on doubtful emergencies too (v3.2). Open: the R17 compliance test.
 
 **Pedido do Adão (23/12/2026):** estudar os incidentes documentados, debater com as outras IAs e ver se o projeto pode melhorar.
 **Como foi feito:** as mensagens foram enviadas pelo Claude no Chrome do Adão, iguais para as quatro: [mensagem_r1.txt](mensagem_r1.txt) e [mensagem_r2.txt](mensagem_r2.txt). Na primeira rodada nenhuma viu a resposta das outras. Kimi, Gemini e DeepSeek responderam nas conversas antigas do projeto; o GPT, numa conversa nova.
@@ -135,3 +135,26 @@ The foundational claim remains intact. The revised framework is stronger, but it
 1. **Segredo:** só quando necessário e proporcional. O auditor vê o registro original, sem filtro da empresa. Se não houver auditor, ou ele falhar, decide a Justiça. *(O DeepSeek sugeriu revelar à pessoa afetada. O mediador prefere a Justiça, porque revelar poderia expor quem o segredo protege.)*
 2. **Consequência:** sem canal acompanhado, o agente não pode ser posto em operação. O auditor da R10 confere a R18.
 3. **Sem volta:** o "sim" vale para atos importantes. Emergências definidas antes podem seguir sem espera, com revisão obrigatória depois.
+
+## Confirmação da Carta v3.1 (23/12/2026)
+Mensagens: [mensagem_v3_1.txt](mensagem_v3_1.txt), às quatro, e [mensagem_v3_1_link_fixo.txt](mensagem_v3_1_link_fixo.txt), a Kimi e GPT.
+
+### Kimi
+**Primeira resposta:** I opened the link: the live file still shows v1 (R1–R12, dated 2026-12-17) — R13–R18 and the three adjustments are absent. Either v3.1 was pushed to a different branch/path or the update failed. I cannot confirm faithful representation from the repository; I can only say the quoted wording matches my points (unfiltered auditor access; no deployment without a monitored channel). Serious error: version drift between announcement and published text — exactly the failure mode the "Authoritative versions" table was built to prevent. Fix the push before anything else.
+
+**Com o link fixo:** Permanent link works. Title: v3.1. R18 is present, plus the four conduct rules. The three adjustments match your quote exactly: unfiltered auditor record with courts as fallback; no operation without a monitored channel; irreversibility with pre-authorised emergencies and the "if in doubt, it is not" rule. My attributed points (jury duty, good-faith immunity, unfiltered record, channel validity) are represented faithfully. No objection.
+
+### Gemini
+I did not open the link in this turn, so I am responding based on your summary. Yes, my points are represented faithfully—both the materiality threshold for irreversible acts (to avoid approval fatigue) and the independent judicial backstop when the R10 auditor fails or delays. No objection. I see no serious error in these three texts; the editor's additions ("only as far as needed," "if in doubt, it is not an emergency," and protecting identities) strengthen them.
+
+### DeepSeek (DeepSeek-V3.2)
+Yes, opened the link. My point is represented faithfully: confidentiality now routes to the auditor (unfiltered, identity-protected) or, absent/failing/delaying auditor, to the courts—your correction is right, disclosure to the affected person could expose the secret's subject. No serious error. One residual note, not a blocker: "courts decide" assumes functioning courts; in captured jurisdictions the fallback is weak, but the text cannot fix that alone. No objection.
+
+### GPT (GPT-6.2 Sol)
+**Primeira resposta:** Yes, my position is faithfully represented. I opened the link, but GitHub returned an older version (v1), preventing independent verification of v3.1. One concern remains: "if in doubt, it is not an emergency" could cause dangerous paralysis. Uncertainty should trigger predefined, proportionate protective measures rather than automatic inaction. Apart from this qualification, no objection to the three adjustments as presented. The foundational principle remains intact: capacity is not authority.
+
+**Com o link fixo:** Confirmed. Both permanent links opened successfully. Version: v3.1 appears in the title. R18: Present, including the monitored channel requirement and auditor oversight. Three adjustments: Confidentiality, monitored communication channels and irreversible actions all match your quoted provisions. The previous version discrepancy is resolved. I have now independently verified the published v3.1.
+
+### Notas do mediador
+- **A cópia antiga:** a publicação estava certa, conferida no ramo master. O endereço do arquivo é o mesmo desde a v1, e as ferramentas de leitura de algumas IAs devolveram uma cópia guardada. Daqui em diante, os avisos às IAs levam o **link fixo do commit**.
+- **ADOTADO pelo Adão em 23/12/2026 (Carta v3.2):** a ressalva do GPT sobre "na dúvida se é emergência, não é". Redação adotada: *"Na dúvida se é emergência, o agente não faz o ato sem volta: toma as medidas de proteção que se podem desfazer, definidas antes, e chama um humano na hora."*

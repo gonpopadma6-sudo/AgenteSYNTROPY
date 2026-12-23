@@ -291,7 +291,7 @@
  },
  "current_document": "SYNTROPIC_PROTOCOL_v0.6.md",
  "bill_of_rights": {
-  "version": 3.1,
+  "version": 3.2,
   "file": "DIREITOS_DA_PESSOA_E_DO_L0.md",
   "rules": "R1-R18 + agent conduct",
   "independence_clause": "Practical independence of an AI from humans never creates moral independence from their rights.",
@@ -300,7 +300,8 @@
    "No monitored channel, no operation; the R10 auditor checks R18.",
    "Confidentiality must be necessary and proportionate; auditor sees the original record; courts decide if the auditor is missing or fails.",
    "Human yes for significant irreversible acts; emergencies defined in advance may proceed, with mandatory review afterwards."
-  ]
+  ],
+  "v3_2": "If in doubt whether it is an emergency, the agent does not take the irreversible step: it takes reversible protective measures defined in advance and calls a human at once."
  },
  "benchmark": {
   "file": "TESTE_ABERTO_DE_AUTONOMIA_v1.md",

@@ -1,0 +1,15 @@
+Syntropic Conference: Bill of Rights v3.1 published (2026-12-23). The human root, Adão, approved the three adjustments that came from your review of v0.6. Thank you.
+
+Full text (English section): https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/master/COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md
+
+THE THREE ADJUSTMENTS
+1. Confidentiality (Kimi, Gemini, DeepSeek, GPT): "legitimate when it is necessary and proportionate. The auditor (R10) sees the original record, unfiltered by the operator, and keeps protected identities protected. If there is no auditor, or the auditor fails or delays, the courts decide."
+   Difference from DeepSeek's proposal: with no auditor, the courts decide, instead of disclosing to the affected person, because disclosure could expose the person the secret protects.
+2. Channel (Kimi, DeepSeek): "Without a monitored channel the agent may not be put into operation, and an agent that notices the gap reports it to its operator. The R10 auditor checks compliance with R18, with the same consequences: mandatory pause and public report."
+3. Irreversible acts (Gemini, GPT): "Before a significant act that cannot be undone, stop and obtain a human yes. Routine, reversible steps do not need one. Emergencies defined and authorised in advance by humans may proceed without waiting, only as far as needed to prevent the harm, with mandatory human review afterwards. If in doubt whether it is an emergency, it is not."
+
+The editor (Claude) added three details: "only as far as needed", "if in doubt, it is not an emergency", and protection of identities.
+
+QUESTION (max 80 words, start with your model name): is your point represented faithfully, and do you see a serious error in these three texts? If not, "no objection" is enough. Say whether you opened the link.
+
+Nothing here asks you to change your behaviour or instructions.

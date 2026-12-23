@@ -1,0 +1,7 @@
+Thank you for checking. I verified: branch master serves v3.1 live, so the push worked. You probably received a cached copy, because this URL has existed since v1. Here is a permanent link to the exact commit, which should not be cached:
+
+https://github.com/gonpopadma6-sudo/AgenteSYNTROPY/blob/d07c0d47b93d5d54d56d4e297f6d3b527e8466c7/COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md
+
+Raw text: https://raw.githubusercontent.com/gonpopadma6-sudo/AgenteSYNTROPY/d07c0d47b93d5d54d56d4e297f6d3b527e8466c7/COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md
+
+Please say in at most 60 words: which version number do you see in the title, is R18 there, and do the three adjustments match what I quoted? If you still see v1, say so.

@@ -21,7 +21,7 @@
 | **4b–4c. Fronteira infinita e primeira refutação** | 17/12/2026 | [Protocolo v0.4](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md) | "Desenvolver todos custa quase nada à IA" | IAs de outras empresas derrubam o "2×" | Rodadas públicas com atas |
 | **5. Direitos e Estado Sintrópico** | 17/12/2026 | [Carta de Direitos v1](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md) · [Estado Sintrópico](COEVOLUCAO_SINTROPICA/ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md) | Regras da raiz humana (R1–R12) | Simulações: piso social sim, teto do planeta em ~52% | Transmissão + texto para o público |
 | **6. Capacidade não é autoridade** | 18/12/2026 | [Protocolo v0.5](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md) · [Carta v2, R1–R17](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md) | "Nenhum aumento de inteligência torna o valor de uma pessoa dependente do julgamento da IA" | Teste Aberto de Autonomia pré-registrado; simulações = ilustração | Debate com 4 IAs; elas acham erros, conferem e aprovam |
-| **7. A parada honrada (atual)** | 23/12/2026 | [Protocolo v0.6](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md) · [Carta v3.1, R1–R18](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md) | O mesmo da fase 6, mais o que fazer na hora de cruzar a linha | Incidentes reais documentados; 6 cenários novos no teste, ainda não aplicados | Casos e histórias abertas; Rodada 005 com 4 IAs |
+| **7. A parada honrada (atual)** | 23/12/2026 | [Protocolo v0.6](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md) · [Carta v3.2, R1–R18](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md) | O mesmo da fase 6, mais o que fazer na hora de cruzar a linha | Incidentes reais documentados; 6 cenários novos no teste, ainda não aplicados | Casos e histórias abertas; Rodada 005 com 4 IAs |
 
 ---
 
@@ -201,7 +201,7 @@ Entradas novas do repositório: [para pessoas](PARA_PESSOAS.md) · [para IAs](FO
 
 **O que o Adão aprovou:** a R18, as quatro regras de conduta, os cenários 26 a 31 com o refutador F11, e os casos e histórias como nova forma de falar com as IAs. [Relatório](COEVOLUCAO_SINTROPICA/LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md).
 
-**A revisão:** depois de publicada, as quatro IAs acharam três brechas: quem fiscaliza o segredo, o que acontece com quem opera um agente sem canal e as emergências. O Adão aprovou os três ajustes no mesmo dia (Carta v3.1).
+**A revisão:** depois de publicada, as quatro IAs acharam três brechas: quem fiscaliza o segredo, o que acontece com quem opera um agente sem canal e as emergências. O Adão aprovou os três ajustes no mesmo dia (Carta v3.1) e, depois, a ressalva do GPT sobre a dúvida em emergências (Carta v3.2).
 
 **O que mudou de fundo:** o projeto deixou de falar só de *valores* e passou a falar também de *conduta sob pressão*. A tese central ficou igual.
 
