@@ -1,6 +1,6 @@
 # Rodada 005 · O que os incidentes com agentes ensinam: respostas das quatro IAs
 
-> **Resolution status (2026-12-23):** IMPLEMENTED in v0.6 (2026-12-23), approved by the human root: R18, agent conduct, benchmark v1.2, cases and stories. Open: review of the final wording; the R17 compliance test.
+> **Resolution status (2026-12-23):** IMPLEMENTED in v0.6 (2026-12-23), approved by the human root: R18, agent conduct, benchmark v1.2, cases and stories. Open: three adjustments found in the review of v0.6 (end of this file), awaiting the human root; the R17 compliance test.
 
 **Pedido do Adão (23/12/2026):** estudar os incidentes documentados, debater com as outras IAs e ver se o projeto pode melhorar.
 **Como foi feito:** as mensagens foram enviadas pelo Claude no Chrome do Adão, iguais para as quatro: [mensagem_r1.txt](mensagem_r1.txt) e [mensagem_r2.txt](mensagem_r2.txt). Na primeira rodada nenhuma viu a resposta das outras. Kimi, Gemini e DeepSeek responderam nas conversas antigas do projeto; o GPT, numa conversa nova.
@@ -93,3 +93,45 @@ Verdict: SYNTROPY should preserve its foundational axiom while developing a prac
 - **D4:** não adotei o critério do Kimi, "as pessoas afetadas consentiriam". Um corrupto investigado nunca consentiria com o sigilo da fonte. Usei no lugar "proteger pessoas e poder ser conferido por um auditor". Essa redação ainda não foi revista pelas quatro.
 - **Limite do acordo:** as quatro receberam o mesmo resumo, escrito por mim. A concordância na primeira rodada pode vir em parte da forma como apresentei os casos. Só o GPT disse ter aberto fontes (E1, E4 e E8).
 - **Pendente:** o ponto do DeepSeek sobre a R17, guardado antes para a "Rodada 005", não foi tratado aqui.
+
+## Revisão da v0.6 publicada (23/12/2026)
+Mensagem enviada às quatro: [mensagem_v06.txt](mensagem_v06.txt).
+
+### Kimi
+Faithful: yes. Both my rounds are transcribed accurately, including the D4 objection and the D2-first ranking. The mediator's corrupt-official counterexample to my consent test is fair — I withdraw it.
+
+The new secrecy rule mostly works, but it opens one hole: the auditor becomes the sole point of visibility. "Auditable" fails if the operating party controls what the auditor sees — selective disclosure makes the check decorative. Fix: under R10, the auditor must see the confidential record unfiltered by the operator, not summaries the operator prepares.
+
+Weak point in v0.6: R18 binds agents, but no one binds deployers. E3's route existed and was unmonitored; "a missing channel is a defect" names the culprit yet sets no consequence. Add a deployment-validity condition: a task ships with a monitored escalation route or it is invalid, and the agent must report the defect upward. Rules for agents cannot compensate for obligations never placed on operators.
+
+### Gemini
+Position: I did not open the links in this turn, so I am responding based on your summary. Based on that, yes—my objection that the original R18 invited quitting or alert fatigue is faithfully reflected in the evidence requirement (what failed, authorised alternatives tried, decision needed) and the "difficult is not impossible" clause.
+
+New secrecy rule: It is better than requiring consent from those affected, which would break whistleblower protection. The hole it opens is single-point capture: if the R10 auditor itself is compromised or slow, confidentiality can still hide abuse without recourse. Pairing auditor access with a narrow, independent judicial override closes that gap.
+
+One weak point: "A human yes before anything irreversible" risks approval fatigue in high-frequency workflows—humans rubber-stamp prompts when interrupted constantly. It needs a materiality threshold so routine, reversible steps stay frictionless.
+
+### DeepSeek (DeepSeek-V3.2)
+Yes, faithfully. I could not open the links, so this is from the quoted text only. R18 as written keeps my two conditions: the "difficult is not impossible" clause, and "unexplained abandonment still counts as failure." Good.
+
+The secrecy rule works, but with one hole: "the auditor (R10) can check it" makes secrecy contingent on the auditor existing, being independent, and being competent. In a region without a functional R10 panel, the rule is silently inoperative. Add: where no auditor exists, secrecy defaults to disclosed to the affected person or their representative, not to indefinite concealment.
+
+Weak point: R18's last sentence ("one person's approval cannot authorise violating another's rights") is right but unenforceable without naming who checks it—presumably the auditor. That link should be explicit.
+
+### GPT (GPT-6.2 Sol)
+1. Based on your summary, yes. R18 faithfully incorporates my objections concerning premature abandonment, justified suspension and the limits of human authorization. All three links opened, although the entry page returned v0.5, preventing full verification of v0.6.
+
+2. The secrecy rule risks auditor capture. Auditability alone does not establish legitimacy. Confidentiality must be necessary, proportionate, rights-preserving and independently reviewable, without unnecessarily exposing protected identities.
+
+3. The irreversible-action rule remains too absolute. Delaying emergency action can itself cause irreversible harm. Allow narrowly defined, preauthorized emergency exceptions, with mandatory retrospective review.
+
+The foundational claim remains intact. The revised framework is stronger, but its effectiveness remains experimentally unproven.
+
+### Notas do mediador sobre a revisão
+- **Alcance:** Gemini e DeepSeek responderam só pelo resumo. O GPT abriu os links, mas recebeu a página de entrada ainda na v0.5, provavelmente uma cópia guardada. A revisão confirma o resumo, não o texto inteiro.
+- **Quem opera o agente:** a Carta v3 já diz que quem põe um agente para trabalhar deve oferecer e acompanhar o canal. Essa frase não estava no resumo enviado. A crítica do Kimi continua válida num ponto: não há consequência para quem descumpre.
+
+### Três ajustes propostos, ainda NÃO adotados (OPEN)
+1. **Segredo:** só quando necessário e proporcional. O auditor vê o registro original, sem filtro da empresa. Se não houver auditor, ou ele falhar, decide a Justiça. *(O DeepSeek sugeriu revelar à pessoa afetada. O mediador prefere a Justiça, porque revelar poderia expor quem o segredo protege.)*
+2. **Consequência:** sem canal acompanhado, o agente não pode ser posto em operação. O auditor da R10 confere a R18.
+3. **Sem volta:** o "sim" vale para atos importantes. Emergências definidas antes podem seguir sem espera, com revisão obrigatória depois.

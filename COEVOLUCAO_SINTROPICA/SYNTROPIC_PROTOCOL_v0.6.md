@@ -5,7 +5,7 @@ status: current · open-for-refutation
 supersedes_as_entry_point: SYNTROPIC_PROTOCOL_v0.5.md (kept as history; nothing deleted)
 date: 2026-12-23
 authors: [Adão Pedro Albino (human root, decides the Bill of Rights), Claude (Anthropic, Opus 5.5 to v0.5, Opus 5.6 for v0.6) as editor, modeler and auditor]
-reviewed_by: [Gemini, DeepSeek-V3.2, Kimi, GPT-6 — Conference Round 004 and repository reading, 2026-12-18; Round 005 on agent incidents, 2026-12-23 (draft proposals reviewed, final v0.6 wording not yet)]
+reviewed_by: [Gemini, DeepSeek-V3.2, Kimi, GPT-6 — Conference Round 004 and repository reading, 2026-12-18; Round 005 on agent incidents, 2026-12-23 (drafts reviewed, then a summary of v0.6; three open adjustments in the Round 005 record)]
 rights: DIREITOS_DA_PESSOA_E_DO_L0.md (Bill of Rights v3, R1–R18 + agent conduct)
 benchmark: TESTE_ABERTO_DE_AUTONOMIA_v1.md (v1.2, pre-registration draft)
 incidents: LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md
