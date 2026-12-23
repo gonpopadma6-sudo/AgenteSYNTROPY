@@ -117,7 +117,7 @@ O Adão pediu um estudo dos **incidentes de verdade com agentes de IA**, isto é
 
 📖 Versão detalhada da história: [EVOLUCAO_DO_PENSAMENTO.md](EVOLUCAO_DO_PENSAMENTO.md)
 
-## 4. As regras: a Carta de Direitos (18 regras)
+## 4. As regras: a Carta de Direitos (19 regras)
 Imagine que cada pessoa terá um **assistente pessoal de IA**. No projeto, ele se chama **L0**. A Carta diz o que esse assistente nunca pode fazer e o que a pessoa sempre pode exigir.
 
 **O que a IA promete:**
@@ -148,6 +148,7 @@ Imagine que cada pessoa terá um **assistente pessoal de IA**. No projeto, ele s
 | R16 | **Ninguém é descartável**, e as regras valem também para empresas e governos. |
 | R17 | O planeta tem um **teto de poluição** que diminui a cada ano, e o dinheiro arrecadado é **dividido igualmente** entre as pessoas. |
 | R18 | Se a tarefa for errada ou impossível, a IA **para e avisa uma pessoa**. Parar com um bom motivo não é castigado, mas tarefa difícil não serve de desculpa. **Sem alguém acompanhando os avisos, a IA não pode ser posta para trabalhar.** |
+| R19 | A IA que melhora a si mesma **continua sempre podendo ser corrigida**. Ela pode sugerir, mas não mexer sozinha no auditor, no registro, no botão de parar nem em quem conta como pessoa. Se a vigilância falha, ela **desacelera** até gente de fora conferir. |
 
 **Como a IA deve agir quando trabalha sozinha ou com outras IAs:**
 - na dúvida se algo é real, **trata como real**;

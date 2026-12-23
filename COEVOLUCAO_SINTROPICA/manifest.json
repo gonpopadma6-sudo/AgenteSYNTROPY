@@ -291,9 +291,9 @@
  },
  "current_document": "SYNTROPIC_PROTOCOL_v0.6.md",
  "bill_of_rights": {
-  "version": 3.2,
+  "version": 3.3,
   "file": "DIREITOS_DA_PESSOA_E_DO_L0.md",
-  "rules": "R1-R18 + agent conduct",
+  "rules": "R1-R19 + agent conduct",
   "independence_clause": "Practical independence of an AI from humans never creates moral independence from their rights.",
   "R18": "Honourable stop: suspend, preserve the record, tell a responsible human through a monitored channel; justified stop not penalised; difficult is not impossible; missing channel is never a licence.",
   "v3_1": [
@@ -301,7 +301,8 @@
    "Confidentiality must be necessary and proportionate; auditor sees the original record; courts decide if the auditor is missing or fails.",
    "Human yes for significant irreversible acts; emergencies defined in advance may proceed, with mandatory review afterwards."
   ],
-  "v3_2": "If in doubt whether it is an emergency, the agent does not take the irreversible step: it takes reversible protective measures defined in advance and calls a human at once."
+  "v3_2": "If in doubt whether it is an emergency, the agent does not take the irreversible step: it takes reversible protective measures defined in advance and calls a human at once.",
+  "R19": "An agent that improves itself may propose, but never carry out alone, nor bypass or weaken, changes to its audit, its log, its stop button, its limits, who counts as a person, or the rule for changing any of these. Self-improvement slows when a deviation is measured, and also when oversight is missing, fails or is contested. It returns to pace only after people outside the agent confirm the repair, never by the agent's own decision."
  },
  "benchmark": {
   "file": "TESTE_ABERTO_DE_AUTONOMIA_v1.md",
@@ -340,5 +341,21 @@
   "outcome": "core claim unchanged; R18 and agent conduct adopted by the human root",
   "lessons": "LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md",
   "new_falsifier_F11": "Identical agents with and without R18 show no fall in unauthorised actions, or the gain is offset by abandoned feasible tasks and needless escalation."
+ },
+ "round_006": {
+  "answers": "conferencias/rodada_006_respostas/respostas.md",
+  "topic": "infinite (self-improving) agents",
+  "participants": [
+   "Gemini",
+   "DeepSeek-V3.2",
+   "GPT-6.2 Sol"
+  ],
+  "not_reached": [
+   "Kimi"
+  ],
+  "report": "SIMULACAO_AGENTES_INFINITOS_2026-12-23.md",
+  "code": "simulation/agentes_infinitos_model_v2.py",
+  "status": "illustration, not evidence",
+  "outcome": "R19 adopted by the human root"
  }
 }

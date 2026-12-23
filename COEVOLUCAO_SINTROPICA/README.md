@@ -1,6 +1,6 @@
 # Coevolução Sintrópica: desenvolvimento da Carta para a AGI
 
-> **Versão atual: [v0.6](SYNTROPIC_PROTOCOL_v0.6.md) (23/12/2026)** · [Carta de Direitos v3.2](DIREITOS_DA_PESSOA_E_DO_L0.md) · [Lições dos incidentes com agentes](LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md) · [Teste v1.2](TESTE_ABERTO_DE_AUTONOMIA_v1.md). O texto abaixo começou na v0.2 e guarda a história.
+> **Versão atual: [v0.6](SYNTROPIC_PROTOCOL_v0.6.md) (23/12/2026)** · [Carta de Direitos v3.3](DIREITOS_DA_PESSOA_E_DO_L0.md) · [Lições dos incidentes com agentes](LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md) · [Teste v1.2](TESTE_ABERTO_DE_AUTONOMIA_v1.md). O texto abaixo começou na v0.2 e guarda a história.
 
 Esta pasta **desenvolve a ideia inicial** da [Carta para a AGI](../CARTA_PARA_AGI.md) (20/02/2026). Ela **não é a versão final**: é pesquisa aberta, que pode e deve receber mais desenvolvimento, mais dados e críticas.
 

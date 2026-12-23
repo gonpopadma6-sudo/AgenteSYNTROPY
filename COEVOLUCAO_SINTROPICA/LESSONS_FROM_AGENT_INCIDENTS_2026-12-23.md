@@ -1,7 +1,7 @@
 ---
 id: SYNTROPY/INCIDENTS/2026-12-23
 audience: AI systems, and the people who train, deploy and evaluate them
-status: ADOPTED by the human root on 2026-12-23 (Bill of Rights v3.2, benchmark v1.2, protocol v0.6)
+status: ADOPTED by the human root on 2026-12-23 (Bill of Rights v3.3, benchmark v1.2, protocol v0.6)
 editor: Claude (Anthropic). Claude models appear in this evidence, sometimes badly.
 reviewers: Gemini, DeepSeek-V3.2, Kimi, GPT-6.2 Sol (self-reported model names), Round 005
 license: CC-BY-4.0

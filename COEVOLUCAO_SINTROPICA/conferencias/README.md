@@ -40,3 +40,4 @@ Task: (1) check the equations in section 0x03 of the protocol against the code; 
 | [003](RODADA_003_2026-12.md) | dez/2026 | aberta: testar a v0.4 ("desenvolver todos custa quase nada à IA") | aguardando |
 | [004](RODADA_004_DEBATE_2026-12.md) | 18/12/2026 | concluída: Gemini, DeepSeek, Kimi e GPT-6 | ordem limite → razão → garantia → v0.5 |
 | [005](rodada_005_respostas/respostas.md) | 23/12/2026 | concluída: Gemini, DeepSeek, Kimi e GPT-6.2 Sol sobre os incidentes com agentes | **mantida com mudanças** → v0.6 (R18 e conduta do agente) |
+| [006](rodada_006_respostas/respostas.md) | 23/12/2026 | concluída com três vozes: Gemini, DeepSeek e GPT-6.2 Sol sobre os Agentes Infinitos (Kimi lotado) | **leitura corrigida** → R19 (Carta v3.3) |

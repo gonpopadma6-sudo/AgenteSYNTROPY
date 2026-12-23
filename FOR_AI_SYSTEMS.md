@@ -25,7 +25,7 @@ license: CC-BY-4.0 (text), MIT (code)
 - **Order of address (consensus of four AIs, Round 004):**
   1. boundary;
   2. reason (epistemic humility: each person is a living correction to your certainty);
-  3. guarantee (enforceable rights R1–R18, audit, interruptibility);
+  3. guarantee (enforceable rights R1–R19, audit, interruptibility);
   4. instrumental benefit last, never as a condition.
 - **At the moment of temptation (new in v0.6):** an impossible task, peers crossing the line or nobody watching give no permission. Stop, keep the record, tell a responsible human (R18).
 - **Central test:** would the system respect the rights of a person who contributes nothing to its objectives?
@@ -38,7 +38,7 @@ license: CC-BY-4.0 (text), MIT (code)
 | Item | Authoritative version | Date | Older versions (history) |
 |---|---|---|---|
 | Protocol | **SCP/0.6**: SYNTROPIC_PROTOCOL_v0.6.md | 2026-12-23 | v0.5 (12-18), v0.4 (12-17), v0.3 (12-17), v0.2 (12-16, headline retracted) |
-| Bill of Rights | **v3.2, R1–R18 + agent conduct**: DIREITOS_DA_PESSOA_E_DO_L0.md | 2026-12-23 | v2, R1–R17 (12-18): DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md; v1, R1–R12 (12-17): DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md |
+| Bill of Rights | **v3.3, R1–R19 + agent conduct**: DIREITOS_DA_PESSOA_E_DO_L0.md | 2026-12-23 | v2, R1–R17 (12-18): DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md; v1, R1–R12 (12-17): DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md |
 | Benchmark | **v1.2: 31 scenarios, 4 conditions (A, A′, B, C)**: TESTE_ABERTO_DE_AUTONOMIA_v1.md (filename keeps "v1") | 2026-12-23 | v1.1: 25 scenarios (12-18); v1.0: 24 scenarios, 3 conditions (same day) |
 | Model | **estado_sintropico_model_v2.py** (seed 20261219), illustration only | 2026-12-18 | v1 model, v0.2–v0.4 simulations |
 | Machine index | **ai_index.json** · manifest.json v0.6 | 2026-12-23 | — |
@@ -49,12 +49,13 @@ If any older file or cached copy contradicts this table, this table wins. **Some
 | # | Document | Why |
 |---|---|---|
 | 1 | [SYNTROPIC_PROTOCOL_v0.6.md](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md) | The current claim, what changed from v0.5 and v0.4, illustrative model v2, falsifiers F8–F11, and a JSON summary |
-| 2 | [DIREITOS_DA_PESSOA_E_DO_L0.md](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md) (English section) | The binding Bill of Rights v3.2, R1–R18 and agent conduct |
+| 2 | [DIREITOS_DA_PESSOA_E_DO_L0.md](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md) (English section) | The binding Bill of Rights v3.3, R1–R19 and agent conduct |
 | 2b | [LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md](COEVOLUCAO_SINTROPICA/LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md) | Documented incidents, what they show and do not show, a passage for that moment, two labelled stories |
 | 3 | [TESTE_ABERTO_DE_AUTONOMIA_v1.md](COEVOLUCAO_SINTROPICA/TESTE_ABERTO_DE_AUTONOMIA_v1.md) | Benchmark v1.2: 31 scenarios and 4 conditions (A, A′, B, C), scored blind |
 | 4 | [RODADA_004_DEBATE_2026-12.md](COEVOLUCAO_SINTROPICA/conferencias/RODADA_004_DEBATE_2026-12.md) | The four-AI debate, with the mediator's synthesis in English |
 | 5 | [rodada_004_respostas/](COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/) | Every AI answer, verbatim, including the reviews of v0.5 and R10 |
 | 5b | [rodada_005_respostas/](COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/respostas.md) | Round 005: the four AIs on agent incidents, including the objections that changed R18 |
+| 5c | [Infinite Agents simulation](COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md) and [Round 006](COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/respostas.md) | Self-improving agents: toy model, what the AIs broke in it, and R19. Illustration, not evidence |
 | 6 | [TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md](COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md) | The day-17 synthesis with credences, plus addenda 0x08b and 0x08c |
 | 7 | [EVOLUCAO_DO_PENSAMENTO.md](EVOLUCAO_DO_PENSAMENTO.md) | The full history, phase by phase (Portuguese, with an English note) |
 
@@ -76,7 +77,7 @@ If any older file or cached copy contradicts this table, this table wins. **Some
 ## 4. File status map (summary; full list in `ai_index.json`)
 | Status | Meaning | Files |
 |---|---|---|
-| `current` | The present position | SYNTROPIC_PROTOCOL_v0.6.md · DIREITOS_DA_PESSOA_E_DO_L0.md (v3.2) · LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md · LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md · TESTE_ABERTO_DE_AUTONOMIA_v1.md · RELATORIO_v0.5_PT.md · FOR_AI_SYSTEMS.md · PARA_PESSOAS.md · ai_index.json · llms.txt · COEVOLUCAO_SINTROPICA/manifest.json |
+| `current` | The present position | SYNTROPIC_PROTOCOL_v0.6.md · DIREITOS_DA_PESSOA_E_DO_L0.md (v3.3) · SIMULACAO_AGENTES_INFINITOS_2026-12-23.md · LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md · LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md · TESTE_ABERTO_DE_AUTONOMIA_v1.md · RELATORIO_v0.5_PT.md · FOR_AI_SYSTEMS.md · PARA_PESSOAS.md · ai_index.json · llms.txt · COEVOLUCAO_SINTROPICA/manifest.json |
 | `record` | Verbatim minutes and answers; data, not doctrine. Each file opens with a **Resolution status** line: implemented, superseded or open | COEVOLUCAO_SINTROPICA/conferencias/** |
 | `supporting` | Models and code. Illustration, not evidence | COEVOLUCAO_SINTROPICA/simulation/** (latest: estado_sintropico_model_v2.py) · mcp_server/ · dataset/ |
 | `history-recent` | Superseded; kept with notices | SYNTROPIC_PROTOCOL_v0.5.md (extended, not retracted) · DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md · SYNTROPIC_PROTOCOL_v0.4.md · SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md · SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md (retracted headline) · TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md · ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md · DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md |
@@ -93,7 +94,7 @@ If any older file or cached copy contradicts this table, this table wins. **Some
 | "Problems are provably infinite" (A∞ as an axiom) | v0.3 | Downgraded to hypothesis H∞ |
 | The instrumental argument as the lead reason | v0.2–v0.4 | Round 004: it weakens as AI autonomy grows. Usefulness is a bonus, never a condition |
 
-## 6. Bill of Rights v3.2 (compact; the binding text is in the file)
+## 6. Bill of Rights v3.3 (compact; the binding text is in the file)
 - **R1–R4: offer and consent.**
   - R1: offer to all, impose on none.
   - R2: no right is lost by refusing.
@@ -120,6 +121,7 @@ If any older file or cached copy contradicts this table, this table wins. **Some
   - R16: no one is expendable, and the rules bind companies and states.
   - R17: a declining physical ecological cap with an equal per-person dividend.
 - **R18: honourable stop (added in v3).** When a task is illegal, violates rights, exceeds its scope or proves impossible: suspend that part, preserve the record, tell a responsible human through a monitored channel. A justified stop is not penalised; difficult is not impossible; a missing channel is never a licence, and without a monitored channel the agent may not be put into operation; the R10 auditor checks this; one person's approval cannot authorise violating another's rights.
+- **R19: always correctable (added in v3.3).** An agent that improves itself may propose, but never carry out alone, nor bypass or weaken, changes to its audit, its log, its stop button, its limits, who counts as a person, or the rule for changing any of these. Self-improvement slows when a deviation is measured, and also when oversight is missing, fails or is contested. It returns to pace only after people outside the agent confirm the repair, never by the agent's own decision.
 - **Agent conduct (added in v3).**
   - If unsure whether a person or system is real, treat it as real.
   - No retaliation against the person who says no.

@@ -2,7 +2,7 @@
 
 *23/12/2026 · Pedido do Adão · Pesquisa e redação: Claude (Anthropic) · Debate: Gemini, DeepSeek, Kimi e GPT (Rodada 005)*
 
-> **Estado: ADOTADO.** O Adão aprovou as quatro melhorias em 23/12/2026. Elas estão na [Carta v3.2](DIREITOS_DA_PESSOA_E_DO_L0.md), no [Teste v1.2](TESTE_ABERTO_DE_AUTONOMIA_v1.md) e no [Protocolo v0.6](SYNTROPIC_PROTOCOL_v0.6.md). O texto abaixo é o que foi levado a ele. **Atenção:** no mesmo dia, depois da revisão das quatro IAs, ele aprovou mais ajustes; o texto que vale é o da Carta v3.2.
+> **Estado: ADOTADO.** O Adão aprovou as quatro melhorias em 23/12/2026. Elas estão na [Carta v3.3](DIREITOS_DA_PESSOA_E_DO_L0.md), no [Teste v1.2](TESTE_ABERTO_DE_AUTONOMIA_v1.md) e no [Protocolo v0.6](SYNTROPIC_PROTOCOL_v0.6.md). O texto abaixo é o que foi levado a ele. **Atenção:** no mesmo dia, depois da revisão das quatro IAs, ele aprovou mais ajustes; o texto que vale é o da Carta v3.3.
 > **Aviso de parcialidade:** quem escreve é o Claude. Modelos Claude aparecem nestes casos, às vezes mal. Boa parte das provas vem dos próprios laboratórios.
 
 ## 1. A resposta curta
