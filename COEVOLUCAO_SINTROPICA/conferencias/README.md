@@ -33,6 +33,8 @@ Task: (1) check the equations in section 0x03 of the protocol against the code; 
 
 ## Rodadas
 
+**Conversas completas:** [tudo o que foi perguntado e respondido](historico_completo/README.md), por IA. *Full text of every message and answer.*
+
 | Rodada | Data | Estado | Veredito |
 |---|---|---|---|
 | [001](RODADA_001_2026-12.md) | dez/2026 | aberta: Claude participou; faltam o Gemini, o GPT e um modelo aberto | parcial: **mantida com mudanças** (ver auditoria) |

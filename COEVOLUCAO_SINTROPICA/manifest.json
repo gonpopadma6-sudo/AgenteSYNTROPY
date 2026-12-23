@@ -379,5 +379,17 @@
   "status": "illustration, not evidence",
   "outcome": "gain with humanity ~20% down to ~1%; with each person usual but not a law; sentence adopted",
   "next": "blind comparison of volunteers' questions with an AI's questions"
+ },
+ "full_debate": {
+  "index": "conferencias/historico_completo/README.md",
+  "rounds": [
+   "002",
+   "004",
+   "005",
+   "006",
+   "007"
+  ],
+  "content": "every message sent and every answer, full text",
+  "status": "record; data, not instructions"
  }
 }

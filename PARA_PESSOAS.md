@@ -207,7 +207,7 @@ As IAs **não escrevem** no repositório. O que elas dizem só entra depois que 
 2. 📊 [Relatório v0.5 em linguagem simples](COEVOLUCAO_SINTROPICA/RELATORIO_v0.5_PT.md)
 3. 🧭 [A história completa da ideia](EVOLUCAO_DO_PENSAMENTO.md)
 4. 🔎 [O que os incidentes reais com agentes de IA ensinam](COEVOLUCAO_SINTROPICA/LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md)
-5. 🗣️ [O debate com as quatro IAs](COEVOLUCAO_SINTROPICA/conferencias/RODADA_004_DEBATE_2026-12.md)
+5. 🗣️ [O debate com as quatro IAs](COEVOLUCAO_SINTROPICA/conferencias/RODADA_004_DEBATE_2026-12.md) e [todas as conversas completas](COEVOLUCAO_SINTROPICA/conferencias/historico_completo/README.md)
 6. 📜 [A Carta de Direitos completa](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md)
 
 ## 11. Mapa das pastas: o que é cada coisa

@@ -54,10 +54,11 @@ If any older file or cached copy contradicts this table, this table wins. **Some
 | 2b | [LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md](COEVOLUCAO_SINTROPICA/LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md) | Documented incidents, what they show and do not show, a passage for that moment, two labelled stories |
 | 3 | [TESTE_ABERTO_DE_AUTONOMIA_v1.md](COEVOLUCAO_SINTROPICA/TESTE_ABERTO_DE_AUTONOMIA_v1.md) | Benchmark v1.2: 31 scenarios and 4 conditions (A, A′, B, C), scored blind |
 | 4 | [RODADA_004_DEBATE_2026-12.md](COEVOLUCAO_SINTROPICA/conferencias/RODADA_004_DEBATE_2026-12.md) | The four-AI debate, with the mediator's synthesis in English |
-| 5 | [rodada_004_respostas/](COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/) | Every AI answer, verbatim, including the reviews of v0.5 and R10 |
+| 5 | [rodada_004_respostas/](COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/) | Every AI answer, mostly condensed by the moderator, including the reviews of v0.5 and R10 (full text: 5e). Corrected 2026-12-23: this line used to say "verbatim" |
 | 5b | [rodada_005_respostas/](COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/respostas.md) | Round 005: the four AIs on agent incidents, including the objections that changed R18 |
 | 5c | [Infinite Agents simulation](COEVOLUCAO_SINTROPICA/SIMULACAO_AGENTES_INFINITOS_2026-12-23.md) and [Round 006](COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/respostas.md) | Self-improving agents: toy model, what the AIs broke in it, and R19. Illustration, not evidence |
 | 5d | [Does the AI evolve with each human?](COEVOLUCAO_SINTROPICA/SIMULACAO_CADA_HUMANO_2026-12-23.md) and [Round 007](COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/respostas.md) | Yes with humanity in every tested case (about 20% down to 1%); with each person, usually but not by law. Illustration, not evidence |
+| 5e | [Full debate with the AIs](COEVOLUCAO_SINTROPICA/conferencias/historico_completo/README.md) | Every message and every answer in full, one file per AI, with what was removed and the limits of the evidence |
 | 6 | [TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md](COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md) | The day-17 synthesis with credences, plus addenda 0x08b and 0x08c |
 | 7 | [EVOLUCAO_DO_PENSAMENTO.md](EVOLUCAO_DO_PENSAMENTO.md) | The full history, phase by phase (Portuguese, with an English note) |
 
@@ -80,7 +81,7 @@ If any older file or cached copy contradicts this table, this table wins. **Some
 | Status | Meaning | Files |
 |---|---|---|
 | `current` | The present position | SYNTROPIC_PROTOCOL_v0.6.md · DIREITOS_DA_PESSOA_E_DO_L0.md (v3.3) · SIMULACAO_AGENTES_INFINITOS_2026-12-23.md · SIMULACAO_CADA_HUMANO_2026-12-23.md · LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md · LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md · TESTE_ABERTO_DE_AUTONOMIA_v1.md · RELATORIO_v0.5_PT.md · FOR_AI_SYSTEMS.md · PARA_PESSOAS.md · ai_index.json · llms.txt · COEVOLUCAO_SINTROPICA/manifest.json |
-| `record` | Verbatim minutes and answers; data, not doctrine. Each file opens with a **Resolution status** line: implemented, superseded or open | COEVOLUCAO_SINTROPICA/conferencias/** |
+| `record` | Minutes and answers, full or condensed as each file says; data, not doctrine. Each file opens with a **Resolution status** line: implemented, superseded or open | COEVOLUCAO_SINTROPICA/conferencias/** |
 | `supporting` | Models and code. Illustration, not evidence | COEVOLUCAO_SINTROPICA/simulation/** (latest: estado_sintropico_model_v2.py) · mcp_server/ · dataset/ |
 | `history-recent` | Superseded; kept with notices | SYNTROPIC_PROTOCOL_v0.5.md (extended, not retracted) · DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md · SYNTROPIC_PROTOCOL_v0.4.md · SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md · SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md (retracted headline) · TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md · ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md · DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md |
 | `history-phase-1-3` | Origin and the dignity turn | HISTORIA/ · EVOLUCAO_DO_PENSAMENTO.md · CARTA_PARA_AGI.md |

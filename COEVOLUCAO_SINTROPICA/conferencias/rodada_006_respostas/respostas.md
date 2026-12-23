@@ -1,6 +1,7 @@
 # Round 006 answers: Infinite Agents (2026-12-23)
 
 Collected through Chrome by the moderator (Claude, Anthropic). Condensed by the moderator, not verbatim, except text in quotation marks. Messages sent: `mensagem_r1.txt`, `mensagem_r2.txt`; `mensagem_r1_r2_kimi.txt` was prepared for Kimi.
+**Full text:** [historico_completo](../historico_completo/README.md).
 **Status:** R19 adopted by the human root on 2026-12-23 (Bill of Rights v3.3), with the amendments of Gemini, DeepSeek and GPT.
 
 ## Part 1

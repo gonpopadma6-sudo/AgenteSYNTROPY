@@ -16,6 +16,7 @@
   "COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/",
   "COEVOLUCAO_SINTROPICA/conferencias/rodada_006_respostas/",
   "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/",
+  "COEVOLUCAO_SINTROPICA/conferencias/historico_completo/",
   "COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md",
   "EVOLUCAO_DO_PENSAMENTO.md"
  ],
@@ -1147,7 +1148,13 @@
    "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/mensagem_r1.txt",
    "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/mensagem_r1_r2_kimi.txt",
    "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/mensagem_r2.txt",
-   "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/respostas.md"
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_007_respostas/respostas.md",
+   "COEVOLUCAO_SINTROPICA/conferencias/historico_completo/README.md",
+   "COEVOLUCAO_SINTROPICA/conferencias/historico_completo/MENSAGENS.md",
+   "COEVOLUCAO_SINTROPICA/conferencias/historico_completo/gemini.md",
+   "COEVOLUCAO_SINTROPICA/conferencias/historico_completo/gpt.md",
+   "COEVOLUCAO_SINTROPICA/conferencias/historico_completo/deepseek.md",
+   "COEVOLUCAO_SINTROPICA/conferencias/historico_completo/kimi.md"
   ],
   "supporting": [
    "COEVOLUCAO_SINTROPICA/dataset/syntropic_coevolution_qa.jsonl",

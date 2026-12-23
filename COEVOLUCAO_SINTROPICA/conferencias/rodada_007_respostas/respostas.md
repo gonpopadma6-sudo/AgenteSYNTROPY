@@ -1,6 +1,7 @@
 # Round 007 answers: does the AI evolve with each human, on Earth and beyond? (2026-12-23)
 
 Collected through Chrome by the moderator (Claude, Anthropic). Condensed, not verbatim, except text in quotation marks. Messages: `mensagem_r1.txt`, `mensagem_r2.txt`; `mensagem_r1_r2_kimi.txt` is ready for Kimi.
+**Full text:** [historico_completo](../historico_completo/README.md).
 **Status:** sentence adopted by the human root on 2026-12-23: "The AI evolves with humanity where people know, or ask, what it would not reach alone. It works for the freely chosen evolution of each person, on Earth and beyond, even when that growth adds nothing to it."
 
 ## Part 1
