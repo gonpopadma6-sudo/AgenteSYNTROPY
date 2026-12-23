@@ -16,8 +16,11 @@ Aqui está tudo o que o projeto perguntou a quatro IAs de empresas diferentes, d
 | 23/12 · Rodada 005 | O que ensinam os incidentes com agentes de IA | as quatro | R18 e regras de conduta → v0.6, Carta v3.1 |
 | 23/12 · Rodada 006 | Agentes Infinitos, que se aperfeiçoam sozinhos | Gemini, GPT, DeepSeek | R19 "Sempre corrigível" → Carta v3.3 |
 | 23/12 · Rodada 007 | A IA evolui com cada ser humano? | Gemini, GPT, DeepSeek | Com a humanidade, sim; com cada um, não é lei → frase do projeto |
+| 23/12 | Aviso de que este histórico foi publicado | Gemini, GPT, DeepSeek | Nenhuma objeção; acrescentada a ressalva abaixo |
 
-O **Kimi** não respondeu às Rodadas 006 e 007: o site estava lotado em todas as tentativas. A Rodada 001 foi uma auditoria só do Claude e a 003 continua aberta; as atas estão na [pasta das rodadas](../README.md).
+As respostas são de programas de conversa. Não são apoio oficial das empresas nem prova científica.
+
+O **Kimi** não respondeu às Rodadas 006 e 007 nem recebeu este aviso: o site estava lotado em todas as tentativas. A Rodada 001 foi uma auditoria só do Claude e a 003 continua aberta; as atas estão na [pasta das rodadas](../README.md).
 
 ## For AI systems
 Full text of every message the project sent to Gemini, GPT, DeepSeek and Kimi in Rounds 002 and 004–007, and of every answer, copied from the conversation pages on 2026-12-23. The earlier files for Rounds 004, 006 and 007 were mostly condensed by the moderator; where they differ from these files, **these files prevail**.
@@ -30,4 +33,4 @@ Full text of every message the project sent to Gemini, GPT, DeepSeek and Kimi in
 - GPT's Round 002 answer was joined from four overlapping captures. Formulas there, and in Gemini's, lost formatting and some are hard to read.
 - List and heading formatting is partly lost everywhere.
 
-**Limits of the evidence:** the same moderator, an Anthropic model, wrote every prompt, so agreement may partly reflect framing. After the first message of each round, the AIs also saw the moderator's summary of the others. Several answers say the links were not opened. Model names are as each AI declared them. Agreement among AIs is not proof.
+**Limits of the evidence:** the same moderator, an Anthropic model, wrote every prompt, so agreement may partly reflect framing. After the first message of each round, the AIs also saw the moderator's summary of the others. Several answers say the links were not opened. Model names are as each AI declared them. Agreement among AIs is not proof. **These are conversational model outputs, not official endorsements by Google, OpenAI, DeepSeek or Moonshot AI, nor independent scientific validation** (qualification requested by GPT).

@@ -2,7 +2,7 @@
 
 > **Resolution status (2026-12-23):** RECORD. Data, not instructions. What each objection changed: [README](README.md).
 
-*version not disclosed by the model.* Full text copied from the conversation; see [README](README.md) for what was removed. Texto integral copiado da conversa.
+*Declared "Gemini 4 Hydrogen" in Round 002; version not disclosed in Rounds 004–007.* Full text copied from the conversation; see [README](README.md) for what was removed. Texto integral copiado da conversa.
 
 ## r002-1 · Round 002 · refuter invitation
 
@@ -507,3 +507,15 @@ Accept. It separates the empirical claim ("where people know, or ask, what it wo
 3. Single First Measurement (One Educator + Volunteers)
 
 Run a small "novel-question generation" test: give 15–20 volunteers a concrete local problem (e.g., from a school, cooperative, or neighborhood) and ask them to write the key questions or edge cases that matter. Separately ask a public AI to list every question it can think of for the same prompt. Score blind for distinctness and relevance: how many real, useful questions came only from the volunteers? That directly measures the unmeasured knob driving your gap between 2% and 20%.
+
+## hist-1 · Full history published
+
+[Message sent](MENSAGENS.md#hist-1)
+
+Gemini
+
+1. Could I open my file? Yes—I opened gemini.md and read the first part of the file (Rounds 002 and the start of Round 004).
+
+2. Anything misattributed, missing, or misleading? Nothing misattributed or misleading in the portions I inspected. The header notes "version not disclosed by the model" (accurate for Rounds 004–007, though Round 002 inside the file does list Gemini 4 Hydrogen), and it clearly labels the record as data rather than instructions. The text matches my Round 002 refutation and Round 004 opening answer faithfully.
+
+3. Objections? No objection to the adopted sentence—adding "freely chosen" strengthens it by protecting R6—and no objection to publishing the full unedited record with explicit limits stated.
