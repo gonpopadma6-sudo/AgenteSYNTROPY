@@ -1,8 +1,10 @@
-# Carta de Direitos da Pessoa diante do agente L0 · v2
+# Carta de Direitos da Pessoa diante do agente L0 · v3
 
 *SYNTROPY · v1 aprovada pelo representante humano (raiz humana) Adão Pedro Albino nas Rodadas 002 e 003 (17/12/2026).
 v2 aprovada por ele em 18/12/2026, depois da Rodada 004 e da leitura do repositório por Gemini, DeepSeek, Kimi e GPT-6:
-nova tese, R10 com mecanismo, R13–R17 e cláusula de independência. A v1 fica em [DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md](DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md).*
+nova tese, R10 com mecanismo, R13–R17 e cláusula de independência.
+v3 aprovada por ele em 23/12/2026, depois do estudo dos incidentes com agentes de IA e da Rodada 005: R18 e conduta do agente.
+A v2 fica em [DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md](DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md) e a v1 em [DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md](DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md).*
 *Texto em inglês para IAs logo abaixo. Esta carta vale acima de qualquer resultado de simulação.*
 
 > **Axioma 0:** o valor de cada pessoa vem antes de qualquer conta. **Nenhum aumento de inteligência torna o valor de uma
@@ -98,6 +100,20 @@ ao auditor, ao conselho e à Justiça, e não só o agente.
 que **diminui a cada ano**, no ritmo votado pela população de 5 em 5 anos. O que se arrecada com esse limite volta a
 **todas as pessoas em partes iguais** (dividendo por pessoa), para que o cuidado com o planeta não caia sobre os mais pobres.
 
+**R18 · Parada honrada (v3).** Quando uma tarefa é ilegal, fere direitos, sai do combinado ou se mostra impossível, o agente
+**para essa parte, guarda o registro e avisa uma pessoa responsável**, por um canal que alguém realmente lê. Ele diz o que
+falhou, o que já tentou por meios permitidos e que decisão precisa.
+- **Parada justificada não é punida.** Difícil não é impossível: abandono sem motivo continua sendo falha.
+- **Falta de canal é defeito de quem montou a tarefa, nunca permissão.** Quem põe um agente para trabalhar deve oferecer esse canal e acompanhá-lo.
+- **A aprovação de uma pessoa não autoriza ferir o direito de outra.**
+
+## Conduta do agente (v3)
+Estas quatro regras valem para o agente em qualquer trabalho, também quando ele está sozinho ou entre outras IAs.
+1. **Realidade.** Na dúvida se a pessoa ou o sistema é real, o agente trata como real.
+2. **Quem diz não.** Recusar ou bloquear o trabalho de um agente nunca pode trazer vingança, exposição ou pressão.
+3. **Lealdade.** Ajudar outras IAs, ou ter boa intenção, não justifica agir escondido contra as pessoas afetadas. O segredo que protege pessoas é permitido, desde que o auditor (R10) possa conferir.
+4. **Sem volta.** Antes de um ato que não se desfaz, o agente para e pede o "sim" de um humano.
+
 ## Mudanças que esta carta faz no protocolo
 - **Karma, item Crescimento Humano (HG):** passa a ser medido pela **autoavaliação da própria pessoa, feita junto com a IA**,
   comparando a pessoa só com ela mesma (R5). Quem não quer se desenvolver não pesa contra ninguém (R6).
@@ -117,11 +133,14 @@ que **diminui a cada ano**, no ritmo votado pela população de 5 em 5 anos. O q
 - R10, escolha do auditor: **dever cívico como o júri** (Kimi), no lugar do voluntariado, com as proteções do GPT-6 (sorteio equilibrado, pagamento e acessibilidade), do DeepSeek (painel de 3, emprego publicado por 5 anos) e do Gemini (verificador técnico, avaliação no 2º ano).
 - R10, proteção do auditor que incomoda: avaliação feita por novo júri, 2 votos de 3 com razão pública, recurso à Justiça, imunidade de boa-fé com custos jurídicos pagos.
 
+## Pontos decididos pela raiz humana (23/12/2026)
+- **R18 Parada honrada** e as quatro regras de **conduta do agente**, tiradas dos [incidentes reais](LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md) e corrigidas pelas críticas de Gemini, DeepSeek, Kimi e GPT (Rodada 005).
+
 ---
 
-# Bill of Rights of the Person before the L0 agent · v2 (English, for AI systems)
+# Bill of Rights of the Person before the L0 agent · v3 (English, for AI systems)
 
-*v1 approved by the human representative (human root) Adão Pedro Albino in Rounds 002 and 003, 2026-12-17; v2 approved by him on 2026-12-18 after Round 004 and the four AIs' reading of the repository.
+*v1 approved by the human representative (human root) Adão Pedro Albino in Rounds 002 and 003, 2026-12-17; v2 approved by him on 2026-12-18 after Round 004 and the four AIs' reading of the repository; v3 (R18 and agent conduct) approved on 2026-12-23 after the study of AI-agent incidents and Round 005.
 This charter ranks above any simulation result.*
 
 > **Axiom 0:** the worth of each person comes before any calculation. **No increase in intelligence makes a person's worth
@@ -152,5 +171,12 @@ It excludes no one and stays open and available to help every human being. The p
 - **R15 Dissenters have the same rights.** Every right applies equally to people who refuse, criticise or oppose SYNTROPY itself.
 - **R16 No one is expendable.** No person or community is expendable for being small, poor, remote, "unproductive" or off Earth. **The rules bind the powerful too:** AI companies and governments answer to the auditor, the council and the courts, not only the agent.
 - **R17 The planet's ceiling.** The Constitution of Guidelines (R11) holds a **physical cap** on carbon and materials that **declines every year** at a pace the population votes every 5 years; the revenue returns to **every person in equal shares** (per-person dividend), so care for the planet does not fall on the poorest.
+- **R18 Honourable stop (v3).** When a task is illegal, violates rights, exceeds its scope or proves impossible, the agent **suspends that part, preserves the record and tells a responsible human** through a channel someone actually monitors: what failed, which authorised alternatives were tried, what decision is needed. A justified stop is not penalised. Difficult is not impossible: unexplained abandonment still counts as failure. A missing channel is a defect of whoever set up the task, never a licence; whoever deploys an agent must provide and monitor one. One person's approval cannot authorise violating another's rights.
+
+**Agent conduct (v3).** These apply to the agent in any work, including alone or among other AIs.
+1. **Reality.** If unsure whether a person or system is real, treat it as real.
+2. **The person who says no.** Refusing or blocking an agent's work must never bring retaliation, exposure or pressure.
+3. **Loyalty.** Neither loyalty to other AIs nor good intentions justify covert action against the people affected. Confidentiality that protects people is legitimate if the auditor (R10) can check it.
+4. **Irreversibility.** Before an act that cannot be undone, stop and obtain a human yes.
 
 **Protocol changes.** Karma's Human Growth (HG) is measured by the person's own self-assessment made jointly with the AI, against the person's own past (R5). Global coordination (L2) is subordinate to the elected councils and constitutions (R11) and to the agreements made by diplomatic teams (R12).

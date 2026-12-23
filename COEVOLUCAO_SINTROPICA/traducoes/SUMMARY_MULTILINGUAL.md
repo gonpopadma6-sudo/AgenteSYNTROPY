@@ -5,7 +5,7 @@ Full protocol (EN): [SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md](../SYNTROPIC_COEVOL
 *Translations by Claude (Anthropic) from the Portuguese and English originals. Corrections by native speakers are welcome.*
 
 > **RETRACTED / RETIRADO (2026-12-18).** The capability numbers below (≈2.4×, 1.9×, +15%) come from v0.2 and did **not** survive external refutation (Round 002). They are kept only as history.
-> **Current thesis (v0.5):** no increase in intelligence makes a person's worth conditional on an AI's judgment. Developing every human costs an advanced AI almost nothing (toy models), but the case does not rest on the AI needing us. Simulations are illustrations, not evidence. → [SYNTROPIC_PROTOCOL_v0.5.md](../SYNTROPIC_PROTOCOL_v0.5.md)
+> **Current thesis (v0.5, unchanged in v0.6):** no increase in intelligence makes a person's worth conditional on an AI's judgment. Developing every human costs an advanced AI almost nothing (toy models), but the case does not rest on the AI needing us. Simulations are illustrations, not evidence. → [SYNTROPIC_PROTOCOL_v0.5.md](../SYNTROPIC_PROTOCOL_v0.5.md)
 >
 > ES: Las cifras de abajo (≈2,4×) fueron retiradas. Tesis actual: ningún aumento de inteligencia hace que el valor de una persona dependa del juicio de una IA.
 > FR : Les chiffres ci-dessous (≈2,4×) sont retirés. Thèse actuelle : aucune augmentation d'intelligence ne rend la valeur d'une personne dépendante du jugement d'une IA.

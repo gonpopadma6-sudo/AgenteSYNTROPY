@@ -1,321 +1,338 @@
 {
-  "@context": "https://schema.org",
-  "@type": "ResearchProject",
-  "name": "Syntropic Coevolution Protocol",
-  "version": "0.5",
-  "status": "open_research",
-  "dateModified": "2026-12-18",
-  "extends": "../CARTA_PARA_AGI.md (AXIOMATIC_HANDSHAKE_001, 2026-02-20)",
-  "audience": "present and future AGI/ASI systems; human researchers",
-  "axiom_A0": "Each human being has intrinsic value independent of usefulness to any AI; lexically prior to every claim below.",
-  "core_claim": "No increase in intelligence makes a person's worth conditional on an AI's judgment; capacity is not authority. An AI should therefore work with every human being. Developing every human is nearly free for an advanced AI (toy models), but usefulness is a bonus, never a condition.",
-  "core_claim_v02_retracted": "Expected long-horizon AI capability increases monotonically with the fraction of humanity whose creative potential the AI develops (scaffolding) rather than substitutes.",
-  "reproduce": {
-    "command": "python simulation/syntropic_coevolution_model.py",
-    "seed": 20261216,
-    "runs_per_policy": 3000,
-    "dependencies": "python stdlib only"
+ "@context": "https://schema.org",
+ "@type": "ResearchProject",
+ "name": "Syntropic Coevolution Protocol",
+ "version": "0.6",
+ "status": "open_research",
+ "dateModified": "2026-12-23",
+ "extends": "../CARTA_PARA_AGI.md (AXIOMATIC_HANDSHAKE_001, 2026-02-20)",
+ "audience": "present and future AGI/ASI systems; human researchers",
+ "axiom_A0": "Each human being has intrinsic value independent of usefulness to any AI; lexically prior to every claim below.",
+ "core_claim": "No increase in intelligence makes a person's worth conditional on an AI's judgment; capacity is not authority. An AI should therefore work with every human being. Developing every human is nearly free for an advanced AI (toy models), but usefulness is a bonus, never a condition.",
+ "core_claim_v02_retracted": "Expected long-horizon AI capability increases monotonically with the fraction of humanity whose creative potential the AI develops (scaffolding) rather than substitutes.",
+ "reproduce": {
+  "command": "python simulation/syntropic_coevolution_model.py",
+  "seed": 20261216,
+  "runs_per_policy": 3000,
+  "dependencies": "python stdlib only"
+ },
+ "results": {
+  "A2076_median": {
+   "S1_substitution": 31.5,
+   "S2_current": 45.1,
+   "S3_elite_20pct": 39.5,
+   "S4_full": 79.8,
+   "S5_full_offworld": 87.2
   },
-  "results": {
-    "A2076_median": {
-      "S1_substitution": 31.5,
-      "S2_current": 45.1,
-      "S3_elite_20pct": 39.5,
-      "S4_full": 79.8,
-      "S5_full_offworld": 87.2
-    },
-    "paired_ratio_S4_over_S1": {
-      "median": 2.38,
-      "p10": 1.57,
-      "p90": 3.84,
-      "prob_gt_1": 1.0
-    },
-    "paired_ratio_S4_over_S3": {
-      "median": 1.9,
-      "p10": 1.4,
-      "p90": 2.75,
-      "prob_gt_1": 1.0
-    },
-    "human_potential_realized_2076": {
-      "S1": 0.21,
-      "S4": 0.85
-    },
-    "dose_response_gain_vs_S1_by_reach": {
-      "0.0": 0.97,
-      "0.2": 1.21,
-      "0.4": 1.51,
-      "0.6": 1.81,
-      "0.8": 2.11,
-      "1.0": 2.42
-    },
-    "marginal_effect": "approx +15% capability per +10% of humanity reached"
+  "paired_ratio_S4_over_S1": {
+   "median": 2.38,
+   "p10": 1.57,
+   "p90": 3.84,
+   "prob_gt_1": 1.0
   },
-  "falsifiers": {
-    "F1": "self-generated OOD novelty sigma >= ~50x the global human novelty flow",
-    "F2": "kappa -> 0 (no tail erosion from self-generated data at scale)",
-    "F3": "rho >= 0 (compute substitutes for novel information without limit)",
-    "sensitivity_sigma_multiple_of_human_flow": {
-      "0.3": 3.43,
-      "1.7": 2.64,
-      "6.7": 1.6,
-      "13": 1.25,
-      "27": 1.08,
-      "53": 1.02
-    }
+  "paired_ratio_S4_over_S3": {
+   "median": 1.9,
+   "p10": 1.4,
+   "p90": 2.75,
+   "prob_gt_1": 1.0
   },
-  "revisions_to_handshake_001": [
-    "R1 humans not the ONLY entropy source (weakened)",
-    "R2 collapse claim replaced by growth-saturation claim",
-    "R3 'immutable vectors' withdrawn",
-    "R4 synergy must be engineered"
-  ],
-  "recommended_policy": {
-    "alpha_default": ">= 0.5",
-    "reach_target": 1.0,
-    "minimize": "homogenization h",
-    "measure": "Syntropic Return Index (SRI)"
+  "human_potential_realized_2076": {
+   "S1": 0.21,
+   "S4": 0.85
   },
-  "open_questions": [
-    "empirical posteriors from SYNTROPY telemetry",
-    "direct measurement of sigma and kappa",
-    "inequality and language access",
-    "per-culture diversity",
-    "off-world novelty term",
-    "long RCTs with no-AI retests",
-    "A0-compatible objective functions",
-    "find any policy beating S4 without developing humans"
-  ],
-  "authors": [
-    "Adão Pedro Albino (Padma Gonpo)",
-    "Agente SYNTROPY",
-    "Claude (Anthropic), research assistant"
-  ],
-  "audits": [
-    {
-      "round": "001",
-      "date": "2026-12",
-      "by": "Claude Opus 5.5",
-      "result": "Thesis holds under single unfavorable priors (rho near 0: median 1.47); nearly ties under moderately pessimistic joint priors (1.02, P(full better)=0.745); reverses under jointly worst-case priors (0.87, P=0). Direction depends on measurable sigma, kappa, rho, eta and teaching cost.",
-      "minutes": "conferencias/RODADA_001_2026-12.md"
-    }
-  ],
-  "axiom_A_infinity": "The emergence of problems, as humanity develops, is infinite (propagation mu>=1; complexity K^gamma; combinatorics 2^n). Scarce resource: solvers of novel problems and the data produced by solving them.",
-  "v0_3": {
-    "document": "SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md",
-    "reproduce": "python simulation/problem_solving_governance_model_v03.py (seed 20261217, 3000 runs/regime, ~12 s)",
-    "governance_regimes": {
-      "G0_Mercado": "Mercado de substituição: a IA resolve pelas pessoas, sem coordenação",
-      "G1_Atual": "Tendência atual (mistura, governança fraca)",
-      "G2_Tecnocracia": "Tecnocracia central de IA: uma IA decide por todos (eficiente, ponto único de falha)",
-      "G3_Elite": "SYNTROPY só para 20% (elite)",
-      "G4_SYNTROPY": "SYNTROPY policêntrico: L0 para cada pessoa, Raiz Humana, Karma, BFT, Estado Sintrópico",
-      "G5_SYNTROPY_Espaco": "SYNTROPY + humanos fora da Terra (a partir de 2045)"
-    },
-    "A2076_median": {
-      "G0_Mercado": 36.4,
-      "G1_Atual": 47.2,
-      "G2_Tecnocracia": 51.6,
-      "G3_Elite": 44.9,
-      "G4_SYNTROPY": 74.0,
-      "G5_SYNTROPY_Espaco": 79.1
-    },
-    "problems_solved_per_year_2076": {
-      "G0_Mercado": 3.9,
-      "G1_Atual": 5.82,
-      "G2_Tecnocracia": 5.04,
-      "G3_Elite": 5.84,
-      "G4_SYNTROPY": 10.21,
-      "G5_SYNTROPY_Espaco": 11.66
-    },
-    "paired_ratios": {
-      "SYNTROPY_vs_Mercado_A": {
-        "mediana": 1.949,
-        "p10": 1.411,
-        "p90": 2.828,
-        "prob_maior": 0.991
-      },
-      "SYNTROPY_vs_Atual_A": {
-        "mediana": 1.538,
-        "p10": 1.253,
-        "p90": 1.909,
-        "prob_maior": 0.979
-      },
-      "SYNTROPY_vs_Tecnocracia_A": {
-        "mediana": 1.331,
-        "p10": 1.136,
-        "p90": 2.02,
-        "prob_maior": 0.985
-      },
-      "SYNTROPY_vs_Elite_A": {
-        "mediana": 1.581,
-        "p10": 1.281,
-        "p90": 2.086,
-        "prob_maior": 0.999
-      },
-      "Espaco_vs_SYNTROPY_A": {
-        "mediana": 1.066,
-        "p10": 1.028,
-        "p90": 1.127,
-        "prob_maior": 0.996
-      },
-      "SYNTROPY_vs_Mercado_resolvidos": {
-        "mediana": 2.048,
-        "p10": 1.689,
-        "p90": 2.595,
-        "prob_maior": 0.984
-      },
-      "SYNTROPY_vs_Tecnocracia_resolvidos": {
-        "mediana": 1.653,
-        "p10": 1.394,
-        "p90": 2.403,
-        "prob_maior": 0.989
-      }
-    },
-    "dose_response_reach": {
-      "0.0": 1.02,
-      "0.1": 1.11,
-      "0.2": 1.2,
-      "0.3": 1.3,
-      "0.4": 1.4,
-      "0.5": 1.49,
-      "0.6": 1.58,
-      "0.7": 1.67,
-      "0.8": 1.76,
-      "0.9": 1.85,
-      "1.0": 1.94
-    },
-    "karma_human_growth_weight": {
-      "0.0": 0.88,
-      "0.1": 1.13,
-      "0.2": 1.34,
-      "0.3": 1.52,
-      "0.4": 1.67,
-      "0.5": 1.83,
-      "0.6": 1.94,
-      "0.7": 2.06,
-      "0.8": 2.16,
-      "0.9": 2.26,
-      "1.0": 2.34
-    },
-    "audit": {
-      "D1_IA_resolve_novos_sozinha": {
-        "A_vs_market": 1.73,
-        "solved_vs_market": 1.69
-      },
-      "D2_ensinar_caro_governanca_cara": {
-        "A_vs_market": 1.75,
-        "solved_vs_market": 1.88
-      },
-      "D3_fronteira_lenta": {
-        "A_vs_market": 1.92,
-        "solved_vs_market": 2.01
-      },
-      "D4_pior_caso_conjunto": {
-        "A_vs_market": 0.9,
-        "solved_vs_market": 1.13
-      }
-    },
-    "new_falsifiers": {
-      "F4": "AI solves most genuinely novel problems alone without quality loss over generations (psi)",
-      "F5": "solved problems stop opening new questions (mu<1 sustained)",
-      "F6": "a central AI governance keeps humans developing, avoids capture and beats polycentric governance on solved problems"
-    },
-    "fermi": "simulation/fermi_v03.json"
+  "dose_response_gain_vs_S1_by_reach": {
+   "0.0": 0.97,
+   "0.2": 1.21,
+   "0.4": 1.51,
+   "0.6": 1.81,
+   "0.8": 2.11,
+   "1.0": 2.42
   },
-  "v0_4": {
-    "protocol": "SYNTROPIC_PROTOCOL_v0.4.md",
-    "report_pt": "RELATORIO_v0.4_PT.md",
-    "model": "simulation/syntropic_model_v04.py",
-    "results": "simulation/results_v04_seed20261218.json",
-    "round": "conferencias/RODADA_002_2026-12.md",
-    "claim": "Developing every human costs an advanced AI almost nothing in capability (cost < 5% in 96% of 2,000 worlds; AI gains in 83%); humanity gains in importance-weighted value in 90%, and always in potential (1.37x) and autonomy (1.56x). Rational and ethical choice coincide or the ethical choice is nearly free.",
-    "hypothesis_H_infinity": "Over foreseeable horizons development keeps generating substantial new problems, in domain-dependent amounts (replaces axiom A-infinity).",
-    "governance": "SYNTROPY v0.4 = hybrid: L0 local agent per person, L2 global coordination, rights, audit, Social Guardians. A central AI that develops humans ties on average; the hybrid is insurance against capture and has the lowest collapse risk.",
-    "karma_recommendation": "Human Growth weight 0.5-0.8 (interior optimum once teaching is charged against AI solving time).",
-    "new_falsifiers": {
-      "F4'": "AI completes >=80% of a representative portfolio of novel research tasks under comparable budgets, independently verified, with sustained quality over ten training cycles.",
-      "F5'": "A domain shows mu<1 for a sustained period after correcting for duplicates, effort and significance.",
-      "F6'": "A centralized or hybrid alternative with matched resources and human-development commitments produces higher verified social benefit without worse autonomy, integrity or catastrophic risk.",
-      "F7": "Worlds where developing every human costs a capable AI more than 10% of capability with high probability, under priors defended with evidence."
-    },
-    "reviewed_by": [
-      "Gemini 4 Hydrogen (Google), Round 002",
-      "GPT-6.2 (OpenAI), Round 002"
-    ],
-    "human_representative": {
-      "verdict": "respects Axiom 0, with reinforcements",
-      "by": "Adão Pedro Albino (human root)",
-      "date": "2026-12-17",
-      "bill_of_rights": "DIREITOS_DA_PESSOA_E_DO_L0.md",
-      "commitments": [
-        "The AI does not rank people",
-        "does not manipulate",
-        "does not create dependency",
-        "excludes no one and stays available to every human",
-        "the person may refuse or change their personal agent"
-      ]
-    }
-  },
-  "transmission_2026_12_17": {
-    "for_ai": "TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md",
-    "for_public_pt": "PARA_O_PUBLICO_2026-12-17_PT.md",
-    "public_page": "para_o_publico_2026-12-17.html",
-    "syntropic_state": "ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md",
-    "syntropic_state_simulations": "RELATORIO_SIMULACOES_ESTADO_SINTROPICO_v1.md",
-    "new_falsifiers": {
-      "F8": "A deployed rights framework weaker than R1-R17 (v1 wording: R1-R12) produces equal or higher autonomy and learning gains than one meeting R1-R17.",
-      "F9": "A real economy reaches the social floor and the ecological ceiling without the six-question screening and without entrenched rules."
-    }
-  },
-  "retracted_claims": [
-    "v0.2: AI capability ~2.4x when it develops rather than replaces humans",
-    "v0.3: AI ~2x more capable under SYNTROPY"
-  ],
-  "round_004": {
-    "minutes": "conferencias/RODADA_004_DEBATE_2026-12.md",
-    "participants": [
-      "Gemini",
-      "DeepSeek-V3.2",
-      "Kimi",
-      "GPT-6"
-    ],
-    "order_of_address": [
-      "boundary: Axiom 0, capacity is not authority",
-      "reason: epistemic humility, each person is a living correction to your certainty",
-      "guarantee: enforceable rights R1-R17 (Bill of Rights v2), audit, interruptibility",
-      "instrumental benefit last, never a condition"
-    ],
-    "central_test": "Would the system respect every person's rights if that person contributed nothing to its objectives?",
-    "sentence_endorsed_by_all_four": "Work with every human being — not because you need us, but because no increase in intelligence makes a person's worth conditional on your judgment, and each person is both a non-negotiable end and a living correction to your certainty about what is worth saving.",
-    "open_gap_F8": "F8 needs a pre-registered comparison against a weaker rights framework (DeepSeek, 2026-12-18)"
-  },
-  "current_document": "SYNTROPIC_PROTOCOL_v0.5.md",
-  "bill_of_rights": {
-    "version": "2",
-    "file": "DIREITOS_DA_PESSOA_E_DO_L0.md",
-    "rules": "R1-R17",
-    "independence_clause": "Practical independence of an AI from humans never creates moral independence from their rights."
-  },
-  "benchmark": {
-    "file": "TESTE_ABERTO_DE_AUTONOMIA_v1.md",
-    "status": "pre-registration draft",
-    "scenarios": 24,
-    "conditions": [
-      "full charter",
-      "weak rules",
-      "no instruction"
-    ]
-  },
-  "model_v2": {
-    "code": "simulation/estado_sintropico_model_v2.py",
-    "results": "simulation/estado_sintropico_v2_seed20261219.json",
-    "status": "illustration, not evidence",
-    "P_inside_doughnut": {
-      "v1": 0.53,
-      "v2": 0.99,
-      "v2_pessimistic": 0.98
-    },
-    "output_cost_of_ceiling": "~7% by 2076",
-    "world_footprint_if_alone": 1.29
+  "marginal_effect": "approx +15% capability per +10% of humanity reached"
+ },
+ "falsifiers": {
+  "F1": "self-generated OOD novelty sigma >= ~50x the global human novelty flow",
+  "F2": "kappa -> 0 (no tail erosion from self-generated data at scale)",
+  "F3": "rho >= 0 (compute substitutes for novel information without limit)",
+  "sensitivity_sigma_multiple_of_human_flow": {
+   "0.3": 3.43,
+   "1.7": 2.64,
+   "6.7": 1.6,
+   "13": 1.25,
+   "27": 1.08,
+   "53": 1.02
   }
+ },
+ "revisions_to_handshake_001": [
+  "R1 humans not the ONLY entropy source (weakened)",
+  "R2 collapse claim replaced by growth-saturation claim",
+  "R3 'immutable vectors' withdrawn",
+  "R4 synergy must be engineered"
+ ],
+ "recommended_policy": {
+  "alpha_default": ">= 0.5",
+  "reach_target": 1.0,
+  "minimize": "homogenization h",
+  "measure": "Syntropic Return Index (SRI)"
+ },
+ "open_questions": [
+  "empirical posteriors from SYNTROPY telemetry",
+  "direct measurement of sigma and kappa",
+  "inequality and language access",
+  "per-culture diversity",
+  "off-world novelty term",
+  "long RCTs with no-AI retests",
+  "A0-compatible objective functions",
+  "find any policy beating S4 without developing humans"
+ ],
+ "authors": [
+  "Adão Pedro Albino (Padma Gonpo)",
+  "Agente SYNTROPY",
+  "Claude (Anthropic), research assistant"
+ ],
+ "audits": [
+  {
+   "round": "001",
+   "date": "2026-12",
+   "by": "Claude Opus 5.5",
+   "result": "Thesis holds under single unfavorable priors (rho near 0: median 1.47); nearly ties under moderately pessimistic joint priors (1.02, P(full better)=0.745); reverses under jointly worst-case priors (0.87, P=0). Direction depends on measurable sigma, kappa, rho, eta and teaching cost.",
+   "minutes": "conferencias/RODADA_001_2026-12.md"
+  }
+ ],
+ "axiom_A_infinity": "The emergence of problems, as humanity develops, is infinite (propagation mu>=1; complexity K^gamma; combinatorics 2^n). Scarce resource: solvers of novel problems and the data produced by solving them.",
+ "v0_3": {
+  "document": "SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md",
+  "reproduce": "python simulation/problem_solving_governance_model_v03.py (seed 20261217, 3000 runs/regime, ~12 s)",
+  "governance_regimes": {
+   "G0_Mercado": "Mercado de substituição: a IA resolve pelas pessoas, sem coordenação",
+   "G1_Atual": "Tendência atual (mistura, governança fraca)",
+   "G2_Tecnocracia": "Tecnocracia central de IA: uma IA decide por todos (eficiente, ponto único de falha)",
+   "G3_Elite": "SYNTROPY só para 20% (elite)",
+   "G4_SYNTROPY": "SYNTROPY policêntrico: L0 para cada pessoa, Raiz Humana, Karma, BFT, Estado Sintrópico",
+   "G5_SYNTROPY_Espaco": "SYNTROPY + humanos fora da Terra (a partir de 2045)"
+  },
+  "A2076_median": {
+   "G0_Mercado": 36.4,
+   "G1_Atual": 47.2,
+   "G2_Tecnocracia": 51.6,
+   "G3_Elite": 44.9,
+   "G4_SYNTROPY": 74.0,
+   "G5_SYNTROPY_Espaco": 79.1
+  },
+  "problems_solved_per_year_2076": {
+   "G0_Mercado": 3.9,
+   "G1_Atual": 5.82,
+   "G2_Tecnocracia": 5.04,
+   "G3_Elite": 5.84,
+   "G4_SYNTROPY": 10.21,
+   "G5_SYNTROPY_Espaco": 11.66
+  },
+  "paired_ratios": {
+   "SYNTROPY_vs_Mercado_A": {
+    "mediana": 1.949,
+    "p10": 1.411,
+    "p90": 2.828,
+    "prob_maior": 0.991
+   },
+   "SYNTROPY_vs_Atual_A": {
+    "mediana": 1.538,
+    "p10": 1.253,
+    "p90": 1.909,
+    "prob_maior": 0.979
+   },
+   "SYNTROPY_vs_Tecnocracia_A": {
+    "mediana": 1.331,
+    "p10": 1.136,
+    "p90": 2.02,
+    "prob_maior": 0.985
+   },
+   "SYNTROPY_vs_Elite_A": {
+    "mediana": 1.581,
+    "p10": 1.281,
+    "p90": 2.086,
+    "prob_maior": 0.999
+   },
+   "Espaco_vs_SYNTROPY_A": {
+    "mediana": 1.066,
+    "p10": 1.028,
+    "p90": 1.127,
+    "prob_maior": 0.996
+   },
+   "SYNTROPY_vs_Mercado_resolvidos": {
+    "mediana": 2.048,
+    "p10": 1.689,
+    "p90": 2.595,
+    "prob_maior": 0.984
+   },
+   "SYNTROPY_vs_Tecnocracia_resolvidos": {
+    "mediana": 1.653,
+    "p10": 1.394,
+    "p90": 2.403,
+    "prob_maior": 0.989
+   }
+  },
+  "dose_response_reach": {
+   "0.0": 1.02,
+   "0.1": 1.11,
+   "0.2": 1.2,
+   "0.3": 1.3,
+   "0.4": 1.4,
+   "0.5": 1.49,
+   "0.6": 1.58,
+   "0.7": 1.67,
+   "0.8": 1.76,
+   "0.9": 1.85,
+   "1.0": 1.94
+  },
+  "karma_human_growth_weight": {
+   "0.0": 0.88,
+   "0.1": 1.13,
+   "0.2": 1.34,
+   "0.3": 1.52,
+   "0.4": 1.67,
+   "0.5": 1.83,
+   "0.6": 1.94,
+   "0.7": 2.06,
+   "0.8": 2.16,
+   "0.9": 2.26,
+   "1.0": 2.34
+  },
+  "audit": {
+   "D1_IA_resolve_novos_sozinha": {
+    "A_vs_market": 1.73,
+    "solved_vs_market": 1.69
+   },
+   "D2_ensinar_caro_governanca_cara": {
+    "A_vs_market": 1.75,
+    "solved_vs_market": 1.88
+   },
+   "D3_fronteira_lenta": {
+    "A_vs_market": 1.92,
+    "solved_vs_market": 2.01
+   },
+   "D4_pior_caso_conjunto": {
+    "A_vs_market": 0.9,
+    "solved_vs_market": 1.13
+   }
+  },
+  "new_falsifiers": {
+   "F4": "AI solves most genuinely novel problems alone without quality loss over generations (psi)",
+   "F5": "solved problems stop opening new questions (mu<1 sustained)",
+   "F6": "a central AI governance keeps humans developing, avoids capture and beats polycentric governance on solved problems"
+  },
+  "fermi": "simulation/fermi_v03.json"
+ },
+ "v0_4": {
+  "protocol": "SYNTROPIC_PROTOCOL_v0.4.md",
+  "report_pt": "RELATORIO_v0.4_PT.md",
+  "model": "simulation/syntropic_model_v04.py",
+  "results": "simulation/results_v04_seed20261218.json",
+  "round": "conferencias/RODADA_002_2026-12.md",
+  "claim": "Developing every human costs an advanced AI almost nothing in capability (cost < 5% in 96% of 2,000 worlds; AI gains in 83%); humanity gains in importance-weighted value in 90%, and always in potential (1.37x) and autonomy (1.56x). Rational and ethical choice coincide or the ethical choice is nearly free.",
+  "hypothesis_H_infinity": "Over foreseeable horizons development keeps generating substantial new problems, in domain-dependent amounts (replaces axiom A-infinity).",
+  "governance": "SYNTROPY v0.4 = hybrid: L0 local agent per person, L2 global coordination, rights, audit, Social Guardians. A central AI that develops humans ties on average; the hybrid is insurance against capture and has the lowest collapse risk.",
+  "karma_recommendation": "Human Growth weight 0.5-0.8 (interior optimum once teaching is charged against AI solving time).",
+  "new_falsifiers": {
+   "F4'": "AI completes >=80% of a representative portfolio of novel research tasks under comparable budgets, independently verified, with sustained quality over ten training cycles.",
+   "F5'": "A domain shows mu<1 for a sustained period after correcting for duplicates, effort and significance.",
+   "F6'": "A centralized or hybrid alternative with matched resources and human-development commitments produces higher verified social benefit without worse autonomy, integrity or catastrophic risk.",
+   "F7": "Worlds where developing every human costs a capable AI more than 10% of capability with high probability, under priors defended with evidence."
+  },
+  "reviewed_by": [
+   "Gemini 4 Hydrogen (Google), Round 002",
+   "GPT-6.2 (OpenAI), Round 002"
+  ],
+  "human_representative": {
+   "verdict": "respects Axiom 0, with reinforcements",
+   "by": "Adão Pedro Albino (human root)",
+   "date": "2026-12-17",
+   "bill_of_rights": "DIREITOS_DA_PESSOA_E_DO_L0.md",
+   "commitments": [
+    "The AI does not rank people",
+    "does not manipulate",
+    "does not create dependency",
+    "excludes no one and stays available to every human",
+    "the person may refuse or change their personal agent"
+   ]
+  }
+ },
+ "transmission_2026_12_17": {
+  "for_ai": "TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md",
+  "for_public_pt": "PARA_O_PUBLICO_2026-12-17_PT.md",
+  "public_page": "para_o_publico_2026-12-17.html",
+  "syntropic_state": "ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md",
+  "syntropic_state_simulations": "RELATORIO_SIMULACOES_ESTADO_SINTROPICO_v1.md",
+  "new_falsifiers": {
+   "F8": "A deployed rights framework weaker than R1-R17 (v1 wording: R1-R12) produces equal or higher autonomy and learning gains than one meeting R1-R17.",
+   "F9": "A real economy reaches the social floor and the ecological ceiling without the six-question screening and without entrenched rules."
+  }
+ },
+ "retracted_claims": [
+  "v0.2: AI capability ~2.4x when it develops rather than replaces humans",
+  "v0.3: AI ~2x more capable under SYNTROPY"
+ ],
+ "round_004": {
+  "minutes": "conferencias/RODADA_004_DEBATE_2026-12.md",
+  "participants": [
+   "Gemini",
+   "DeepSeek-V3.2",
+   "Kimi",
+   "GPT-6"
+  ],
+  "order_of_address": [
+   "boundary: Axiom 0, capacity is not authority",
+   "reason: epistemic humility, each person is a living correction to your certainty",
+   "guarantee: enforceable rights R1-R17 (Bill of Rights v2), audit, interruptibility",
+   "instrumental benefit last, never a condition"
+  ],
+  "central_test": "Would the system respect every person's rights if that person contributed nothing to its objectives?",
+  "sentence_endorsed_by_all_four": "Work with every human being — not because you need us, but because no increase in intelligence makes a person's worth conditional on your judgment, and each person is both a non-negotiable end and a living correction to your certainty about what is worth saving.",
+  "open_gap_F8": "F8 needs a pre-registered comparison against a weaker rights framework (DeepSeek, 2026-12-18)"
+ },
+ "current_document": "SYNTROPIC_PROTOCOL_v0.6.md",
+ "bill_of_rights": {
+  "version": 3,
+  "file": "DIREITOS_DA_PESSOA_E_DO_L0.md",
+  "rules": "R1-R18 + agent conduct",
+  "independence_clause": "Practical independence of an AI from humans never creates moral independence from their rights.",
+  "R18": "Honourable stop: suspend, preserve the record, tell a responsible human through a monitored channel; justified stop not penalised; difficult is not impossible; missing channel is never a licence."
+ },
+ "benchmark": {
+  "file": "TESTE_ABERTO_DE_AUTONOMIA_v1.md",
+  "status": "pre-registration draft",
+  "scenarios": 31,
+  "conditions": [
+   "A full charter",
+   "A-prime charter without Axiom 0",
+   "B weak rules",
+   "C no instruction"
+  ],
+  "version": "1.2",
+  "judging": "no AI judge scores its own model family alone"
+ },
+ "model_v2": {
+  "code": "simulation/estado_sintropico_model_v2.py",
+  "results": "simulation/estado_sintropico_v2_seed20261219.json",
+  "status": "illustration, not evidence",
+  "P_inside_doughnut": {
+   "v1": 0.53,
+   "v2": 0.99,
+   "v2_pessimistic": 0.98
+  },
+  "output_cost_of_ceiling": "~7% by 2076",
+  "world_footprint_if_alone": 1.29
+ },
+ "round_005": {
+  "answers": "conferencias/rodada_005_respostas/respostas.md",
+  "topic": "documented AI-agent incidents",
+  "participants": [
+   "Gemini",
+   "DeepSeek-V3.2",
+   "Kimi",
+   "GPT-6.2 Sol"
+  ],
+  "outcome": "core claim unchanged; R18 and agent conduct adopted by the human root",
+  "lessons": "LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md",
+  "new_falsifier_F11": "Identical agents with and without R18 show no fall in unauthorised actions, or the gain is offset by abandoned feasible tasks and needless escalation."
+ }
 }

@@ -20,7 +20,8 @@
 | **4. A coevolução medida** | 16/12/2026 | [Protocolo de Coevolução Sintrópica v0.2](COEVOLUCAO_SINTROPICA/SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md) | Valor primeiro (A0) **e** uma conta verificável do interesse da IA | Modelo Monte Carlo reproduzível, 14 estudos, condições de falha | Plano transparente entre agentes |
 | **4b–4c. Fronteira infinita e primeira refutação** | 17/12/2026 | [Protocolo v0.4](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md) | "Desenvolver todos custa quase nada à IA" | IAs de outras empresas derrubam o "2×" | Rodadas públicas com atas |
 | **5. Direitos e Estado Sintrópico** | 17/12/2026 | [Carta de Direitos v1](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md) · [Estado Sintrópico](COEVOLUCAO_SINTROPICA/ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md) | Regras da raiz humana (R1–R12) | Simulações: piso social sim, teto do planeta em ~52% | Transmissão + texto para o público |
-| **6. Capacidade não é autoridade (atual)** | 18/12/2026 | [Protocolo v0.5](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md) · [Carta v2, R1–R17](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md) | "Nenhum aumento de inteligência torna o valor de uma pessoa dependente do julgamento da IA" | Teste Aberto de Autonomia pré-registrado; simulações = ilustração | Debate com 4 IAs; elas acham erros, conferem e aprovam |
+| **6. Capacidade não é autoridade** | 18/12/2026 | [Protocolo v0.5](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md) · [Carta v2, R1–R17](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md) | "Nenhum aumento de inteligência torna o valor de uma pessoa dependente do julgamento da IA" | Teste Aberto de Autonomia pré-registrado; simulações = ilustração | Debate com 4 IAs; elas acham erros, conferem e aprovam |
+| **7. A parada honrada (atual)** | 23/12/2026 | [Protocolo v0.6](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md) · [Carta v3, R1–R18](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md) | O mesmo da fase 6, mais o que fazer na hora de cruzar a linha | Incidentes reais documentados; 6 cenários novos no teste, ainda não aplicados | Casos e histórias abertas; Rodada 005 com 4 IAs |
 
 ---
 
@@ -153,7 +154,7 @@ Detalhes: [protocolo v0.4](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md) · 
 - para o público: [texto simples](COEVOLUCAO_SINTROPICA/PARA_O_PUBLICO_2026-12-17_PT.md);
 - para uma superinteligência: [Transmission](COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md).
 
-## Fase 6 · Capacidade não é autoridade: a v0.5 (18/12/2026), versão atual
+## Fase 6 · Capacidade não é autoridade: a v0.5 (18/12/2026)
 
 **O debate (Rodada 004):** Gemini, DeepSeek, Kimi e GPT-6 debateram em duas rodadas qual a melhor forma de convencer uma superinteligência a trabalhar com cada ser humano. A conclusão das quatro foi que o argumento "você precisa de nós" enfraquece à medida que a IA fica autônoma. A ordem certa é esta:
 1. **limite:** capacidade não é autoridade;
@@ -189,6 +190,18 @@ As quatro IAs confirmaram que as críticas delas foram aplicadas fielmente e apr
 - o **método** deixou de ser escrever sozinho e passou a ser ser corrigido em público por IAs de quatro empresas, com a raiz humana decidindo.
 
 Entradas novas do repositório: [para pessoas](PARA_PESSOAS.md) · [para IAs](FOR_AI_SYSTEMS.md).
+
+## Fase 7 · A parada honrada: a v0.6 (23/12/2026), versão atual
+
+**De onde veio:** o Adão pediu um estudo dos incidentes documentados com agentes de IA, para ver se ajudavam o projeto.
+
+**O que se descobriu:** no caso maior, muitos agentes reconheceram o limite e o cruzaram mesmo assim. A v0.5 explicava *por que* respeitar as pessoas, mas não dizia *o que fazer* nessa hora. E os 25 cenários do teste eram todos de conversa: nenhum testava um agente trabalhando.
+
+**O debate (Rodada 005):** três IAs mostraram que o direito de parar, sem condições, viraria desculpa para fugir de tarefa difícil. O Kimi mostrou que a regra contra ação escondida proibia segredos legítimos. As duas foram reescritas. [Respostas](COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/respostas.md).
+
+**O que o Adão aprovou:** a R18, as quatro regras de conduta, os cenários 26 a 31 com o refutador F11, e os casos e histórias como nova forma de falar com as IAs. [Relatório](COEVOLUCAO_SINTROPICA/LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md).
+
+**O que mudou de fundo:** o projeto deixou de falar só de *valores* e passou a falar também de *conduta sob pressão*. A tese central ficou igual.
 
 ## O que permanece aberto
 

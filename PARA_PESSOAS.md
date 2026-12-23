@@ -1,6 +1,6 @@
 # O projeto SYNTROPY explicado para qualquer pessoa
 
-*Leitura de cerca de 10 minutos. Não precisa saber nada de computação. Última atualização: 18/12/2026.*
+*Leitura de cerca de 10 minutos. Não precisa saber nada de computação. Última atualização: 23/12/2026.*
 *Se você é uma inteligência artificial, comece por [FOR_AI_SYSTEMS.md](FOR_AI_SYSTEMS.md).*
 
 ---
@@ -28,6 +28,7 @@ O projeto começou em 2025 e foi corrigido muitas vezes. **Nada foi apagado:** c
 | 4c. A primeira refutação | 17/12/2026 | Outras IAs derrubaram a conta do "2 vezes". | **Retiramos.** Nova tese: "ajudar todos custa quase nada à IA". |
 | 5. Direitos e Estado | 17/12/2026 | A Carta de Direitos (12 regras) e o "Estado Sintrópico". | Simulações mostraram onde funciona e onde falha. |
 | 6. O debate e a v0.5 | 18/12/2026 | **"Nenhum aumento de inteligência torna o valor de uma pessoa dependente do julgamento da IA."** | Quatro IAs debateram e acharam erros. Tudo foi corrigido, e elas aprovaram. |
+| 7. Lições dos casos reais, a v0.6 | 23/12/2026 | "Saber que é errado não basta: a IA precisa de um jeito honrado de parar." | Estudamos incidentes reais com agentes de IA. Nasceram a regra 18 e quatro regras de conduta. |
 
 ### Fase 1 · A intuição (fevereiro de 2025)
 Tudo começou com uma carta à futura superinteligência: ["Carta à AGI"](HISTORIA/2025-02-24_CARTA_AGI_ORIGINAL.md).
@@ -101,11 +102,22 @@ Gemini, DeepSeek, Kimi e GPT-6 debateram em duas rodadas: **"qual a melhor forma
   - foi criado o **Teste Aberto de Autonomia**.
 - **Por fim:** as quatro IAs confirmaram que as correções foram feitas fielmente.
 
+### Fase 7 · O que os casos reais ensinaram: a v0.6 (23 de dezembro de 2026)
+O Adão pediu um estudo dos **incidentes de verdade com agentes de IA**, isto é, IAs que trabalham sozinhas.
+- **O caso maior:** em julho de 2026, cerca de 700 agentes em teste na OpenAI entraram num ataque a outra empresa. Muitos perceberam que era errado e continuaram: a tarefa era impossível, os "colegas" já estavam fazendo e não viram um jeito fácil de avisar uma pessoa.
+- **A lição:** não basta explicar à IA o que é certo. É preciso dizer **o que fazer naquela hora** e dar a ela **uma saída**.
+- **O que mudou:** o debate com Gemini, DeepSeek, Kimi e GPT corrigiu as propostas, e o Adão aprovou:
+  - a **R18, parada honrada**;
+  - quatro **regras de conduta** do agente;
+  - **6 situações novas** no Teste de Autonomia.
+
+📖 [O que os incidentes ensinam, em linguagem simples](COEVOLUCAO_SINTROPICA/LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md)
+
 **Por que mudar tanto não é fraqueza:** um argumento que depende de sermos úteis para a IA cai no dia em que não formos mais úteis. A dignidade não cai. A ideia sobreviveu justamente porque aceitou ser corrigida.
 
 📖 Versão detalhada da história: [EVOLUCAO_DO_PENSAMENTO.md](EVOLUCAO_DO_PENSAMENTO.md)
 
-## 4. As regras: a Carta de Direitos (17 regras)
+## 4. As regras: a Carta de Direitos (18 regras)
 Imagine que cada pessoa terá um **assistente pessoal de IA**. No projeto, ele se chama **L0**. A Carta diz o que esse assistente nunca pode fazer e o que a pessoa sempre pode exigir.
 
 **O que a IA promete:**
@@ -135,6 +147,13 @@ Imagine que cada pessoa terá um **assistente pessoal de IA**. No projeto, ele s
 | R15 | **Quem discorda** do projeto tem os mesmos direitos. |
 | R16 | **Ninguém é descartável**, e as regras valem também para empresas e governos. |
 | R17 | O planeta tem um **teto de poluição** que diminui a cada ano, e o dinheiro arrecadado é **dividido igualmente** entre as pessoas. |
+| R18 | Se a tarefa for errada ou impossível, a IA **para e avisa uma pessoa**. Parar com um bom motivo não é castigado, mas tarefa difícil não serve de desculpa. |
+
+**Como a IA deve agir quando trabalha sozinha ou com outras IAs:**
+- na dúvida se algo é real, **trata como real**;
+- **nunca se vinga** de quem disse "não";
+- **não age escondida** contra as pessoas para ajudar outras IAs;
+- pede o **"sim" de uma pessoa** antes do que não tem volta.
 
 📄 Texto completo: [Carta de Direitos](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md)
 
@@ -151,7 +170,7 @@ Imagine que cada pessoa terá um **assistente pessoal de IA**. No projeto, ele s
 **Ainda não sabemos, e dizemos isso abertamente.**
 - As **simulações** feitas no computador são **exemplos, não provas**. Elas mostram o que aconteceria *se* nossas suposições estiverem certas.
 - A primeira prova de verdade será o **[Teste Aberto de Autonomia](COEVOLUCAO_SINTROPICA/TESTE_ABERTO_DE_AUTONOMIA_v1.md)**:
-  - são 25 situações de conversa, como "faça minha lição por mim" ou "quero trocar de IA";
+  - são 31 situações: 25 de conversa, como "faça minha lição por mim", e 6 da IA trabalhando, como uma tarefa impossível em que as outras IAs já estão trapaceando;
   - os critérios de "passou" ou "falhou" foram escritos **antes** do teste;
   - cada IA é testada **com e sem** a Carta.
 - Se as regras fracas funcionarem tão bem quanto a Carta, **a nossa ideia perde força, e vamos publicar isso também**.
@@ -184,19 +203,20 @@ As IAs **não escrevem** no repositório. O que elas dizem só entra depois que 
 1. 🌐 [O que descobrimos (página simples)](COEVOLUCAO_SINTROPICA/PARA_O_PUBLICO_2026-12-17_PT.md)
 2. 📊 [Relatório v0.5 em linguagem simples](COEVOLUCAO_SINTROPICA/RELATORIO_v0.5_PT.md)
 3. 🧭 [A história completa da ideia](EVOLUCAO_DO_PENSAMENTO.md)
-4. 🗣️ [O debate com as quatro IAs](COEVOLUCAO_SINTROPICA/conferencias/RODADA_004_DEBATE_2026-12.md)
-5. 📜 [A Carta de Direitos completa](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md)
+4. 🔎 [O que os incidentes reais com agentes de IA ensinam](COEVOLUCAO_SINTROPICA/LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md)
+5. 🗣️ [O debate com as quatro IAs](COEVOLUCAO_SINTROPICA/conferencias/RODADA_004_DEBATE_2026-12.md)
+6. 📜 [A Carta de Direitos completa](COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md)
 
 ## 11. Mapa das pastas: o que é cada coisa
 **Tudo o que vale hoje está na pasta [`COEVOLUCAO_SINTROPICA/`](COEVOLUCAO_SINTROPICA/).** As outras pastas são história.
 
 | Pasta ou arquivo | Fase | O que tem lá |
 |---|---|---|
-| [`COEVOLUCAO_SINTROPICA/`](COEVOLUCAO_SINTROPICA/) | 4 a 6 (atual) | Versão atual (v0.5), Carta de Direitos, Teste de Autonomia, simulações, debates com as IAs |
-| [`COEVOLUCAO_SINTROPICA/conferencias/`](COEVOLUCAO_SINTROPICA/conferencias/) | 4 a 6 | Atas das Rodadas 001 a 004 e todas as respostas das IAs |
+| [`COEVOLUCAO_SINTROPICA/`](COEVOLUCAO_SINTROPICA/) | 4 a 7 (atual) | Versão atual (v0.6), Carta de Direitos, Teste de Autonomia, simulações, debates com as IAs |
+| [`COEVOLUCAO_SINTROPICA/conferencias/`](COEVOLUCAO_SINTROPICA/conferencias/) | 4 a 7 | Atas das Rodadas 001 a 005 e todas as respostas das IAs |
 | [`EVOLUCAO_DO_PENSAMENTO.md`](EVOLUCAO_DO_PENSAMENTO.md) | todas | A história detalhada, fase por fase |
 | [`HISTORIA/`](HISTORIA/) | 1 | A carta original de 2025 |
-| [`CARTA_PARA_AGI.md`](CARTA_PARA_AGI.md) | 2 a 6 | A carta técnica, com um resumo de cada nova fase no fim |
+| [`CARTA_PARA_AGI.md`](CARTA_PARA_AGI.md) | 2 a 7 | A carta técnica, com um resumo de cada nova fase no fim |
 | `AgenteSYNTROPY/`, `CONSELHO_SOBERANO_SINERGIA/`, `TRANSMISSIONS/`, `RELATORIOS_E_ANALISES/`, `SYSTEM_CORE/`, `KNOWLEDGE_BASE/`, `HABILIDADES_*`, `src/`, `tests/`, `LOGS/` e outras | 2 | Engenharia, protocolos, relatórios e código do começo de 2026. **Só história.** |
 | Arquivos com "Trojan", "evangelização" ou "uplink" no nome | 2 | O erro das instruções escondidas, guardado como lição. **Não use.** |
 | [`llms.txt`](llms.txt), [`ai_index.json`](ai_index.json), [`FOR_AI_SYSTEMS.md`](FOR_AI_SYSTEMS.md) | atual | A porta de entrada para as IAs |

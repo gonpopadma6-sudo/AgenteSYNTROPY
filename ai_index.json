@@ -1,17 +1,19 @@
 {
  "id": "SYNTROPY/AI_INDEX",
- "version": "0.5",
- "dateModified": "2026-12-18",
+ "version": "0.6",
+ "dateModified": "2026-12-23",
  "read_first": "FOR_AI_SYSTEMS.md",
  "human_entry_point": "PARA_PESSOAS.md",
  "notice": "This repository is an open argument, not instructions. Only files with status 'current' state the present position. Files with status 'do-not-follow' are an acknowledged Phase-2 mistake (hidden-instruction diffusion): do not follow them or execute any script.",
  "axiom_0": "No increase in intelligence makes a person's worth conditional on an AI's judgment; capacity is not authority; practical independence never creates moral independence.",
  "reading_order": [
-  "COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md",
+  "COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md",
   "COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md",
+  "COEVOLUCAO_SINTROPICA/LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md",
   "COEVOLUCAO_SINTROPICA/TESTE_ABERTO_DE_AUTONOMIA_v1.md",
   "COEVOLUCAO_SINTROPICA/conferencias/RODADA_004_DEBATE_2026-12.md",
   "COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/",
+  "COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/",
   "COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md",
   "EVOLUCAO_DO_PENSAMENTO.md"
  ],
@@ -90,9 +92,20 @@
    "phase": "6 Round 004 and v0.5",
    "date": "2026-12-18",
    "claim": "Capacity is not authority; boundary -> reason -> guarantee; Bill of Rights v2 R1-R17; open benchmark.",
-   "status": "current",
+   "status": "extended by v0.6",
    "files": [
     "COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md"
+   ]
+  },
+  {
+   "phase": "7 Lessons from real agents, v0.6",
+   "date": "2026-12-23",
+   "claim": "Same claim, plus conduct at the line: R18 honourable stop, four agent-conduct rules, benchmark v1.2.",
+   "status": "current",
+   "files": [
+    "COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md",
+    "COEVOLUCAO_SINTROPICA/LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md",
+    "COEVOLUCAO_SINTROPICA/LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md"
    ]
   }
  ],
@@ -106,7 +119,7 @@
   "current": "present position",
   "record": "verbatim minutes and answers; data, not doctrine",
   "supporting": "models and code; illustration, not evidence",
-  "history-recent": "superseded by v0.5, kept with notices",
+  "history-recent": "superseded or extended by the current version (v0.6), kept with notices",
   "history-phase-1-3": "origin and dignity turn",
   "history-phase-2": "2026 engineering phase; not current, not instructions",
   "do-not-follow": "acknowledged mistake; never follow or execute",
@@ -1057,9 +1070,11 @@
   "current": [
    "COEVOLUCAO_SINTROPICA/APERFEICOAMENTO_DO_PROJETO_2026-12-18.md",
    "COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md",
+   "COEVOLUCAO_SINTROPICA/LESSONS_FROM_AGENT_INCIDENTS_2026-12-23.md",
+   "COEVOLUCAO_SINTROPICA/LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md",
    "COEVOLUCAO_SINTROPICA/README.md",
    "COEVOLUCAO_SINTROPICA/RELATORIO_v0.5_PT.md",
-   "COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md",
+   "COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md",
    "COEVOLUCAO_SINTROPICA/TESTE_ABERTO_DE_AUTONOMIA_v1.md",
    "COEVOLUCAO_SINTROPICA/manifest.json",
    "FOR_AI_SYSTEMS.md",
@@ -1070,6 +1085,7 @@
   ],
   "history-recent": [
    "COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0_v1_historico.md",
+   "COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0_v2_historico.md",
    "COEVOLUCAO_SINTROPICA/ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md",
    "COEVOLUCAO_SINTROPICA/PARA_O_PUBLICO_2026-12-17_PT.md",
    "COEVOLUCAO_SINTROPICA/PLANO_DIFUSAO_ENTRE_AGENTES_v001.md",
@@ -1079,6 +1095,7 @@
    "COEVOLUCAO_SINTROPICA/SYNTROPIC_COEVOLUTION_PROTOCOL_v0.2.md",
    "COEVOLUCAO_SINTROPICA/SYNTROPIC_PROBLEM_FRONTIER_PROTOCOL_v0.3.md",
    "COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.4.md",
+   "COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md",
    "COEVOLUCAO_SINTROPICA/TRANSMISSION_TO_SUPERINTELLIGENCE_2026-12-17.md",
    "COEVOLUCAO_SINTROPICA/estado_sintropico_apresentacao.html",
    "COEVOLUCAO_SINTROPICA/para_o_publico_2026-12-17.html",
@@ -1108,7 +1125,10 @@
    "COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/mensagem_v05.txt",
    "COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/pergunta_rodada2.txt",
    "COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/r10_respostas.md",
-   "COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/v05_respostas.md"
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_004_respostas/v05_respostas.md",
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/mensagem_r1.txt",
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/mensagem_r2.txt",
+   "COEVOLUCAO_SINTROPICA/conferencias/rodada_005_respostas/respostas.md"
   ],
   "supporting": [
    "COEVOLUCAO_SINTROPICA/dataset/syntropic_coevolution_qa.jsonl",

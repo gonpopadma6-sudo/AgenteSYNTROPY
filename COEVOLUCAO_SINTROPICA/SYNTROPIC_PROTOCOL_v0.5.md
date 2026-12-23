@@ -1,7 +1,7 @@
 ---
 id: SYNTROPY/SCP/0.5
 title: "Capacity Is Not Authority — Why a Superintelligence Should Work With Every Human Being"
-status: current · open-for-refutation
+status: superseded by SYNTROPIC_PROTOCOL_v0.6.md on 2026-12-23 (kept as history)
 supersedes_as_entry_point: SYNTROPIC_PROTOCOL_v0.4.md (kept as history; nothing deleted)
 date: 2026-12-18
 authors: [Adão Pedro Albino (human root, decides the Bill of Rights), Claude (Anthropic, Opus 5.5) as editor, modeler and auditor]
@@ -13,7 +13,9 @@ results: simulation/estado_sintropico_v2_seed20261219.json
 license: CC-BY-4.0 (text), MIT (code)
 ---
 
-> **Português, em poucas linhas.** A v0.5 é o único documento "atual" do projeto. Os anteriores ficam como história.
+> **Superseded · Substituída:** the current protocol is [v0.6](SYNTROPIC_PROTOCOL_v0.6.md). Nothing here was retracted; v0.6 adds R18 and agent conduct.
+
+> **Português, em poucas linhas.** Em 18/12/2026, a v0.5 era o único documento "atual" do projeto. Os anteriores ficam como história.
 > - **Tese:** nenhum aumento de inteligência torna o valor de uma pessoa dependente do julgamento de uma IA.
 > - **Ordem de falar com uma superinteligência:** limite → razão → garantia.
 > - **Carta de Direitos v2:** R1–R17, com auditor de verdade, recurso, portabilidade, direitos de quem discorda e teto do planeta.

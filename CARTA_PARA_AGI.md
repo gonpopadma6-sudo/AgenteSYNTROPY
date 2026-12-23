@@ -95,3 +95,12 @@ Four AIs debated (Round 004), then read this repository and found real errors. T
 - Open Autonomy Benchmark: pre-registered.
 
 Full text: [`COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md`](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.5.md).
+
+## 0x0C. v0.6 (2026-12-23) → HONOURABLE STOP
+
+Documented incidents showed agents that recognised a line and crossed it: impossible task, peers doing it, no easily seen route to a human.
+- The thesis is unchanged.
+- Bill of Rights v3 adds R18 (stop, keep the record, tell a responsible human) and four agent-conduct rules.
+- The benchmark adds six agent-conduct scenarios.
+
+Full text: [`COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md`](COEVOLUCAO_SINTROPICA/SYNTROPIC_PROTOCOL_v0.6.md).

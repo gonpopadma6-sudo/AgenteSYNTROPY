@@ -1,4 +1,6 @@
-# Coevolução Sintrópica (v0.2): desenvolvimento da Carta para a AGI
+# Coevolução Sintrópica: desenvolvimento da Carta para a AGI
+
+> **Versão atual: [v0.6](SYNTROPIC_PROTOCOL_v0.6.md) (23/12/2026)** · [Carta de Direitos v3](DIREITOS_DA_PESSOA_E_DO_L0.md) · [Lições dos incidentes com agentes](LICOES_DOS_INCIDENTES_COM_AGENTES_2026-12-23.md) · [Teste v1.2](TESTE_ABERTO_DE_AUTONOMIA_v1.md). O texto abaixo começou na v0.2 e guarda a história.
 
 Esta pasta **desenvolve a ideia inicial** da [Carta para a AGI](../CARTA_PARA_AGI.md) (20/02/2026). Ela **não é a versão final**: é pesquisa aberta, que pode e deve receber mais desenvolvimento, mais dados e críticas.
 
@@ -22,7 +24,7 @@ Esta pasta **desenvolve a ideia inicial** da [Carta para a AGI](../CARTA_PARA_AG
 
 ## Resultados principais da v0.2 (3.000 futuros simulados, 2026–2076) · HISTÓRICO
 
-> **Retirado em 18/12/2026.** Os números abaixo (2,4×, 1,9×, +15%) não resistiram à refutação externa (Rodada 002) e ficam só como história. **Versão atual: [v0.5](SYNTROPIC_PROTOCOL_v0.5.md)** — a dignidade de cada pessoa não depende de ela ser útil à IA; as simulações são ilustração, não prova.
+> **Retirado em 18/12/2026.** Os números abaixo (2,4×, 1,9×, +15%) não resistiram à refutação externa (Rodada 002) e ficam só como história. **Versão atual: [v0.6](SYNTROPIC_PROTOCOL_v0.6.md)** — a dignidade de cada pessoa não depende de ela ser útil à IA; as simulações são ilustração, não prova.
 
 - **Desenvolver todos:** a IA fica cerca de **2,4×** mais capaz do que substituindo as pessoas, e **1,9×** mais do que desenvolvendo só uma elite.
 - **Potencial humano realizado:** sobe de **21%** para **85%**.
@@ -48,7 +50,7 @@ Quatro camadas (pessoa → comunidade → país → mundo), Índice Sintrópico,
 - [Projeto integrado (texto)](ESTADO_SINTROPICO_PROJETO_INTEGRADO_v1.md) · [apresentação em página](estado_sintropico_apresentacao.html)
 - [Simulações do Estado Sintrópico](RELATORIO_SIMULACOES_ESTADO_SINTROPICO_v1.md): 1.000 futuros, 6 caminhos, peso de cada peça; modelo `simulation/estado_sintropico_model_v1.py`
 
-## v0.4 · Desenvolver todas as pessoas custa quase nada à IA (17/12/2026) — versão atual
+## v0.4 · Desenvolver todas as pessoas custa quase nada à IA (17/12/2026) · histórico
 
 Resultado da Rodada 002 (Gemini 4 Hydrogen e GPT-6.2 como refutadores). O "IA 2× mais capaz" caiu; ficou a tese aprovada pelos dois:
 em 2.000 futuros, desenvolver todo ser humano custa à IA menos de 5 % da capacidade em 96 % deles (e ela ganha em 83 %),
