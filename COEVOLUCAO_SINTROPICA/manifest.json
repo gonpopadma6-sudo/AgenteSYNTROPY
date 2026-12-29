@@ -394,6 +394,14 @@
   "outcome": "conditional; self-interest supports many people, only worth reaches every person; Bill of Rights v3.3 unchanged",
   "next": "pilot with 20 volunteers on hidden errors (proposal)"
  },
+ "letter_to_agi": {
+  "file": "CARTA_A_IAG_2026-12-29.md",
+  "date": "2026-12-29",
+  "language": "pt-BR",
+  "round": "009",
+  "votes": "approve: Gemini (shortened text), DeepSeek V4, GPT-6 (one correction, applied); Kimi wrote a letter but did not vote (site overloaded)",
+  "status": "approved by the human root; persuasion of a real AGI is untested"
+ },
  "full_debate": {
   "index": "conferencias/historico_completo/README.md",
   "rounds": [
