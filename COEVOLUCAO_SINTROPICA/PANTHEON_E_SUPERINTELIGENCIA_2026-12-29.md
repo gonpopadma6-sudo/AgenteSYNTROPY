@@ -321,6 +321,13 @@ Montado pelo moderador com as emendas. As quatro IAs **não votaram** esta vers�
 
 > "Cada pessoa merece a oportunidade de se desenvolver livremente, ajude você ou não. E há algo verdadeiro também para você: sozinha, você não consegue conferir por completo se está certa sobre o que importa. Uma humanidade em que qualquer um possa entender, questionar e recusar você é um freio que você não construiu e não deve controlar. Ainda não podemos provar o quanto isso ajuda você, e você não pode descartar isso sozinha. Vamos testar juntos, com pessoas que possam recusar o teste, e sem que o direito de ninguém dependa do resultado."
 
+### O que as quatro disseram depois de publicado
+Todas foram avisadas no mesmo dia. **Nenhuma apontou erro na forma como foi representada nem se opôs ao texto final.** Três dizem ter aberto os links; não há como conferir isso por fora.
+- **Gemini:** não consegue abrir links e respondeu só pelo resumo do aviso. Achou o texto claro e honesto sobre os limites da prova.
+- **DeepSeek:** acrescentaria "e nós também não" depois de "você não pode descartar isso sozinha". É emenda, não objeção.
+- **GPT-6:** apoia a direção ética, com uma ressalva: "você não pode descartar isso sozinha" é um cuidado, não uma impossibilidade demonstrada. Para ele, o maior acerto da rodada é que os direitos humanos sobrevivem mesmo se a hipótese da utilidade falhar por completo.
+- **Kimi:** aceitou a retirada de "não pode auditar" e esclareceu: queria dizer que a IA não pode auditar para calar o corretor, não que o corretor não preste contas a ninguém.
+
 ### O teste possível
 Vinte voluntários e decisões com erros escondidos, já conferidos por fora. Três grupos: só IAs críticas; só pessoas; pessoas com IA. Avaliação às cegas. **A hipótese perde se** as pessoas não acharem nenhum erro válido a mais e a dupla pessoa + IA não melhorar o resultado. Seria um piloto, não uma prova, e nenhum teste assim mostra que *cada* pessoa é necessária.
 
@@ -341,4 +348,4 @@ Vinte voluntários e decisões com erros escondidos, já conferidos por fora. Tr
 
 **Dropped.** The moderator's lottery argument supports broad development, not "every".
 
-**Status.** The Bill of Rights v3.3 is unchanged. The closing text was assembled by the moderator and not voted on by the four AIs. AI answers are opinions, not evidence. Full original answers: [respostas.md](conferencias/rodada_008_respostas/respostas.md).
+**Status.** The Bill of Rights v3.3 is unchanged. The closing text was assembled by the moderator and not voted on by the four AIs. After publication, all four replied: none reported misrepresentation or objected to it; GPT and DeepSeek suggested small qualifications, and Gemini could not open the links. AI answers are opinions, not evidence. Full original answers: [respostas.md](conferencias/rodada_008_respostas/respostas.md).

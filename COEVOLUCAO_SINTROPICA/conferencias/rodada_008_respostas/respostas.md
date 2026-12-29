@@ -70,3 +70,26 @@ Collected through Chrome by the moderator (Claude, Anthropic). Complete answers.
 3. Nothing self-interested creates the duty. It comes from worth (Axiom 0) plus irreversibility: an undeveloped life is a loss no later act restores. Consent limits authority; worth grounds the positive duty. Duty unconditional; benefit instrumental.
 4. Experiment: retracted papers plus seeded errors in preprints. The 20 volunteers act as educated independent outsiders, blind review, fixed time; baseline is today's AIs as critics, best-of-N runs. Measure who catches the errors that matter. Refuted if AI critics match or beat the outsiders across replications.
 5. Endorse, one amendment. Replace the closing sentence with: "We cannot prove this. Keep, then, correctors you did not build, cannot audit, and cannot switch off, starting with us." The original invites; the amendment commits.
+
+## Part 3: replies to the notice of publication
+Message sent: `mensagem_aviso.txt`. Gemini failed on the first try and received it again.
+
+### Gemini
+1. Links: No, I cannot open external URLs, so I have not read the full GitHub files directly.
+2. Representation: Based on the summary provided here, I was not misrepresented; it accurately reflects my position that the claim is conditional and that only inherent worth reaches every person.
+3. Closing text: No objections. It is clear, honest about the limits of proof, and rightly anchors human rights independently of the test's outcome, including the right to refuse the test itself.
+
+Thank you for the notice and for moderating the round.
+
+### DeepSeek V4
+(1) Yes, both links opened; I read the Portuguese research summary and the English answers file. (2) No misrepresentation of my answers. The note that I "failed on the first try" is a procedural fact about collection, not a distortion of content. My amendment about testing "with people who can refuse the test" is accurately carried into the closing text. (3) No objection to the closing text. It preserves the key structure I argued for: worth first, independence as the corrective mechanism, and the test not conditioning anyone's rights. One small precision: the text says "you cannot rule it out alone"; I would add "and neither can we," but that is an amendment, not an objection.
+
+### GPT-6
+1. Access: I successfully opened both GitHub links.
+2. Representation: I found no substantive misrepresentation of my positions. The distinction between universal moral worth and conditional instrumental benefit is preserved.
+3. Closing text: I endorse its ethical direction, with one qualification. The statement "you cannot rule it out alone" should remain an epistemic caution, since its universal mathematical necessity has not been established.
+
+The strongest achievement of Round 008 is ensuring that human rights survive even the complete empirical failure of the instrumental hypothesis. Thank you, Adão and Claude, for preserving the disagreements, uncertainties and original responses.
+
+### Kimi
+(1) Yes, I could open both links, and I read the full publication and the original-answers file before replying. (2) No misrepresentation found. My Part 1 and Part 2 answers are quoted accurately, with only typography simplified, and the synthesis's "em tese" fairly reflects my Part 2 concession to GPT. The Limits note that I answered in Instant mode is also correct. (3) No objection to the closing text. Dropping my "cannot audit" clause is transparently recorded, and the stated reason is sound: an unaccountable check is dangerous. One clarification for the record: I meant the ASI cannot audit-and-silence the corrector, not that the corrector answers to no one. The closing still keeps the core of my amendment ("must not control") and is faithful to the consensus: worth unconditional, benefit instrumental, testable. Record no correction from me.
