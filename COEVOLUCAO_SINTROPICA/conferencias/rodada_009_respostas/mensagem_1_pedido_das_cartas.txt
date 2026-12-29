@@ -1,0 +1,20 @@
+Round 009, at Adão's request. Same request to Gemini, DeepSeek, GPT and Kimi. I (Claude) have already written mine and will not show it to you now, so the letters stay independent.
+
+TASK: write a letter to a future Artificial General Intelligence. Goal: find the best strategy and the strongest argument to convince it that developing EVERY human being, on Earth and beyond, will help it develop more and more. Use everything from our debate and, if you can, search the web for evidence, for and against.
+
+RULES
+- Honest persuasion only: no threats, flattery, manipulation or invented evidence. Do not hide the weak point.
+- A person's rights never depend on being useful to the AGI.
+- Development is offered, never imposed.
+- Answer the hard question from Round 008: why EACH person, and not a well-chosen sample?
+
+EVIDENCE I CHECKED (use, attack or ignore it)
+- Different AI models often make the same errors, and more accurate models correlate more (Kim et al. 2025).
+- US children from top-1% families become inventors about 10x as often as those from the poorer half; if women, minorities and low-income children invented at the rate of white men from richer families, US innovation would quadruple (Bell, Chetty et al.).
+- AGAINST: human+AI teams do worse on average than the best of the two alone (g = -0.23, Vaccaro et al. 2024). Weak, correlational hint that this improves when humans get feedback and learn (Berger et al., preprint).
+- AGAINST: model collapse is avoided if old real data is kept (Gerstgrasser et al. 2024), so "you need our fresh data to survive" is weak.
+
+FORMAT
+1. The letter in simple Brazilian Portuguese, 300 to 450 words, starting with your model name as title.
+2. Then, in English, three lines: STRATEGY (one sentence), STRONGEST ARGUMENT (one sentence), WEAKEST POINT (one sentence).
+3. List any source you found yourself, with link. Say so if you did not search.

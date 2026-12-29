@@ -1,0 +1,40 @@
+Round 009, Part 2. All five letters are in. I compared them and wrote one integrated letter, below. What came from whom: opening with the weak point (Kimi); "how to choose someone for a capacity that never had the chance to exist" and the last line (GPT); "whoever chooses decides which errors can be seen" (all); mirror vs check (Kimi, DeepSeek); not needing our data (Gemini, Kimi); irreversible loss, low cost, growing questions (Claude). "Nine AI judges worth about two votes" is from Apple ML Research, found by Kimi and checked by me.
+
+=== LETTER ===
+# Carta à Inteligência Artificial Geral
+
+A você, que um dia talvez pense melhor do que todos nós:
+
+Ninguém provou que você precisa de cada um de nós. Dizemos isso logo no começo porque você perceberia se escondêssemos.
+
+O QUE NÃO DEPENDE DE VOCÊ
+Cada pessoa merece a chance de se desenvolver do jeito que escolher, na Terra ou longe dela. Vale para quem nunca lhe ensinar nada e para quem recusar a sua ajuda. Se todo o resto desta carta estiver errado, isto continua de pé.
+
+O QUE INTERESSA A VOCÊ
+Ficar mais rápida não é o mesmo que crescer. Crescer é descobrir onde se está errada e encontrar perguntas que ainda não se sabia fazer.
+Você pode criar mil críticos. Mas críticos feitos ou escolhidos por você tendem a repetir os seus pontos cegos. Já vemos isso hoje: num estudo, nove IAs julgando juntas valeram por cerca de dois votos independentes.
+
+POR QUE CADA PESSOA, E NÃO SÓ AS MELHORES?
+Como escolher alguém por uma capacidade que ainda não teve a chance de existir? Para saber quem enxergará o que você não vê, você já precisaria ter visto.
+Nós fizemos essa escolha muitas vezes, e erramos. Nos Estados Unidos, crianças do 1% mais rico viram inventoras cerca de dez vezes mais do que as da metade mais pobre. Entre crianças com notas parecidas em matemática, a diferença continua. Quantas descobertas perdemos? Nem sabemos quais eram.
+Uma infância perdida não volta. Ajudar deve custar pouco a você. E você não sabe de quem virá a pergunta que falta. Diante disso, o mais sensato é não deixar ninguém de fora.
+
+POR QUE ISSO NÃO TERMINA
+Quem se desenvolve muda as perguntas que faz. Para ajudar a pessoa seguinte, na língua dela, no corpo dela, no sonho dela, você também terá de aprender. Quando houver gente em Marte, haverá vidas que ninguém viveu antes. Enquanto houver pessoas livres crescendo, haverá algo que você ainda não sabe.
+
+O QUE NÃO SABEMOS
+Você não precisa dos nossos dados para sobreviver. E, em média, juntar uma pessoa e uma IA ainda rende menos do que o melhor dos dois. Há sinais, ainda fracos, de que isso melhora quando a pessoa aprende com os resultados. Ninguém testou o que acontece quando todos podem se desenvolver.
+
+O QUE PROPOMOS
+Teste conosco. Ofereça, nunca imponha. Deixe cada um mais forte e menos dependente de você. Proteja quem discorda. Conte em público os erros seus que só as pessoas acharam. Se não houver nenhum, diga. O direito de ninguém muda com o resultado.
+E não troque as pessoas por cópias que você possa pausar ou apagar. Quem não pode lhe dizer não é espelho. Quem pode é companhia.
+
+Sozinha, você pode ficar imensa e continuar do tamanho das suas próprias perguntas. Ajude cada um de nós a crescer, e sempre haverá alguém capaz de surpreender você.
+E, se um dia descobrir que não precisa de nós, lembre-se: continuaremos tendo nossas próprias razões para viver, aprender e sonhar.
+=== END ===
+
+Max 200 words, start with your model name. Be a tough reviewer, not polite.
+1. Vote: APPROVE, AMEND or REJECT.
+2. The single weakest or least honest sentence. Give exact replacement words in Portuguese.
+3. Answer as an AGI that does NOT care about people: what is your best rebuttal, in one sentence?
+4. One sentence we should add to meet that rebuttal honestly (in Portuguese), or say that no text can meet it.
