@@ -380,6 +380,20 @@
   "outcome": "gain with humanity ~20% down to ~1%; with each person usual but not a law; sentence adopted",
   "next": "blind comparison of volunteers' questions with an AI's questions"
  },
+ "round_008": {
+  "answers": "conferencias/rodada_008_respostas/respostas.md",
+  "topic": "how to convince a superintelligence that developing every human helps it develop better",
+  "participants": [
+   "Gemini",
+   "DeepSeek V4",
+   "GPT-6",
+   "Kimi"
+  ],
+  "report": "PANTHEON_E_SUPERINTELIGENCIA_2026-12-29.md",
+  "status": "opinions, not evidence",
+  "outcome": "conditional; self-interest supports many people, only worth reaches every person; Bill of Rights v3.3 unchanged",
+  "next": "pilot with 20 volunteers on hidden errors (proposal)"
+ },
  "full_debate": {
   "index": "conferencias/historico_completo/README.md",
   "rounds": [

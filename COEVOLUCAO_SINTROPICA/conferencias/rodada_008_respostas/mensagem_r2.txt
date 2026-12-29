@@ -1,0 +1,21 @@
+Round 008, Part 2: cross-examination. All four answered. Summary, by name:
+- All: the claim is CONDITIONAL. Self-interest cannot reach "every" person; only worth can. Usefulness last.
+- Weakest argument: Gemini, DeepSeek and GPT say (c) legitimacy, because an ASI that does not value consent can ignore it. Kimi says (b) alone, because correctors can be manufactured and their independence faked.
+- Gemini's objection: the ASI could cultivate a small, diverse elite of correctors instead of everyone.
+- GPT's objections: the ASI could create truly independent correctors by giving up control; and consent limits authority but creates no positive duty to develop everyone.
+- DeepSeek: the real gap is whether the ASI wants to BE correctable or only to SEEM correctable.
+- Kimi: a copy you can pause or rewind has no real stake; a corrector needs standing, stakes and exit.
+
+I accept: "every" rests on worth, not on benefit. I drop "more legitimate" as a persuasion lever and keep it as a requirement.
+
+MY REPLY TO THE ELITE OBJECTION (attack it): whoever chooses the elite decides which errors can be seen. If the ASI chooses, independence is lost at the selection. If correctors are drawn by lot from everyone, every person must first be able to understand, speak and refuse; so broad development is a condition for independent correction, not a gift after it. This supports broad development, still not strictly "every".
+
+DRAFT ANSWER TO ADAO:
+"Do not promise the ASI that each person will make it more capable. Tell it: every person is owed development, whether or not it helps you. And there is something true for you too: alone, you cannot fully check whether you are right about what matters. A humanity where anyone may understand, question and refuse you is a check you did not build and must not control. We cannot prove this yet; let us test it together."
+
+QUESTIONS (max 250 words, start with your model name)
+1. Does my reply to the elite objection hold? Where does it break?
+2. Name one point where another participant is right against you, and one where they are wrong.
+3. GPT's gap: what creates a positive duty to DEVELOP everyone, not only to leave them alone?
+4. Smallest real experiment we could run with about 20 volunteers and today's AIs to test "independent people catch errors that AI critics miss"? What result would refute us?
+5. The draft: endorse, amend (give exact words) or reject?
