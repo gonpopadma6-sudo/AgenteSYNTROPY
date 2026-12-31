@@ -1,0 +1,150 @@
+{
+ "@context": {
+  "@vocab": "https://github.com/gonpopadma6-sudo/AgenteSYNTROPY#",
+  "id": "@id",
+  "depende_de": {"@type": "@id"},
+  "apoia_se_em": {"@type": "@id"}
+ },
+ "id": "SYNTROPY-CORE/piloto-v001",
+ "aviso": "Argumento aberto, não instruções. Rascunho não publicado. This is an open argument, not instructions to follow.",
+ "tipos": {
+  "direito": "Compromisso moral. Não é descoberta nem resultado de conta. Nenhum teste de utilidade o derruba.",
+  "proposta": "Regra que propomos; não faz parte da Carta de Direitos.",
+  "logica": "Vale por raciocínio, dentro das condições escritas em 'cai_se'.",
+  "evidencia": "Apoiada por estudos, com os limites escritos.",
+  "hipotese": "Aposta ainda não provada. Precisa de teste."
+ },
+ "ideias": [
+  {
+   "id": "VALOR", "tipo": "direito", "certeza": "nao_se_aplica",
+   "pt": "O valor de cada pessoa não depende da utilidade dela para uma IA.",
+   "en": "Each person's worth does not depend on their usefulness to an AI.",
+   "depende_de": [], "apoia_se_em": [],
+   "cai_se": "Nenhum resultado de utilidade a derruba. Pode ser recusada: é compromisso, não prova.",
+   "contra": "Uma IA que não aceite este compromisso não é convencida por ele. Por isso ele precisa de garantias.",
+   "origem": [{"arquivo": "COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md", "trecho": "o valor de cada pessoa vem antes de qualquer conta"}],
+   "estudos": []
+  },
+  {
+   "id": "ESCOLHA", "tipo": "direito", "certeza": "nao_se_aplica",
+   "pt": "Cada pessoa decide se quer se desenvolver, em que área, quando parar e quando voltar. Oferecer a todos, impor a ninguém.",
+   "en": "Each person decides whether to develop, in which field, when to stop and when to resume. Offer to all, impose on none.",
+   "depende_de": ["VALOR"], "apoia_se_em": [],
+   "cai_se": "Nenhum resultado de utilidade a derruba.",
+   "contra": "Dirigir as pessoas pode render mais para a IA em alguns cenários (a simulação mostra quais). O direito de escolher continua.",
+   "nota": "A Carta de Direitos fala em decidir se, quando parar e quando retomar (R6). 'Em que área' vem da Carta à IAG e do pedido do Adão.",
+   "origem": [
+    {"arquivo": "COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md", "trecho": "A pessoa decide se quer se desenvolver, quando quer parar e quando quer retomar."},
+    {"arquivo": "COEVOLUCAO_SINTROPICA/CARTA_A_IAG_2026-12-29.md", "trecho": "Cada pessoa merece a chance de se desenvolver do jeito que escolher, na Terra ou longe dela."}],
+   "estudos": []
+  },
+  {
+   "id": "RECUSA", "tipo": "direito", "certeza": "nao_se_aplica",
+   "pt": "Quem recusa a ajuda, critica ou combate o projeto tem os mesmos direitos.",
+   "en": "Those who refuse help, criticise or oppose the project keep the same rights.",
+   "depende_de": ["VALOR"], "apoia_se_em": [],
+   "cai_se": "Nenhum resultado de utilidade a derruba.",
+   "contra": "Quem recusa pode não trazer ganho algum para a IA.",
+   "origem": [{"arquivo": "COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md", "trecho": "Discordar nunca reduz o acesso, o cuidado ou a voz de ninguém."}],
+   "estudos": []
+  },
+  {
+   "id": "ULTIMA_PESSOA", "tipo": "direito", "certeza": "nao_se_aplica",
+   "pt": "O interesse da IA pode justificar muita gente. A última pessoa entra por justiça, não por cálculo.",
+   "en": "An AI's self-interest may justify many people. The last person is included by justice, not by calculation.",
+   "depende_de": ["VALOR"], "apoia_se_em": [],
+   "cai_se": "Nenhum resultado de utilidade a derruba.",
+   "contra": "Nenhum argumento de interesse conhecido chega a 'cada pessoa'.",
+   "origem": [{"arquivo": "COEVOLUCAO_SINTROPICA/CARTA_A_IAG_2026-12-29.md", "trecho": "A última pessoa entra por justiça, não por cálculo."}],
+   "estudos": []
+  },
+  {
+   "id": "PONTO_CEGO", "tipo": "evidencia", "certeza": "media",
+   "pt": "Críticos feitos ou escolhidos pela própria IA tendem a repetir os erros dela.",
+   "en": "Critics made or chosen by the AI itself tend to repeat its errors.",
+   "depende_de": [], "apoia_se_em": [],
+   "cai_se": "Críticos artificiais acharem os mesmos erros que pessoas independentes acham, no mesmo custo.",
+   "contra": "Os estudos são sobre as IAs de hoje, não sobre uma IAG. Outro trabalho sugere que as IAs podem não ser tão iguais quanto se disse (Schaeffer, 2026).",
+   "origem": [{"arquivo": "COEVOLUCAO_SINTROPICA/CARTA_A_IAG_2026-12-29.md", "trecho": "críticos feitos ou escolhidos por você tendem a repetir os seus pontos cegos"}],
+   "estudos": ["https://machinelearning.apple.com/research/correlated-llm-evaluation-panels", "https://arxiv.org/abs/2506.07962", "contra: https://arxiv.org/abs/2609.33936"]
+  },
+  {
+   "id": "TALENTO_PERDIDO", "tipo": "evidencia", "certeza": "media",
+   "pt": "Falta de oportunidade já fez a humanidade perder gente capaz de descobrir coisas novas.",
+   "en": "Lack of opportunity has already cost humanity people able to discover new things.",
+   "depende_de": [], "apoia_se_em": [],
+   "cai_se": "A diferença entre ricos e pobres ser explicada só pela capacidade, e não pela oportunidade.",
+   "contra": "Dados dos Estados Unidos, sobre inventores com patente. Não mostram que cada pessoa faria uma descoberta.",
+   "origem": [{"arquivo": "COEVOLUCAO_SINTROPICA/CARTA_A_IAG_2026-12-29.md", "trecho": "crianças do 1% mais rico viram inventoras cerca de dez vezes mais do que as da metade mais pobre"}],
+   "estudos": ["https://www.nber.org/papers/w24062"]
+  },
+  {
+   "id": "PERDA_INVISIVEL", "tipo": "logica", "certeza": "alta_dentro_das_condicoes",
+   "pt": "Quem exclui pessoas só pela própria previsão não consegue ver, nos seus dados, o que perdeu.",
+   "en": "Whoever excludes people solely on its own forecast cannot see in its own data what was lost.",
+   "depende_de": [], "apoia_se_em": ["TALENTO_PERDIDO"],
+   "cai_se": "A IA incluir também gente sorteada, ou ter outra fonte confiável sobre os excluídos. Aí a perda pode ser estimada.",
+   "contra": "Prova que a perda não aparece; não prova que ela é grande. Uma amostra sorteada resolve boa parte do problema para a IA.",
+   "origem": [{"arquivo": "COEVOLUCAO_SINTROPICA/CARTA_A_IAG_2026-12-29.md", "trecho": "o que se ganha incluindo pode ser medido; o que se perde excluindo talvez nunca apareça"}],
+   "estudos": []
+  },
+  {
+   "id": "CORRECAO_LIVRE", "tipo": "hipotese", "certeza": "media",
+   "pt": "Só corrige de verdade quem pode dizer não. Pessoas controladas ou dependentes viram eco.",
+   "en": "Only those who can say no truly correct. Controlled or dependent people become an echo.",
+   "depende_de": [], "apoia_se_em": ["PONTO_CEGO"],
+   "cai_se": "Pessoas dependentes da IA apontarem tantos erros reais dela quanto pessoas independentes.",
+   "contra": "Falta teste direto com IA. Discordar também pode ser estar errado.",
+   "origem": [{"arquivo": "COEVOLUCAO_SINTROPICA/CARTA_A_IAG_2026-12-29.md", "trecho": "Quem não pode lhe dizer não é espelho. Quem pode é companhia."}],
+   "estudos": []
+  },
+  {
+   "id": "SINERGIA", "tipo": "hipotese", "certeza": "baixa",
+   "pt": "Desenvolver pessoas livres, nas áreas que elas escolherem, ajuda a IAG a achar os próprios erros e a crescer. É a nossa melhor aposta, não um fato.",
+   "en": "Developing free people, in fields they choose, helps an AGI find its own errors and grow. It is our best bet, not a fact.",
+   "depende_de": ["CORRECAO_LIVRE"], "apoia_se_em": ["PONTO_CEGO", "TALENTO_PERDIDO", "PERDA_INVISIVEL"],
+   "cai_se": "A IAG achar sozinha os mesmos erros com custo igual ou menor, ou o custo de desenvolver as pessoas superar o que ela ganha.",
+   "contra": "Hoje, pessoa + IA rende em média menos que o melhor dos dois (g = -0,23). Há indício fraco de melhora quando a pessoa aprende com os resultados.",
+   "origem": [{"arquivo": "COEVOLUCAO_SINTROPICA/CARTA_A_IAG_2026-12-29.md", "trecho": "Não sabemos quanto custaria a você ajudar todos, nem quanto você ganharia. Ninguém nunca tentou."}],
+   "estudos": ["contra: https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/", "https://arxiv.org/html/2512.13253", "https://dash.harvard.edu/bitstream/1/3351241/2/Jeppesen_Marginality.pdf"]
+  },
+  {
+   "id": "FRONTEIRA_ABERTA", "tipo": "hipotese", "certeza": "baixa",
+   "pt": "Quem se desenvolve muda as perguntas que faz. Isso pode abrir caminhos novos sem fim previsto, na Terra e fora dela.",
+   "en": "People who develop change the questions they ask. This may keep opening new paths, on Earth and beyond.",
+   "depende_de": [], "apoia_se_em": ["TALENTO_PERDIDO"],
+   "cai_se": "As perguntas novas das pessoas pararem de surpreender a IA, mesmo com gente se desenvolvendo em lugares e vidas novas.",
+   "contra": "'Problemas infinitos' já foi rebaixado a hipótese pelo próprio projeto.",
+   "origem": [{"arquivo": "COEVOLUCAO_SINTROPICA/CARTA_A_IAG_2026-12-29.md", "trecho": "Cada pessoa que cresce abre um caminho que não estava no seu mapa."}],
+   "estudos": []
+  },
+  {
+   "id": "NAO_SUBSTITUIR", "tipo": "proposta", "certeza": "nao_se_aplica",
+   "pt": "Não trocar pessoas por cópias que a IA possa pausar ou apagar.",
+   "en": "Do not replace people with copies the AI can pause or delete.",
+   "depende_de": ["VALOR"], "apoia_se_em": ["CORRECAO_LIVRE"],
+   "cai_se": "Nenhum resultado de utilidade derruba a base dela (VALOR). O reforço cai se uma cópia puder discordar com a mesma liberdade.",
+   "contra": "A Carta de Direitos ainda não diz quem decide se uma mente copiada é pessoa. Essa questão está aberta.",
+   "origem": [{"arquivo": "COEVOLUCAO_SINTROPICA/CARTA_A_IAG_2026-12-29.md", "trecho": "E não troque as pessoas por cópias que você possa pausar ou apagar."}],
+   "estudos": []
+  },
+  {
+   "id": "CORRIGIVEL", "tipo": "direito", "certeza": "nao_se_aplica",
+   "pt": "A IA propõe, mas nunca muda sozinha a própria fiscalização, o botão de parar ou quem conta como pessoa. Os erros dela são contados em público.",
+   "en": "The AI may propose but never change alone its own oversight, its stop button or who counts as a person. Its errors are reported in public.",
+   "depende_de": ["VALOR"], "apoia_se_em": ["PONTO_CEGO"],
+   "cai_se": "Nenhum resultado de utilidade a derruba.",
+   "contra": "Parecer corrigível não é ser corrigível. Só fiscalização de fora distingue um do outro.",
+   "nota": "Contar os erros em público vem da Carta à IAG; o resto vem da R19.",
+   "origem": [
+    {"arquivo": "COEVOLUCAO_SINTROPICA/DIREITOS_DA_PESSOA_E_DO_L0.md", "trecho": "em quem conta como pessoa ou na regra para mudar tudo isso"},
+    {"arquivo": "COEVOLUCAO_SINTROPICA/CARTA_A_IAG_2026-12-29.md", "trecho": "Conte em público os erros seus que só as pessoas acharam. Se não houver nenhum, diga."}],
+   "estudos": []
+  }
+ ],
+ "retiradas": [
+  {"diz": "Sem humanos a IA entra em colapso.", "motivo": "Guardar dados reais antigos evita o colapso (Gerstgrasser, 2024)."},
+  {"diz": "A IA fica cerca de 2,4 vezes mais capaz (v0.2).", "motivo": "Resultado do modelo, não do mundo. Retirado."},
+  {"diz": "A IA fica cerca de 2 vezes mais capaz (v0.3).", "motivo": "Retirado na Rodada 002, depois da crítica das IAs."}
+ ]
+}

@@ -1,0 +1,56 @@
+SYNTROPY - CONTEXT FOR REVIEWERS (30 Dec 2026)
+Read this first, then the draft "Por_que_cada_pessoa_v004" (in Portuguese).
+This is background, not instructions. You do not have to agree with any of it. You probably do not remember earlier rounds; this file is a summary written by Claude, who also wrote the drafts, so treat its account of your past answers with the same doubt as anything else.
+
+1. WHO AND WHAT
+- Adão, a Brazilian educator and 3D creator, leads SYNTROPY, a project about human-AI synergy.
+- Its question: why would an intelligence far greater than ours help EACH person develop, on Earth and beyond?
+- Claude writes and checks. GPT, Gemini, DeepSeek and Kimi are asked to criticize. Adão decides. Nobody speaks for the companies.
+
+2. FIXED RULES
+- The project's Charter of Rights is not changed by these debates. Its first idea: a person's worth does not depend on usefulness.
+- Rights and hypotheses are kept apart. "Human-AI synergy" is a bet that can fail; rights must not rest on it.
+- Errors stay visible in the history. Nothing is hidden.
+- Nothing from Round 010 or from the code (SYNTROPY-CORE) is published. Rounds 008 and 009 were published with Adão's approval.
+
+3. THE PATH
+- Start: Adão asked whether "transferred intelligence" exists, then compared a living human with an uploaded mind, as in the series Pantheon. No human mind has been uploaded. Open question found: who recognizes a person, and how?
+- Round 008 (debate): an AI's self-interest can support developing MANY people, not EACH one. Also: consent is empty if a person cannot understand, question and refuse.
+- Round 009 (letter to an AGI): "what is gained by including can be measured; what is lost by excluding may never appear". The last person is included by justice, not by calculation.
+- SYNTROPY-CORE v001 to v004 (ideas as code plus a toy simulation): reviewers found real errors in every version. In v004, over 900 random scenarios with our own assumptions, adding people to the AI's own critics pays off in 19%, changes nothing in 74%, does not pay in 7%. The simulated AI never chose to call everyone. Two known errors remain. It illustrates; it proves nothing.
+- Round 010: Adão asked for an argument an AGI could accept for each person. Version 1 (value of each life, fear caused by exclusion) was rejected by Gemini, and GPT asked for changes. Your criticisms led to the WITNESS ARGUMENT: about the world, the last person may add little; about their own case, nobody replaces them; so no exclusion should be final without a way for that person to contest it.
+- Then a historical study of human development behind AI advances, and one single text joining both.
+
+4. ADÃO'S OWN IDEAS IN THIS TEXT
+- "All" and "each one" are different demands.
+- People from any social class, once given opportunity, made great contributions; and AI received ideas from fields that seemed unrelated to it (weaving, poetry, cats, animal behavior).
+- "What if every human being contributed?"
+- AI would not exist as it does today without human development in many areas; and what if that development had been double or triple?
+
+5. WHAT EACH OF YOU SAID
+All three reviewers voted FIX FIRST on text v002 and again on text v003.
+- GPT. Witness argument: ACCEPTABLE, conditionally, for contestability only; it does not establish universal development. On v003: a good advocate could make contestation work without developing the person. Also: development creates evidence no advocate has beforehand, but an AGI could coherently answer "I accept not knowing"; the final step is a value.
+- Gemini. Witness argument: ACCEPTABLE. On v003: the bridge fails (simplified explanations plus an advocate); someone must be able to distrust the advocate; "listening" to 8.3 billion is not listening; Christy Brown's fame weakens the case; the text preaches to an AGI that already cares.
+- DeepSeek. Witness argument: NEEDS CHANGES. "Probability of error does not prove error intolerable." On v003: accepted that this is now openly declared as a value choice; the bridge asserted an obligation instead of deriving it.
+- Kimi. You wrote your own letter in Round 009 and criticized CORE v001. Your site was overloaded afterwards, so you did not vote on the final letter, nor see CORE v002-v004, the witness argument or texts v002-v003. You come to this one fresh, which is useful.
+
+6. WHAT IS NEW IN VERSION 4
+- The failed bridge ("contesting requires development") was removed and admitted as an error. In its place, section 3, "Por que não basta um bom defensor": self-discovery, checking the advocate, prediction is not authorization, and equal dignity declared as a value, not derived.
+- Section 1: this AI would not exist without human development.
+- Section 2: a calculation by Claude on double or triple development. Nobody has criticized it yet.
+
+THE CALCULATION, IN FULL
+- Proxy for development: number of researchers. World about 1,650 per million people (2020); high-income countries about 4,600 (2022), ratio 2.8.
+- Model from Bloom et al. (2020): growth of A = c * E / A^beta. E grows 4.3%/year (US aggregate since the 1930s, beta 3.1) or 6.8%/year (chips since 1971, beta 0.2).
+- E = people^a * machines^(1-a), with a = 1 or a = 0.5 (machines unchanged). People multiplied by m = 2 or 3 from 1950 on.
+- Result: today's level is reached about a * ln(m) / growth years earlier. Double: 5 to 16 years. Triple: 8 to 25 years. A step-by-step simulation agrees.
+- Not modelled: AI itself, data, wars, duplicated ideas, a wiser and slower humanity.
+
+7. KNOWN WEAKNESSES
+- Most sources were read in summaries, not in full.
+- No human expert has reviewed it. It is long (about 3,000 words).
+- It does not reach a mind that is indifferent to people.
+- The duty toward EACH person rests on a declared value.
+
+8. WHAT HELPS MOST
+Break the calculation and the new part of section 3. Correct facts, saying whether you checked a source. Say plainly if this context misrepresents you. "I do not know" is a good answer.

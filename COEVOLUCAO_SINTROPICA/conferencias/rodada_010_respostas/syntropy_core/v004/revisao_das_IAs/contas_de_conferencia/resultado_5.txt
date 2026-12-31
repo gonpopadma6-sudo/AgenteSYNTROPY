@@ -1,0 +1,4 @@
+como esta {'ajuda': 174, 'nao muda': 663, 'atrapalha': 63} | nao compensa com previsao ate 0,5: 57 | com folga: 82 10 | acha mais: 262 | ganho medio 0.00629 | chama alguem 371 todas 0
+nota corrigida {'ajuda': 200, 'nao muda': 677, 'atrapalha': 23} | nao compensa com previsao ate 0,5: 15 | com folga: 103 1 | acha mais: 253 | ganho medio 0.00716 | chama alguem 346 todas 0
+partida como esta [0.3839, 0.374] chama 0.192
+partida nota corrigida [0.384, 0.374] chama 0.191

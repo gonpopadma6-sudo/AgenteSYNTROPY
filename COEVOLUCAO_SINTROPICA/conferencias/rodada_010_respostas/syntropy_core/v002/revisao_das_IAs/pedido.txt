@@ -1,0 +1,9 @@
+SYNTROPY-CORE, adversarial review, at Adão's request. The attached text is a draft, not published: 12 ideas as cards, plus a small Python simulation, addressed to a future AGI. Your job is to break it, not to be kind.
+Please read it and answer in max 350 words, starting with your model name:
+1. Could you read the whole attachment? Did you actually run the code, or only read it?
+2. The most serious ERROR in the code or in the logic (quote the line or card id, and say how to check it).
+3. An assumption that favours our conclusion, or one that unfairly hurts it.
+4. One card whose type or certainty is wrong (direito = right, proposta = proposal, logica = logic, evidencia = evidence, hipotese = hypothesis).
+5. The strongest reason an AGI would ignore all this.
+6. One concrete change you would make first.
+Verdict: EXPAND to the whole project, FIX FIRST, or ABANDON. Say what you are unsure of. Your answer may be published later, with corrections noted.

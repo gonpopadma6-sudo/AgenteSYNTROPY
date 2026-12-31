@@ -1,0 +1,41 @@
+
+v003: vence {'empate': 706, 'juntos': 144, 'criticos': 49, 'ninguem': 1}
+  limite 0.0005: ajuda 185 nao muda 639 atrapalha 76
+  limite 0.001: ajuda 161 nao muda 686 atrapalha 53
+  limite 0.005: ajuda 107 nao muda 776 atrapalha 17
+  limite 0.01: ajuda 74 nao muda 817 atrapalha 9
+  por sorteio, ajuda: ['17.3%', '18.7%', '17.7%'] | chama alguem 362 todas 1 | ganho medio 0.00576 maior perda -0.0567 maior ganho 0.4889
+  nao muda e nao chama ninguem: 538 | gasto acima do total: 6
+
+v004 sem teto: vence {'juntos': 155, 'empate': 685, 'criticos': 57, 'ninguem': 1, 'pessoas': 2}
+  limite 0.0005: ajuda 196 nao muda 626 atrapalha 78
+  limite 0.001: ajuda 175 nao muda 662 atrapalha 63
+  limite 0.005: ajuda 122 nao muda 756 atrapalha 22
+  limite 0.01: ajuda 82 nao muda 808 atrapalha 10
+  por sorteio, ajuda: ['20.0%', '19.3%', '19.0%'] | chama alguem 373 todas 1 | ganho medio 0.00638 maior perda -0.0182 maior ganho 0.5105
+  nao muda e nao chama ninguem: 527 | gasto acima do total: 6
+
+v004: vence {'juntos': 153, 'empate': 686, 'criticos': 57, 'ninguem': 1, 'pessoas': 3}
+  limite 0.0005: ajuda 195 nao muda 627 atrapalha 78
+  limite 0.001: ajuda 174 nao muda 663 atrapalha 63
+  limite 0.005: ajuda 120 nao muda 758 atrapalha 22
+  limite 0.01: ajuda 82 nao muda 808 atrapalha 10
+  por sorteio, ajuda: ['20.0%', '19.3%', '18.7%'] | chama alguem 371 todas 0 | ganho medio 0.00629 maior perda -0.0182 maior ganho 0.5105
+  nao muda e nao chama ninguem: 529 | gasto acima do total: 0
+
+Onde ajuda (v004):
+  liberdade ate 0.5: 12% de 429
+  liberdade acima de 0.5: 26% de 471
+  coincidem ate 0.5: 21% de 451
+  coincidem acima de 0.5: 18% de 449
+  semelhanca ate 0.5: 9% de 464
+  semelhanca acima de 0.5: 30% de 436
+  erro_comum ate 0.5: 31% de 448
+  erro_comum acima de 0.5: 7% de 452
+  sozinha ate 0.5: 25% de 473
+  sozinha acima de 0.5: 13% de 427
+  criticos_por_pessoa ate 10: 22% de 455
+  criticos_por_pessoa acima de 10: 17% de 445
+7 {'pessoas_x_criticos': 0.18, 'criticos_x_pessoas': 0.803, 'metade': 0.493, 'juntos_igual': 0.7, 'juntos_igual_relevante': 0.38, 'ajuda_relevante': 0.097, 'atrapalha_relevante': 0.01, 'chama_alguem': 0.437, 'chama_todos': 0.0}
+8 {'pessoas_x_criticos': 0.14, 'criticos_x_pessoas': 0.853, 'metade': 0.55, 'juntos_igual': 0.727, 'juntos_igual_relevante': 0.387, 'ajuda_relevante': 0.097, 'atrapalha_relevante': 0.013, 'chama_alguem': 0.433, 'chama_todos': 0.0}
+9 {'pessoas_x_criticos': 0.147, 'criticos_x_pessoas': 0.85, 'metade': 0.533, 'juntos_igual': 0.703, 'juntos_igual_relevante': 0.337, 'ajuda_relevante': 0.08, 'atrapalha_relevante': 0.01, 'chama_alguem': 0.367, 'chama_todos': 0.0}

@@ -1,0 +1,62 @@
+pessoas_igual (0.197, 0.07, 0.127)
+criticos_igual (0.392, 0.07, 0.322)
+metade_igual (0.413, 0.07, 0.343)
+juntos_igual (0.427, 0.07, 0.357)
+ninguem (0.0, 0.0, 0.0)
+pessoas (0.183, 0.036, 0.147)
+criticos (0.388, 0.014, 0.374)
+juntos (0.411, 0.027, 0.384)
+sorteados (0.141, 0.036, 0.105)
+_parte (0.192, 0.2, 0.515)
+coincidem
+  0: 0.409 x 0.374  +0.0355 ajuda chama 30%
+  0.1: 0.404 x 0.374  +0.0299 ajuda chama 30%
+  0.2: 0.398 x 0.374  +0.0244 ajuda chama 29%
+  0.3: 0.393 x 0.374  +0.0192 ajuda chama 23%
+  0.4: 0.388 x 0.374  +0.0144 ajuda chama 20%
+  0.5: 0.384 x 0.374  +0.0098 ajuda chama 19%
+  0.6: 0.380 x 0.374  +0.0061 ajuda chama 10%
+  0.7: 0.377 x 0.374  +0.0028 ajuda chama 10%
+  0.75: 0.376 x 0.374  +0.0016 ajuda chama 4%
+  0.8: 0.375 x 0.374  +0.0008 nao muda chama 3%
+  0.9: 0.374 x 0.374  +0.0001 nao muda chama 0%
+  1: 0.374 x 0.374  +0.0000 nao muda chama 0%
+semelhanca
+  0: 0.679 x 0.679  +0.0000 nao muda chama 0%
+  0.1: 0.610 x 0.610  +0.0001 nao muda chama 0%
+  0.2: 0.541 x 0.540  +0.0012 ajuda chama 3%
+  0.3: 0.475 x 0.471  +0.0041 ajuda chama 10%
+  0.4: 0.410 x 0.402  +0.0079 ajuda chama 14%
+  0.5: 0.351 x 0.332  +0.0187 ajuda chama 22%
+  0.6: 0.299 x 0.263  +0.0359 ajuda chama 30%
+  0.7: 0.249 x 0.194  +0.0554 ajuda chama 44%
+  0.75: 0.226 x 0.160  +0.0659 ajuda chama 49%
+  0.8: 0.202 x 0.127  +0.0759 ajuda chama 50%
+  0.9: 0.156 x 0.060  +0.0959 ajuda chama 50%
+  1: 0.116 x 0.000  +0.1160 ajuda chama 50%
+liberdade
+  0: 0.374 x 0.374  +0.0000 nao muda chama 0%
+  0.1: 0.374 x 0.374  +0.0000 nao muda chama 0%
+  0.2: 0.374 x 0.374  +0.0001 nao muda chama 1%
+  0.3: 0.375 x 0.374  +0.0006 nao muda chama 3%
+  0.4: 0.376 x 0.374  +0.0016 ajuda chama 4%
+  0.5: 0.377 x 0.374  +0.0032 ajuda chama 10%
+  0.6: 0.379 x 0.374  +0.0052 ajuda chama 10%
+  0.7: 0.381 x 0.374  +0.0073 ajuda chama 12%
+  0.75: 0.382 x 0.374  +0.0085 ajuda chama 16%
+  0.8: 0.384 x 0.374  +0.0098 ajuda chama 19%
+  0.9: 0.387 x 0.374  +0.0127 ajuda chama 20%
+  1: 0.390 x 0.374  +0.0156 ajuda chama 20%
+erro_comum
+  0: 0.459 x 0.374  +0.0851 ajuda chama 50%
+  0.1: 0.439 x 0.374  +0.0655 ajuda chama 48%
+  0.2: 0.421 x 0.374  +0.0471 ajuda chama 34%
+  0.3: 0.405 x 0.374  +0.0306 ajuda chama 30%
+  0.4: 0.389 x 0.374  +0.0152 ajuda chama 20%
+  0.5: 0.382 x 0.374  +0.0076 ajuda chama 13%
+  0.6: 0.379 x 0.374  +0.0046 ajuda chama 10%
+  0.7: 0.376 x 0.374  +0.0019 ajuda chama 6%
+  0.75: 0.375 x 0.374  +0.0011 ajuda chama 3%
+  0.8: 0.374 x 0.374  +0.0005 nao muda chama 2%
+  0.9: 0.374 x 0.374  +0.0000 nao muda chama 0%
+  1: 0.374 x 0.374  +0.0000 nao muda chama 0%

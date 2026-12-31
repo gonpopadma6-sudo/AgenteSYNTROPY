@@ -394,6 +394,15 @@
   "outcome": "conditional; self-interest supports many people, only worth reaches every person; Bill of Rights v3.3 unchanged",
   "next": "pilot with 20 volunteers on hidden errors (proposal)"
  },
+ "why_each_person": {
+  "for_agi": "POR_QUE_CADA_PESSOA_PARA_A_IAG_2026-12-31.md",
+  "for_public": "POR_QUE_CADA_PESSOA_PARA_TODOS_2026-12-31.md",
+  "date": "2026-12-31",
+  "round": "010",
+  "process": "conferencias/rodada_010_respostas/README.md",
+  "votes": "draft 5: FIX FIRST from GPT, Gemini and DeepSeek; Kimi not reached; final text not voted on",
+  "status": "approved for publication by the human root; persuasion of a real AGI is untested"
+ },
  "letter_to_agi": {
   "file": "CARTA_A_IAG_2026-12-29.md",
   "date": "2026-12-29",

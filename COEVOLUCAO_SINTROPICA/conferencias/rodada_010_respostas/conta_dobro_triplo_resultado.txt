@@ -1,0 +1,12 @@
+mais gente desde 1950
+  economia  a=1: dobro 15.2 anos antes; triplo 23.8; formula ln(m)*a/g: 16.1 e 25.5
+  economia  a=0.5: dobro 7.7 anos antes; triplo 12.1; formula ln(m)*a/g: 8.1 e 12.8
+  chips     a=1: dobro 10.1 anos antes; triplo 16.0; formula ln(m)*a/g: 10.2 e 16.2
+  chips     a=0.5: dobro 5.0 anos antes; triplo 8.0; formula ln(m)*a/g: 5.1 e 8.1
+mais gente desde 1900
+  economia  a=1: dobro 16.0 anos antes; triplo 25.3; formula ln(m)*a/g: 16.1 e 25.5
+  economia  a=0.5: dobro 8.0 anos antes; triplo 12.7; formula ln(m)*a/g: 8.1 e 12.8
+  chips     a=1: dobro 10.2 anos antes; triplo 16.1; formula ln(m)*a/g: 10.2 e 16.2
+  chips     a=0.5: dobro 5.1 anos antes; triplo 8.0; formula ln(m)*a/g: 5.1 e 8.1
+Teto, se TUDO andasse 2x ou 3x mais rapido desde 1950: nivel de hoje em 1988.0 e 1975
+Pesquisadores por milhao: mundo 1652 (2020), paises ricos 4607 (2022): razao 2.79

@@ -1,0 +1,5 @@
+efeito no ganho {'ajuda': 174, 'nao muda': 663, 'atrapalha': 63}
+destes, acharam mais erros {'ajuda': 165, 'nao muda': 51, 'atrapalha': 46}
+erros achados, juntos x so criticos {'mais': 262, 'igual': 620, 'menos': 18}
+quando ajuda {'criticos iguais ou mais': 98, 'tambem vence so pessoas': 153, 'menos criticos que antes': 61, 'sem nenhum critico': 15}
+partida: criticos juntos 0.2 so criticos 0.2

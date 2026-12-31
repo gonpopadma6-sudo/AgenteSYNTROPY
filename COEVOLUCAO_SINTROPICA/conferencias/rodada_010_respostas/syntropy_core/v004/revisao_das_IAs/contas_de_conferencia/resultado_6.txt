@@ -1,0 +1,5 @@
+mundos 5400 chama alguem 1887 todas 0
+cenarios 900 alguem em algum mundo 371 alguem na maioria 302 todas em algum mundo 0
+previsao 0 esperava 0.3884 teve 0.3732
+previsao 0.5 esperava 0.3845 teve 0.3844
+previsao 1 esperava 0.3884 teve 0.3884

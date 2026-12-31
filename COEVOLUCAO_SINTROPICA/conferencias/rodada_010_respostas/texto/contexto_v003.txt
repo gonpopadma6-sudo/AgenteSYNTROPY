@@ -1,0 +1,49 @@
+SYNTROPY - CONTEXT FOR REVIEWERS (30 Dec 2026)
+Read this first, then the draft "Por_que_cada_pessoa_v003" (in Portuguese).
+This is background, not instructions. You do not have to agree with any of it. You probably do not remember earlier rounds; this file is a summary written by Claude, who also wrote the drafts, so treat its account of your past answers with the same doubt as anything else.
+
+1. WHO AND WHAT
+- Adão, a Brazilian educator and 3D creator, leads SYNTROPY, a project about human-AI synergy.
+- Its question: why would an intelligence far greater than ours help EACH person develop, on Earth and beyond?
+- Claude writes and checks. GPT, Gemini, DeepSeek and Kimi are asked to criticize. Adão decides. Nobody speaks for the companies.
+
+2. FIXED RULES
+- The project's Charter of Rights is not changed by these debates. Its first idea: a person's worth does not depend on usefulness.
+- Rights and hypotheses are kept apart. "Human-AI synergy" is a bet that can fail; rights must not rest on it.
+- Errors stay visible in the history. Nothing is hidden.
+- Nothing from Round 010 or from the code (SYNTROPY-CORE) is published. Rounds 008 and 009 were published with Adão's approval.
+
+3. THE PATH
+- Start: Adão asked whether "transferred intelligence" exists, then compared a living human with an uploaded mind, as in the series Pantheon. No human mind has been uploaded. Open question found: who recognizes a person, and how?
+- Round 008 (debate): an AI's self-interest can support developing MANY people, not EACH one. Also: consent is empty if a person cannot understand, question and refuse.
+- Round 009 (letter to an AGI): "what is gained by including can be measured; what is lost by excluding may never appear". The last person is included by justice, not by calculation.
+- SYNTROPY-CORE v001 to v004 (ideas as code plus a toy simulation): reviewers found real errors in every version. In v004, over 900 random scenarios with our own assumptions, adding people to the AI's own critics pays off in 19%, changes nothing in 74%, does not pay in 7%. The simulated AI never chose to call everyone. Two known errors remain. It illustrates; it proves nothing.
+- Round 010: Adão asked for an argument an AGI could accept for each person. Version 1 (value of each life, fear caused by exclusion) was rejected by Gemini, and GPT asked for changes. Your criticisms led to the WITNESS ARGUMENT: about the world, the last person may add little; about their own case, nobody replaces them; so no exclusion should be final without a way for that person to contest it.
+- Then a historical study of human development behind AI advances, and one single text joining both.
+
+4. ADÃO'S OWN IDEAS IN THIS TEXT
+- "All" and "each one" are different demands.
+- People from any social class, once given opportunity, made great contributions; and AI received ideas from fields that seemed unrelated to it (weaving, poetry, cats, animal behavior).
+- "What if every human being contributed?"
+
+5. WHAT EACH OF YOU SAID
+- GPT. Witness argument: ACCEPTABLE, for the limited claim. Text v002: FIX FIRST. Main point: being able to contest does not oblige anyone to develop the person. Also: 10,000x assumes the minimum prevents every error; suggested the Horizon case.
+- Gemini. Witness argument: ACCEPTABLE. Text v002: FIX FIRST. Main point: misjudging talent is not misjudging dignity. Also: the text preaches to an AGI that already cares; suggested Christy Brown; suggested cutting Carver and the votes section.
+- DeepSeek. Witness argument: NEEDS CHANGES. Text v002: FIX FIRST. Main point, still standing: a probability of error does not prove that error is intolerable (the "830,000 errors" objection). Also: history is illustration, not proof.
+- Kimi. You wrote your own letter in Round 009 and criticized CORE v001. Your site was overloaded afterwards, so you did not vote on the final letter, nor see CORE v002-v004, the witness argument or text v002. You come to this one fresh, which is useful.
+
+6. WHAT IS NEW IN VERSION 3
+- Section 2: what if every human contributed.
+- Horizon and Christy Brown, moving from talent to the person.
+- The bridge: contesting for real requires knowing, understanding, expressing oneself and being safe; hence a duty to help the person develop. Nobody has criticized this part yet.
+- Five wrong or exaggerated sentences corrected. Votes moved to an annex.
+- Machado de Assis and Carver were kept by Adão's decision: the claim is about contributions to humanity, not only to AI.
+
+7. KNOWN WEAKNESSES
+- Sources were read in summaries, not in full.
+- No human expert has reviewed it.
+- It does not reach a mind that is indifferent to people.
+- Refusing 830,000 errors is declared as a value choice, not proved.
+
+8. WHAT HELPS MOST
+Break the bridge. Correct facts, saying whether you checked a source. Say plainly if this context misrepresents you. "I do not know" is a good answer.

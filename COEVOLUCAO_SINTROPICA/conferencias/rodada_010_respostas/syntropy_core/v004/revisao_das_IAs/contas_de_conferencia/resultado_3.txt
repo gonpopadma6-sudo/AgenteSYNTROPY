@@ -1,0 +1,6 @@
+empate volta para um lado PEGO ['FAIL: test_empate_nao_e_vitoria (__main__.ErrosAntigos.test_empate_nao_e_vitoria)', 'FAIL: test_se_ela_acha_tudo_sozinha (__main__.QuandoPerde.test_se_ela_acha_tudo_sozinha)', 'FAILED (failures=2)']
+sem teto PEGO ['FAIL: test_teto_de_gasto (__main__.ErrosAntigos.test_teto_de_gasto)', 'FAILED (failures=1)']
+escolha ignora criticos PEGO ['FAIL: test_fila_escolhe_o_melhor_grupo (__main__.ErrosAntigos.test_fila_escolhe_o_melhor_grupo)', 'FAIL: test_o_interesse_dela_nao_chama_todos (__main__.QuandoPerde.test_o_interesse_dela_nao_chama_todos)', 'FAIL: test_juntos_vencem_no_ponto_de_partida_por_pouco (__main__.QuandoVence.test_juntos_vencem_no_ponto_de_partida_por_pouco)', 'FAILED (failures=3)']
+fila sem rendimento menor PEGO ['FAIL: test_dependentes_ainda_podem_ajudar (__main__.ErrosAntigos.test_dependentes_ainda_podem_ajudar)', 'FAIL: test_fila_escolhe_o_melhor_grupo (__main__.ErrosAntigos.test_fila_escolhe_o_melhor_grupo)', 'FAILED (failures=2)']
+atrapalha vira nao muda PEGO ['FAIL: test_efeito_das_pessoas (__main__.ErrosAntigos.test_efeito_das_pessoas)', 'FAILED (failures=1)']
+fichas com versao antiga PEGO ['FAIL: test_versao_igual_em_todo_lugar (__main__.ErrosAntigos.test_versao_igual_em_todo_lugar)', 'FAILED (failures=1)']

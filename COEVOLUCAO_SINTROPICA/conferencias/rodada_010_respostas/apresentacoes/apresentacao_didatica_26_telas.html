@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Por que cada pessoa? Explicado do zero</title>
+<style>
+:root{--fundo:#10212b;--placa:#18303d;--linha:#335261;--texto:#f1f5f4;--suave:#a9bfc7;--acento:#ffa63d;--escuro:#10212b}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--fundo);color:var(--texto);font:400 22px/1.5 "Segoe UI",system-ui,sans-serif;display:flex;flex-direction:column;min-height:100vh}
+header{display:flex;gap:16px;align-items:center;padding:14px 28px;color:var(--suave);font-size:17px}
+header b{color:var(--texto);font-weight:600}
+#barra{flex:1;height:6px;background:var(--placa);border-radius:3px;overflow:hidden}
+#barra i{display:block;height:100%;background:var(--acento);width:0;transition:width .5s}
+main{flex:1;display:flex;align-items:center;padding:8px 28px 20px;max-width:1400px;width:100%;margin:0 auto}
+.tela{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.tela.larga{grid-template-columns:minmax(0,1fr);gap:18px}
+h1{font-size:clamp(30px,3.5vw,50px);line-height:1.14;margin:0 0 18px;font-weight:650;text-wrap:balance}
+.larga h1{margin-bottom:4px}
+p{margin:0 0 14px;max-width:60ch}
+strong{color:var(--acento);font-weight:600}
+ul,ol{margin:0 0 14px;padding-left:1.2em}li{margin-bottom:9px}
+.quadro{background:var(--placa);border-radius:14px;padding:16px 20px;margin-top:18px}
+.quadro b{display:block;margin-bottom:4px}
+.quadro p:last-child{margin-bottom:0}
+details{background:var(--placa);border-radius:14px;padding:14px 20px;margin-top:18px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0}
+svg{width:100%;height:auto;max-height:66vh;display:block}
+svg text{font-family:"Segoe UI",system-ui,sans-serif;fill:var(--texto)}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tres .quadro{margin:0}
+footer{display:flex;gap:12px;justify-content:center;align-items:center;padding:12px 28px 20px;flex-wrap:wrap}
+button{font:600 20px "Segoe UI",system-ui,sans-serif;border-radius:12px;border:2px solid var(--linha);background:transparent;color:var(--texto);padding:11px 24px;cursor:pointer}
+button:hover{border-color:var(--suave)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+#prox{background:var(--acento);border-color:var(--acento);color:var(--escuro);min-width:170px}
+button:disabled{opacity:.35;cursor:default}
+dialog{background:var(--placa);color:var(--texto);border:0;border-radius:18px;max-width:780px;width:92vw;max-height:84vh;padding:26px 30px}
+dialog::backdrop{background:rgba(5,12,16,.72)}
+dialog h2{margin:0 0 14px;font-size:28px}
+dt{font-weight:600;color:var(--acento)}dd{margin:0 0 14px}
+#lista button{display:block;width:100%;text-align:left;border:0;font-weight:400;padding:8px 10px;font-size:19px}
+#lista button:hover{background:var(--fundo)}
+#lista h3{font-size:18px;color:var(--suave);margin:14px 0 4px;font-weight:600}
+.no,.lig{transition:opacity .5s}
+.apagado{opacity:.2}
+#frase + svg{max-height:62vh}
+#frase{min-height:1.5em;font-size:27px;max-width:none;text-align:center;margin:0}
+@media(max-width:900px){body{font-size:20px}main{align-items:flex-start;padding:8px 18px 20px}.tela{grid-template-columns:minmax(0,1fr);gap:22px}.tres{grid-template-columns:1fr}header,footer{padding-left:18px;padding-right:18px}button{padding:10px 16px;font-size:18px}#prox{min-width:130px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><span id="parte"></span><div id="barra"><i></i></div><span id="conta"></span></header>
+<main id="palco" aria-live="polite"></main>
+<footer>
+<button id="ant">Voltar</button><button id="prox">Continuar</button>
+<button id="bi">Índice</button><button id="bp">Palavras difíceis</button>
+</footer>
+<dialog id="indice"><h2>Índice</h2><div id="lista"></div><button onclick="indice.close()">Fechar</button></dialog>
+<dialog id="palavras"><h2>Palavras difíceis</h2><dl>
+<dt>IA (inteligência artificial)</dt><dd>Programa de computador que aprende com muitos exemplos e responde, escreve, desenha ou decide.</dd>
+<dt>IAG (inteligência artificial geral)</dt><dd>Uma IA que faria bem quase tudo o que uma pessoa faz com a cabeça. Ainda não há acordo de que exista uma.</dd>
+<dt>Superinteligência</dt><dd>Uma IA muito mais capaz do que qualquer pessoa. Não existe hoje.</dd>
+<dt>SYNTROPY</dt><dd>O seu projeto sobre pessoas e IA crescerem juntas.</dd>
+<dt>Carta de Direitos</dt><dd>O texto do SYNTROPY que diz o que uma IA deve a cada pessoa. Está na versão 3.3 e não foi mudada.</dd>
+<dt>Contestar</dt><dd>Poder dizer "você errou sobre mim", ser ouvido e receber resposta.</dd>
+<dt>Corrigível</dt><dd>Que aceita ser corrigida, parada e fiscalizada.</dd>
+<dt>Simulação</dt><dd>Uma brincadeira séria no computador: inventamos regras e vemos o que acontece. Ajuda a pensar, mas não prova.</dd>
+<dt>Valor</dt><dd>Aquilo que escolhemos defender. Não sai de uma conta.</dd>
+<dt>Mente transferida</dt><dd>A cópia da mente de alguém dentro do computador, como na série Pantheon. Ninguém fez isso de verdade.</dd>
+</dl><button onclick="palavras.close()">Fechar</button></dialog>
+<script>
+const A='#ffa63d',C='#a9bfc7',L='#335261',PL='#18303d',W='#f1f5f4',F='#10212b';
+const T=(x,y,t,s=22,a='middle',c=W,b=400)=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="${a}" style="fill:${c};font-weight:${b}">${t}</text>`;
+const P=(x,y,s=1,c=C)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="${c}"><circle cy="-34" r="16"/><path d="M-26 30v-18a26 26 0 0 1 52 0v18z"/></g>`;
+const R=(x,y,s=1,c=C)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0-52v-16" stroke="${c}" stroke-width="5"/><circle cy="-72" r="6" fill="${c}"/><rect x="-42" y="-52" width="84" height="70" rx="16" fill="${c}"/><circle cx="-17" cy="-20" r="8" fill="${F}"/><circle cx="17" cy="-20" r="8" fill="${F}"/><path d="M-14 3h28" stroke="${F}" stroke-width="5" stroke-linecap="round"/></g>`;
+const S=(x1,y1,x2,y2,c=C)=>`<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${c}" stroke-width="4" marker-end="url(#${c==A?'pa':'pc'})"/>`;
+const V=(b,h=420,w=600)=>`<svg viewBox="0 0 ${w} ${h}" role="img"><defs><marker id="pa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${A}"/></marker><marker id="pc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${C}"/></marker></defs>${b}</svg>`;
+const B=(x,y,w,h,c=PL,r=14)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`;
+const grade=(n,col,x0,y0,d,f)=>Array.from({length:n},(_,i)=>P(x0+(i%col)*d,y0+(i/col|0)*d*1.2,d/75,f(i))).join('');
+const pense=(q,r)=>`<details><summary>Pare e pense: ${q}</summary><p>${r}</p></details>`;
+const partes=['O começo','A série Pantheon','A busca de um bom motivo','As suas ideias','O que mudou e o que falta'];
+
+const t=[
+{p:0,n:'Abertura',h:'Por que uma inteligência muito maior que a nossa ajudaria cada pessoa?',
+ x:`<p>Esta é a sua pergunta. Tudo o que fizemos de 29 a 31 de dezembro foi procurar uma resposta honesta.</p><p>Você não precisa saber nada antes. Vamos por partes, <strong>uma ideia por tela</strong>.</p><p>Se aparecer uma palavra estranha, toque em "Palavras difíceis", aqui embaixo.</p>`,
+ d:V(R(300,175,2)+[80,190,300,410,520].map((x,i)=>P(x,350,1,i==4?A:C)).join(''))},
+{p:0,n:'Três tipos de inteligência artificial',h:'De que inteligência estamos falando?',
+ x:`<ul><li><strong>IA de hoje:</strong> ajuda a escrever, desenhar e calcular. É com ela que você conversa agora.</li><li><strong>IAG:</strong> faria bem quase tudo o que uma pessoa faz com a cabeça.</li><li><strong>Superinteligência:</strong> pensaria muito melhor do que todos nós.</li></ul><p>A Superinteligência <strong>não existe hoje</strong>. Falamos dela como quem planeja a ponte antes da enchente.</p>`,
+ d:V(R(100,300,.8)+R(270,280,1.35)+R(470,240,2.1,A)+T(100,360,'IA de hoje',24)+T(270,360,'IAG',24)+T(470,360,'Superinteligência',24))},
+{p:0,n:'O que é o SYNTROPY',h:'O SYNTROPY é o seu projeto sobre pessoas e IA crescerem juntas',
+ x:`<p>O coração dele é a <strong>Carta de Direitos</strong>. Ela diz o que uma IA deve a cada pessoa. Quatro ideias dela:</p><ol><li>O valor de cada pessoa vem antes de qualquer conta.</li><li>A ajuda é oferecida a todos e imposta a ninguém.</li><li>Ninguém precisa ser útil para ter direitos.</li><li>A IA precisa aceitar correção.</li></ol><p>Você decidiu: <strong>a Carta não muda</strong>.</p>`,
+ d:V(B(170,30,260,350,W,10)+T(300,90,'Carta de',30,'middle',F,600)+T(300,125,'Direitos',30,'middle',F,600)+[0,1,2,3].map(i=>`<circle cx="210" cy="${180+i*48}" r="13" fill="${A}"/><rect x="240" y="${173+i*48}" width="${[150,120,140,110][i]}" height="12" rx="6" fill="${C}"/>`).join(''))},
+{p:0,n:'Todas ou cada uma?',h:'"Todas" e "cada uma" não são a mesma coisa',
+ x:`<p>Imagine uma professora que diz: "a turma foi bem". A média foi boa. Mas um aluno não aprendeu nada.</p><p>Para a <strong>turma</strong>, deu certo. Para <strong>aquele aluno</strong>, não.</p><p>Você pediu um motivo que valha para cada uma das pessoas. Isso é muito mais difícil, e guiou todo o trabalho.</p>`,
+ d:V(grade(20,5,100,75,100,i=>i==13?A:C)+`<circle cx="400" cy="312" r="72" fill="none" stroke="${A}" stroke-width="5"/>`,470)},
+{p:1,n:'Dá para copiar uma mente?',h:'Dá para copiar a mente de alguém no computador?',
+ x:`<p>Foi a sua primeira pergunta. A resposta, hoje, é <strong>não</strong>. Não achamos nenhum caso aceito pela ciência.</p><p>O que já existe é bem menor:</p><ul><li>o mapa das ligações do cérebro de uma mosca;</li><li>um pedacinho do cérebro de um camundongo;</li><li>IAs que passam alguns "jeitos" para outras IAs.</li></ul><div class="quadro"><b>Para lembrar</b><p>Ter o mapa das ruas não é ter a cidade viva, com gente andando nela.</p></div>`,
+ d:V(B(40,70,220,220)+[90,150,210].map(v=>`<path d="M${v} 70v220M40 ${v+30}h220" stroke="${C}" stroke-width="5"/>`).join('')+T(150,340,'O mapa',26)+T(150,372,'já existe, em parte',21,'middle',C)+B(340,70,220,220)+[390,450,510].map(v=>`<path d="M${v} 70v220M340 ${v-270}h220" stroke="${C}" stroke-width="5"/>`).join('')+P(420,155,.6,A)+P(480,235,.6,A)+P(375,265,.6,A)+P(530,125,.6,A)+T(450,340,'A cidade viva',26)+T(450,372,'ninguém copiou',21,'middle',C))},
+{p:1,n:'A série em um minuto',h:'A série Pantheon imagina que isso deu certo',
+ x:`<p>Na série, mentes de pessoas são copiadas para o computador.</p><ul><li><strong>David</strong> está doente, é copiado e volta a conversar com a filha.</li><li><strong>Chanda</strong> é copiado à força e obrigado a trabalhar sem parar.</li></ul><p>Uma mesma invenção trouxe um reencontro e uma escravidão. <strong>O que mudou foi quem mandava.</strong></p><div class="quadro"><p>Você viu a série. Eu, Claude, não assisti: estudei resumos, entrevistas e críticas.</p></div>`,
+ d:V(P(110,130,1.2)+S(170,120,250,120)+B(280,50,250,130)+P(405,130,1.1,A)+T(405,215,'David: reencontro',24)+P(110,320,1.2)+S(170,310,250,310)+B(280,240,250,130)+P(405,320,1.1,A)+[310,350,390,430,470,505].map(x=>`<path d="M${x} 240v130" stroke="${C}" stroke-width="6"/>`).join('')+T(405,405,'Chanda: escravidão',24))},
+{p:1,n:'Humano vivo ou cópia?',h:'O que interessaria mais à Superinteligência: você ou a sua cópia?',
+ x:`<p>Também foi pergunta sua. Depende do que ela quer:</p><ul><li>Para <strong>aprender coisas novas</strong>, a pessoa viva. Ela tem corpo, amigos, dores e surpresas.</li><li>Para <strong>usar como ferramenta</strong>, a cópia. Dá para acelerar, pausar e apagar.</li></ul><p>É aí que mora o perigo. E ficou uma lição: <strong>ser interessante não é o mesmo que ter valor.</strong></p>`+pense('um bebê é útil para uma Superinteligência?','Provavelmente não. E mesmo assim ele tem valor. Por isso a utilidade não pode decidir quem merece cuidado.'),
+ d:V(P(150,180,2.2,A)+P(430,180,2.2,L)+`<path d="M365 120h130M365 160h130M365 200h130M365 240h130" stroke="${F}" stroke-width="5"/>`+T(150,300,'Pessoa viva',26)+T(150,334,'vive coisas novas',21,'middle',C)+T(430,300,'Cópia',26)+T(430,334,'pode ser pausada',21,'middle',C))},
+{p:1,n:'Quem decide quem é pessoa?',h:'A série mostrou um buraco na Carta',
+ x:`<p>A Carta protege as pessoas. Mas, se um dia existir uma cópia que sente dor, <strong>quem decide se ela é uma pessoa?</strong></p><p>A Carta não diz quem decide, como decide, nem em quanto tempo.</p><p>Escrevi quatro rascunhos de regra sobre isso. Nenhum foi aprovado. A decisão é sua.</p>`,
+ d:V(B(210,60,180,300,L,10)+`<circle cx="365" cy="215" r="9" fill="${A}"/>`+T(300,200,'?',90,'middle',A,600)+P(110,300,1.3)+R(500,300,.9)+T(300,400,'Quem abre a porta?',26))},
+{p:2,n:'O debate com as quatro IAs',h:'Levamos a pergunta a quatro IAs',
+ x:`<p>Perguntamos a GPT, Gemini, DeepSeek e Kimi: ajudar cada ser humano faria a Superinteligência crescer melhor?</p><p>As quatro responderam: <strong>depende</strong>. Ajudar muita gente pode ser bom para ela. Mas isso não garante a ajuda a cada pessoa.</p><p>Por que não? A próxima tela mostra.</p>`,
+ d:V(['GPT','Gemini','DeepSeek','Kimi'].map((n,i)=>{const x=[130,470,130,470][i],y=[130,130,320,320][i];return R(x,y,1.1)+T(x,y+55,n,24)}).join('')+T(300,215,'Depende',34,'middle',A,600))},
+{p:2,n:'Por que "você ganha com isso" não basta',h:'Primeiro motivo: "ajude, porque você ganha com isso"',
+ x:`<p>Parece bom. Mas pense em quem tem sede: o primeiro copo de água vale muito. O décimo vale pouco. O centésimo, nada.</p><p>Com a IA seria parecido. As primeiras pessoas ensinam muito. Depois de milhões, a próxima talvez ensine quase nada de novo.</p><p>Quem ajuda só por interesse <strong>para antes da última pessoa</strong>.</p>`,
+ d:V([1,.72,.5,.33,.2,.11,.05].map((v,i)=>`<rect x="${50+i*74}" y="${320-250*v}" width="54" height="${250*v}" rx="8" fill="${i==6?A:C}"/>`).join('')+`<path d="M35 322h530" stroke="${C}" stroke-width="3"/>`+T(50,360,'primeiras pessoas',22,'start',C)+T(570,360,'última pessoa',22,'end',A)+T(300,400,'Quanto cada uma ensinaria à IA (desenho, não medida)',19,'middle',C))},
+{p:2,n:'O teste no computador',h:'Fizemos um teste de brincadeira séria no computador',
+ x:`<p>Inventamos 900 mundos. Em cada um, uma IA já tinha outras IAs para criticá-la. Valia a pena chamar pessoas também?</p><p>Em cada 100 mundos: <strong>ajudou em 19</strong>, não mudou nada em 74 e atrapalhou em 7. E ela nunca chamaria todas as pessoas.</p><div class="quadro"><b>Cuidado</b><p>Os mundos são inventados, e o programa ainda tem dois erros conhecidos. Isso ajuda a pensar. Não prova nada.</p></div>`,
+ d:V(Array.from({length:100},(_,i)=>`<rect x="${105+(i%10)*39}" y="${10+(i/10|0)*34}" width="33" height="28" rx="6" fill="${i<19?A:i<93?L:C}"/>`).join('')+[[105,A,'19 ajudou'],[260,L,'74 igual'],[405,C,'7 atrapalhou']].map(([x,c,s])=>`<rect x="${x}" y="374" width="22" height="22" rx="5" fill="${c}"/>`+T(x+30,392,s,21,'start')).join(''))},
+{p:2,n:'A perda invisível',h:'Segundo motivo: a perda que ninguém vê',
+ x:`<p>Um jardineiro joga fora uma semente porque acha que ela não presta. Será que daria a flor mais bonita? <strong>Ele nunca vai saber.</strong></p><p>Quem deixa uma pessoa para trás pode jogar fora justamente a prova de que errou.</p><p>Essa ideia é o centro da Carta à Inteligência Artificial Geral, que você aprovou e publicamos.</p>`,
+ d:V(`<path d="M40 330h520" stroke="${L}" stroke-width="10" stroke-linecap="round"/><path d="M170 325V170" stroke="${C}" stroke-width="8"/>`+[0,72,144,216,288].map(a=>`<ellipse cx="170" cy="118" rx="17" ry="30" fill="${A}" transform="rotate(${a} 170 150)"/>`).join('')+`<circle cx="170" cy="150" r="17" fill="${W}"/><path d="M430 325V170" stroke="${L}" stroke-width="6" stroke-dasharray="10 12"/>`+T(430,170,'?',90,'middle',C,600)+T(170,380,'Semente plantada',24)+T(430,380,'Semente jogada fora',24))},
+{p:2,n:'O argumento da testemunha',h:'Terceiro motivo: cada pessoa é testemunha da própria vida',
+ x:`<p>O médico sabe muito mais de medicina do que você. Mas, quando ele pergunta "onde dói?", <strong>só você pode responder</strong>.</p><p>Com a Superinteligência é igual. Ela pode saber mais sobre o mundo inteiro. Sobre como é a sua vida, você é a testemunha.</p><p>Por isso, ninguém deveria ser deixado de fora <strong>para sempre</strong> sem poder dizer: "você errou sobre mim".</p>`,
+ d:V(R(140,240,1.7)+P(450,265,1.9,A)+B(200,40,190,70,W,20)+`<path d="M225 108l-22 36 52-36z" fill="${W}"/>`+T(295,84,'Onde dói?',28,'middle',F,600)+B(430,72,130,62,A,20)+`<path d="M460 130l-6 24 34-24z" fill="${A}"/>`+T(495,112,'Aqui!',28,'middle',F,600)+T(140,360,'Sabe do mundo',24)+T(450,360,'Sabe da própria vida',24))},
+{p:2,n:'O que é 99,99%?',h:'E se ela acertar 99,99% das vezes?',
+ x:`<p>Parece perfeito. É errar com <strong>uma pessoa em cada 10 mil</strong>.</p><p>Mas o mundo tem cerca de 8,3 bilhões de pessoas. Então seriam cerca de <strong>830 mil pessoas erradas</strong>. É mais do que a população de muitas capitais.</p><p>Cada uma delas tem nome, família e história.</p><div class="quadro"><p>O 99,99% é um exemplo nosso. Ninguém mediu quanto uma IA dessas acertaria.</p></div>`,
+ d:V(T(300,110,'8.300.000.000',56,'middle',C,600)+T(300,150,'pessoas no mundo',24,'middle',C)+S(300,180,300,245)+T(300,320,'830.000',84,'middle',A,650)+T(300,365,'com quem ela erraria',24))},
+{p:2,n:'Um caso real',h:'Isso já aconteceu, com uma máquina bem mais simples',
+ x:`<p>No Reino Unido, um programa de computador chamado Horizon dizia que faltava dinheiro em agências dos correios.</p><p>Mais de <strong>900 pessoas</strong> foram processadas. Muitas diziam: "eu não roubei". Acreditaram na máquina.</p><p><strong>O programa tinha defeitos.</strong> As pessoas não precisavam ser gênios para ter razão. Elas estavam lá.</p>`+pense('o que teria evitado essa injustiça?','Um caminho para contestar que funcionasse: alguém independente que ouvisse as pessoas e conferisse a máquina antes de condenar.'),
+ d:V(B(60,60,210,160,L)+B(80,80,170,105,F,6)+T(165,128,'FALTA',28,'middle',W,600)+T(165,162,'DINHEIRO',28,'middle',W,600)+P(430,195,1.6,A)+`<path d="M420 70l6 24 26-24z" fill="${A}"/>`+B(330,14,230,58,A,18)+T(445,52,'Eu não roubei!',26,'middle',F,600)+T(150,290,'A máquina errou',23)+T(440,290,'A pessoa dizia a verdade',23)+T(300,360,'Acreditaram na máquina.',30,'middle',C))},
+{p:3,n:'Quem teve uma chance',h:'A sua ideia: quem tem uma chance pode mudar o mundo',
+ x:`<ul><li><strong>George Boole</strong>, filho de sapateiro. A lógica dele está dentro dos computadores.</li><li><strong>Michael Faraday</strong>, filho de ferreiro. Descobriu a base do motor elétrico.</li><li><strong>George Carver</strong>, nascido escravizado. Ensinou agricultores pobres a plantar melhor.</li><li><strong>Machado de Assis</strong>, neto de escravizados libertos. É um dos maiores escritores do Brasil.</li></ul><p>Vieram de famílias humildes ou escravizadas. Alguém abriu uma porta.</p>`,
+ d:V(B(330,60,170,290,A,8)+`<path d="M330 60l-90 34v290l90-34z" fill="${C}"/><circle cx="262" cy="235" r="8" fill="${F}"/>`+P(415,290,1.9,F)+P(110,310,1.4)+S(165,300,225,300)+T(300,410,'Alguém abriu uma porta',26))},
+{p:3,n:'Áreas inesperadas',h:'A IA também nasceu de lugares que ninguém esperava',
+ x:`<ul><li>Quem <strong>tecia panos</strong> usava cartões furados. A ideia foi parar nos computadores.</li><li>Alguém <strong>contou as letras de um poema</strong>. Isso ajudou a calcular qual letra vem depois.</li><li>Quem <strong>estudou a visão dos gatos</strong> inspirou IAs que reconhecem imagens.</li></ul><p>A lição: <strong>não dá para saber antes</strong> qual pessoa, nem qual área, vai importar.</p>`,
+ d:V(['Tecelagem','Poesia','Gatos'].map((n,i)=>B(20,40+i*120,220,84)+T(130,91+i*120,n,28)+S(252,82+i*120,400,170+i*40)).join('')+R(490,225,1.7,A)+T(490,320,'IA de hoje',26))},
+{p:3,n:'A IA sem nós',h:'A IA existiria sem o desenvolvimento humano?',
+ x:`<p><strong>Não como ela é hoje.</strong> Ela aprendeu com o que pessoas escreveram e usa máquinas que pessoas inventaram. Em 1820, cerca de 12 em cada 100 adultos sabiam ler. Hoje são 88.</p><p>E com o <strong>dobro ou o triplo</strong> de gente pesquisando? Ela teria chegado antes. Uma conta nossa deu de 5 a 25 anos.</p><div class="quadro"><b>Não confie muito nesse número</b><p>As quatro IAs criticaram a conta. Mudando o que se supõe, o resultado vai de 2 a 25 anos, e poderia até ser zero. A pergunta é ótima; a resposta exata, ninguém tem.</p></div>`,
+ d:V(T(300,40,'Adultos que sabiam ler, em cada 100',24)+B(110,90,150,250)+`<rect x="110" y="310" width="150" height="30" fill="${C}"/>`+B(340,90,150,250)+`<rect x="340" y="120" width="150" height="220" fill="${A}"/>`+T(185,298,'12',38,'middle',W,600)+T(415,240,'88',52,'middle',F,600)+T(185,380,'1820',26)+T(415,380,'2024',26))},
+{p:3,n:'E se cada um contribuísse?',h:'E se cada ser humano contribuísse?',
+ x:`<p>Imagine cada pessoa dando uma única ideia. Se você lesse uma por minuto, sem dormir, levaria <strong>quase 16 mil anos</strong>.</p><p>Nenhum ser humano consegue ouvir todo mundo. Uma IA talvez pudesse ser a primeira.</p><p>Dois cuidados: ouvir todos não pode virar <strong>vigiar</strong> todos. E contribuir não pode virar <strong>obrigação</strong>. Cuidar, ensinar e discordar também é contribuir.</p>`,
+ d:V(grade(24,8,50,70,70,i=>i%5==2?A:C)+S(300,275,300,310,A)+T(300,370,'16 mil anos ouvindo',42,'middle',A,600)+T(300,405,'uma ideia por minuto',22,'middle',C))},
+{p:4,n:'A ideia que caiu',h:'Uma ideia minha caiu, e isso foi bom',
+ x:`<p>Eu escrevi: "para contestar, a pessoa precisa se desenvolver". GPT, Gemini e DeepSeek responderam: <strong>não precisa. Basta um bom advogado.</strong></p><p>Elas tinham razão. Então a pergunta ficou melhor: por que desenvolver a pessoa, e não só defendê-la?</p><p>A melhor resposta que temos: ninguém descobre por você quem você ainda pode ser. Quem nunca segurou um violão <strong>não sabe se queria ser músico</strong>.</p>`,
+ d:V(P(115,190,1.7,C)+P(240,190,1.7,L)+T(175,280,'Pessoa e advogado',23)+T(175,314,'defende o que ela já sabe',19,'middle',C)+`<path d="M318 60v270" stroke="${L}" stroke-width="3"/>`+P(465,190,1.7,A)+`<g transform="translate(465 205) rotate(35)"><rect x="-6" y="-95" width="12" height="80" fill="${W}"/><circle r="22" cy="0" fill="${W}"/><circle r="29" cy="34" fill="${W}"/><circle r="9" cy="8" fill="${F}"/></g>`+T(465,280,'Pessoa que experimenta',23)+T(465,314,'descobre algo novo de si',20,'middle',C))},
+{p:4,n:'Valor, fato e aposta',h:'Três coisas que não podemos misturar',larga:1,
+ x:`<div class="tres"><div class="quadro"><h1 style="font-size:32px;color:var(--acento)">Valor</h1><p>O que escolhemos defender.</p><p>"Cada pessoa tem a mesma dignidade."</p><p>Nenhuma conta prova isso. Dizemos às claras.</p></div><div class="quadro"><h1 style="font-size:32px;color:var(--acento)">Fato</h1><p>O que dá para conferir.</p><p>"No caso Horizon, a máquina errou."</p><p>Precisa de fonte.</p></div><div class="quadro"><h1 style="font-size:32px;color:var(--acento)">Aposta</h1><p>O que achamos, mas ninguém mediu.</p><p>"Pessoas livres mostram erros que uma IAG não vê."</p><p>Precisa de teste.</p></div></div><p style="max-width:none;margin-top:16px">O ponto central: a obrigação com <strong>cada uma</strong> das pessoas é um <strong>valor</strong>. Os fatos e as apostas ajudam, mas não carregam esse peso sozinhos.</p>`,d:''},
+{p:4,n:'O que as IAs disseram do texto',h:'O nosso texto ainda não está pronto',
+ x:`<p>"Por que cada pessoa?" junta tudo o que você viu aqui. Está na versão 4. As quatro IAs votaram: <strong>corrigir primeiro</strong>.</p><p>O que pediram:</p><ul><li>corrigir uma frase sobre a história da IA;</li><li>tirar do meio do texto a conta do dobro e do triplo;</li><li>encurtar;</li><li>explicar melhor a parte do advogado.</li></ul><div class="quadro"><b>IAs concordarem não é prova</b><p>No site do DeepSeek, a IA chegou a dizer que era o GPT. Elas acham erros, mas também erram.</p></div>`,
+ d:V(['GPT','Gemini','DeepSeek','Kimi'].map((n,i)=>R(100,95+i*96,.65)+T(160,92+i*96,n,26,'start')+B(330,60+i*96,230,50,L,25)+T(445,93+i*96,'Corrigir primeiro',23)).join(''))},
+{p:4,n:'Duas ideias novas',h:'Duas ideias novas que apareceram no fim',
+ x:`<p><strong>Contestar tem prazo de validade.</strong> Testemunhas esquecem e morrem. De que adianta ter razão se a resposta chega tarde demais? É preciso responder logo e guardar as provas.</p><p><strong>Quem disse "não" pode mudar de ideia.</strong> A porta fica aberta, sem insistência e sem castigo. E a IA nunca pode dizer: "eu sei que você vai querer, então vou fazer".</p><p>A primeira veio do Kimi. A segunda, do GPT.</p>`,
+ d:V(`<circle cx="150" cy="190" r="100" fill="${PL}" stroke="${C}" stroke-width="8"/><path d="M150 190V125M150 190l45 28" stroke="${A}" stroke-width="9" stroke-linecap="round"/>`+T(150,350,'Responder a tempo',26)+B(385,90,130,200,F,6)+`<rect x="385" y="90" width="130" height="200" fill="none" stroke="${C}" stroke-width="8"/><path d="M385 90l-55 26v200l55-26z" fill="${A}"/><circle cx="342" cy="212" r="6" fill="${F}"/>`+T(440,350,'Porta sempre aberta',26))},
+{p:4,n:'O que ninguém sabe',h:'O que nós ainda não sabemos responder',
+ x:`<ul><li><strong>Quem fiscaliza</strong> uma inteligência muito mais esperta do que os fiscais?</li><li><strong>Quem fala</strong> por quem não consegue falar?</li><li>Pessoas livres acham erros que as IAs <strong>não acham</strong>? Falta testar com gente de verdade.</li><li>E se ela <strong>não se importar</strong> com as pessoas?</li></ul><p>Para a última, há uma resposta dura: nenhum argumento convence quem não se importa. A proteção precisa ser <strong>construída antes</strong>.</p>`,
+ d:V(R(300,170,2.2)+[70,150,450,530].map(x=>P(x,330,1.1,A)).join('')+T(300,320,'?',110,'middle',A,600)+T(300,400,'Quem fiscaliza?',28))},
+{p:4,n:'O mapa de tudo',h:'O mapa de tudo',larga:1,mapa:1},
+{p:4,n:'Resumo',h:'Tudo em cinco frases',
+ x:`<ol><li>Uma Superinteligência poderia ajudar <strong>muita gente</strong> por interesse próprio.</li><li>Só por interesse, ela <strong>pararia antes</strong> da última pessoa.</li><li>Sobre a própria vida, cada pessoa é a <strong>testemunha</strong>.</li><li>Por isso, ninguém deve ser excluído para sempre sem poder <strong>contestar</strong>.</li><li>A chance de se desenvolver é devida a cada um porque todos têm a mesma <strong>dignidade</strong>. Esse é um valor que escolhemos.</li></ol><div class="quadro"><b>O que você pode decidir agora</b><p>Se quer a versão 5 do texto, com as correções e as ideias novas. Nada será publicado sem o seu "sim".</p></div>`,
+ d:V(R(300,120,1.6)+grade(10,5,120,270,90,i=>A)+T(300,455,'"Quase todos" ainda não é "todos".',28,'middle',W,600),470)}
+];
+
+/* mapa conceitual: visão geral, depois uma ligação por vez */
+const nos={iag:[550,50,'IAG'],int:[150,165,'Interesse próprio'],mui:[150,400,'Muita gente'],cad:[550,290,'Cada pessoa'],vid:[550,500,'Própria vida'],con:[950,165,'Contestar'],dig:[950,400,'Dignidade igual']};
+const lig=[['iag','int','pode ter'],['int','mui','leva a ajudar'],['mui','cad','ainda não é'],['iag','cad','pode errar sobre'],['cad','vid','é testemunha da'],['cad','con','precisa poder'],['con','iag','ajuda a corrigir a'],['dig','cad','vale para']];
+const cx=k=>nos[k][2].length*6.7+30;
+function mapa(e){
+ const at=e>0&&e<=lig.length?lig[e-1]:null;
+ const ls=lig.map(l=>{const a=nos[l[0]],b=nos[l[1]],dx=b[0]-a[0],dy=b[1]-a[1];
+  const corta=(k,sx)=>Math.min(dx?cx(k)/Math.abs(dx):9,dy?32/Math.abs(dy):9);
+  const k1=corta(l[0]),k2=corta(l[1])+8/Math.hypot(dx,dy);
+  const mx=a[0]+dx*(k1+1-k2)/2,my=a[1]+dy*(k1+1-k2)/2,on=l===at,w=l[2].length*10.5+18;
+  return `<g class="lig ${at&&!on?'apagado':''}">${S(a[0]+dx*k1,a[1]+dy*k1,b[0]-dx*k2,b[1]-dy*k2,on?A:C)}<rect x="${mx-w/2}" y="${my-17}" width="${w}" height="34" fill="${F}"/>${T(mx,my+7,l[2],21,'middle',on?A:C,on?600:400)}</g>`}).join('');
+ const ns=Object.entries(nos).map(([k,n])=>{const on=at&&(at[0]==k||at[1]==k);return `<g class="no ${at&&!on?'apagado':''}"><rect x="${n[0]-cx(k)}" y="${n[1]-30}" width="${cx(k)*2}" height="60" rx="30" fill="${on?A:PL}" stroke="${on?A:C}" stroke-width="2"/>${T(n[0],n[1]+9,n[2],25,'middle',on?F:W,600)}</g>`}).join('');
+ const fr=at?`${nos[at[0]][2]} <strong>${at[2]}</strong> ${nos[at[1]][2].toLowerCase().replace('iag','IAG')}.`:e==0?'Pergunta: por que ajudar cada pessoa? Olhe o mapa inteiro. Depois veremos uma ligação por vez.':'O interesse alcança muita gente. O testemunho e a dignidade alcançam cada pessoa.';
+ return `<p id="frase">${fr}</p>`+V(ls+ns,550,1100);
+}
+let i=0,e=0;const $=s=>document.getElementById(s);
+function mostra(){
+ const s=t[i];
+ $('palco').innerHTML=`<section class="tela ${s.larga?'larga':''}"><div><h1>${s.h}</h1>${s.mapa?mapa(e):s.x}</div>${s.d?`<div>${s.d}</div>`:''}</section>`;
+ $('parte').innerHTML=`<b>${partes[s.p]}</b>`;$('conta').textContent=`${i+1} de ${t.length}`;
+ document.querySelector('#barra i').style.width=(i+1)/t.length*100+'%';
+ $('ant').disabled=i==0;$('prox').disabled=i==t.length-1;
+ $('prox').textContent=s.mapa&&e<=lig.length?'Próxima ligação':'Continuar';
+ if(s.mapa&&e==lig.length)$('prox').textContent='Ver tudo de novo';
+ history.replaceState(null,'','#'+(i+1));
+}
+function vai(n){i=n;e=0;mostra();scrollTo(0,0)}
+function frente(){if(t[i].mapa&&e<=lig.length){e++;mostra()}else if(i<t.length-1)vai(i+1)}
+function tras(){if(t[i].mapa&&e>0){e--;mostra()}else if(i>0)vai(i-1)}
+$('prox').onclick=frente;$('ant').onclick=tras;
+$('bi').onclick=()=>$('indice').showModal();$('bp').onclick=()=>$('palavras').showModal();
+$('lista').innerHTML=partes.map((p,k)=>`<h3>${p}</h3>`+t.map((s,j)=>s.p==k?`<button data-j="${j}">${j+1}. ${s.n}</button>`:'').join('')).join('');
+$('lista').onclick=ev=>{const b=ev.target.closest('button');if(b){$('indice').close();vai(+b.dataset.j)}};
+addEventListener('keydown',ev=>{if(document.querySelector('dialog[open]'))return;if(ev.key=='ArrowRight'||ev.key=='PageDown'){ev.preventDefault();frente()}if(ev.key=='ArrowLeft'||ev.key=='PageUp'){ev.preventDefault();tras()}});
+i=Math.min(Math.max((parseInt(location.hash.slice(1))||1)-1,0),t.length-1);mostra();
+</script>
+</body>
+</html>

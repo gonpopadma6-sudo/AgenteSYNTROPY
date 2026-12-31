@@ -1,0 +1,12 @@
+A coincidem=0 liberdade=0.8: todas acrescentam 0.0736; custam 0.070; compensa se o custo cair para 105% do atual
+A coincidem=0 liberdade=1: todas acrescentam 0.0917; custam 0.070; compensa se o custo cair para 131% do atual
+B ultima pessoa rende 0.000166 e custa 0.000233
+C excluir uma economiza 0.000233, perde 0.000166; medo que anula a economia: queda de 0.0007 na liberdade (de 0,8)
+A coincidem=0.5 liberdade=0.8: todas acrescentam 0.0379; custam 0.070; compensa se o custo cair para 54% do atual
+A coincidem=0.5 liberdade=1: todas acrescentam 0.0469; custam 0.070; compensa se o custo cair para 67% do atual
+B ultima pessoa rende 0.000085 e custa 0.000233
+C excluir uma economiza 0.000233, perde 0.000085; medo que anula a economia: queda de 0.0033 na liberdade (de 0,8)
+A coincidem=1 liberdade=0.8: todas acrescentam 0.0021; custam 0.070; compensa se o custo cair para 3% do atual
+A coincidem=1 liberdade=1: todas acrescentam 0.0021; custam 0.070; compensa se o custo cair para 3% do atual
+B ultima pessoa rende 0.000004 e custa 0.000233
+C liberdade nao pesa aqui: a regra sem excecao NAO se paga
